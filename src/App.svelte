@@ -1,7 +1,9 @@
 <script lang="ts">
   import { onDestroy, onMount } from 'svelte';
+  import ConfirmDialog from './components/ConfirmDialog.svelte';
   import Scanner from './components/Scanner.svelte';
   import {
+    confirmLeave,
     joinGame,
     leaveGame,
     loadManifest,
@@ -150,10 +152,12 @@
         </p>
       {/if}
       <div class="spinner" aria-hidden="true"></div>
-      <button class="btn btn-ghost" onclick={() => confirm($t('game.leaveConfirm')) && leaveGame()}>{$t('game.leave')}</button>
+      <button class="btn btn-ghost" onclick={() => confirmLeave()}>{$t('game.leave')}</button>
     </div>
   </div>
 {/if}
+
+<ConfirmDialog />
 
 <style>
   .join {

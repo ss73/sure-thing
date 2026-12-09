@@ -153,7 +153,6 @@
   "zone.plateau": "Plateau of Sustainability",
   "zone.plateau.desc": "You knew what you knew, and bet on it.",
   "game.leave": "Leave game",
-  "game.leaveConfirm": "Leave this game? You can't come back to it.",
   "game.paused": "Game paused",
   "game.hostLost": "{name} lost connection. Waiting for them to come back…",
   "game.handover": "If they're not back in {n} s, {next} takes over as host.",
@@ -172,5 +171,11 @@
   "q.narrowestWins": "Any width counts. Only the narrowest range that holds the answer scores.",
   "reveal.narrowest": "Narrowest!",
   "reveal.held": "Held it, but someone was narrower",
-  "reveal.heldCoin": "${n} lost"
+  "reveal.heldCoin": "${n} lost",
+  "game.leaveTitle": "Leave the game?",
+  "game.leaveBody": "You can't come back to this game.",
+  "game.leaveBodyHost": "You can't come back to this game. The others can play on: one of them takes over as host after a minute.",
+  "game.leaveBodySolo": "This game ends and its score isn't saved.",
+  "game.leaveYes": "Leave",
+  "game.stay": "Keep playing"
 }

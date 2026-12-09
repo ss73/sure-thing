@@ -153,7 +153,6 @@
   "zone.plateau": "Hållbarhetens platå",
   "zone.plateau.desc": "Du visste vad du visste, och satsade på det.",
   "game.leave": "Lämna spelet",
-  "game.leaveConfirm": "Lämna spelet? Du kan inte komma tillbaka till det.",
   "game.paused": "Spelet är pausat",
   "game.hostLost": "{name} tappade anslutningen. Väntar på att hen ska komma tillbaka…",
   "game.handover": "Om hen inte är tillbaka om {n} s tar {next} över som värd.",
@@ -172,5 +171,11 @@
   "q.narrowestWins": "Valfri bredd. Bara det smalaste intervallet som innehåller svaret ger poäng.",
   "reveal.narrowest": "Smalast!",
   "reveal.held": "Rätt intervall, men någon var smalare",
-  "reveal.heldCoin": "{n} $ förlorat"
+  "reveal.heldCoin": "{n} $ förlorat",
+  "game.leaveTitle": "Lämna spelet?",
+  "game.leaveBody": "Du kan inte komma tillbaka till spelet.",
+  "game.leaveBodyHost": "Du kan inte komma tillbaka till spelet. De andra kan spela vidare: en av dem tar över som värd efter en minut.",
+  "game.leaveBodySolo": "Spelet avslutas och poängen sparas inte.",
+  "game.leaveYes": "Lämna",
+  "game.stay": "Fortsätt spela"
 }

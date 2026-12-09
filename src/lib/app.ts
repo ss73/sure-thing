@@ -1,7 +1,8 @@
 import { get, writable } from 'svelte/store';
 import { defaultSettings } from './engine/host';
 import type { Settings } from './engine/types';
-import { detectLang, lang } from './i18n';
+import { ask } from './dialog';
+import { detectLang, lang, translate } from './i18n';
 import { GameNode, type NodeOptions, type Snapshot } from './net/node';
 import type { TransportFactory } from './net/protocol';
 import { QuestionBank, browserFetch, type Manifest } from './questions';
@@ -112,6 +113,28 @@ export function leaveGame() {
   unsubscribe = null;
   snap.set(null);
   void keepAwake(false);
+}
+
+/** Asks before leaving a game, in an in-app dialog. Leaves and returns true if confirmed. */
+export async function confirmLeave(): Promise<boolean> {
+  const s = get(snap);
+  if (!s) return false;
+  const l = uiLang();
+  const group = s.state?.mode === 'group' || (!s.state && !!s.roomId);
+  const body = !group
+    ? 'game.leaveBodySolo'
+    : s.role === 'host' && s.state && s.state.players.length > 1
+      ? 'game.leaveBodyHost'
+      : 'game.leaveBody';
+  const ok = await ask({
+    title: translate(l, 'game.leaveTitle'),
+    body: translate(l, body),
+    confirm: translate(l, 'game.leaveYes'),
+    cancel: translate(l, 'game.stay'),
+    danger: true,
+  });
+  if (ok) leaveGame();
+  return ok;
 }
 
 /** Sessions this recent are resumed automatically after a reload. */

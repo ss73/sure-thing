@@ -1,11 +1,11 @@
 <script lang="ts">
-  import { leaveGame } from '../lib/app';
+  import { confirmLeave } from '../lib/app';
   import { t } from '../lib/i18n';
 
   let { title, score = null }: { title: string; score?: number | null } = $props();
 
-  function leave() {
-    if (confirm($t('game.leaveConfirm'))) leaveGame();
+  async function leave() {
+    await confirmLeave();
   }
 </script>
 
