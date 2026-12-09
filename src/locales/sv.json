@@ -1,7 +1,6 @@
 {
   "app.name": "Sure Thing",
   "app.tagline": "Vet vad du vet. Satsa på det.",
-
   "home.name": "Ditt namn",
   "home.namePlaceholder": "Namnet som andra spelare ser",
   "home.solo": "Spela själv",
@@ -11,7 +10,7 @@
   "home.how1": "Varje fråga är en insats. Välj ditt svar och sedan ett av dina mynt, värt 1 till 10 dollar.",
   "home.how2": "Rätt svar: du vinner myntets värde. Fel svar: myntet är förlorat.",
   "home.how3": "Du får en uppsättning mynt från 1 till 10 dollar för var tionde fråga, och varje mynt ska användas en gång. Spara de stora mynten till frågorna du är säker på.",
-  "home.how4": "Uppskattningsfrågor: välj ett intervall. Det räknas om svaret ligger inom det och intervallet inte är för brett. I gruppspel ger det smalaste rätta intervallet dubbelt.",
+  "home.how4": "Uppskattningsfrågor: välj ett intervall. I gruppspel ger bara det smalaste intervallet som innehåller svaret poäng. När du spelar själv måste intervallet innehålla svaret och inte vara för brett.",
   "home.how5": "Till sist ser du var du hamnar på kurvan över självförtroende och kunskap.",
   "home.group": "Spela med vänner: alla använder sin egen telefon. Värden skapar ett spel och de andra skannar QR-koden.",
   "home.update": "En ny version av Sure Thing finns.",
@@ -26,12 +25,10 @@
   "home.on": "På",
   "home.off": "Av",
   "home.nameNeeded": "Skriv ditt namn först",
-
   "ios.title": "Installera Sure Thing",
   "ios.body": "Tryck på {share} i Safari och sedan ”Lägg till på hemskärmen”.",
   "ios.share": "Dela",
   "ios.dismiss": "Uppfattat",
-
   "join.title": "Gå med i ett spel",
   "join.button": "Gå med",
   "join.scanTitle": "Skanna koden",
@@ -45,7 +42,6 @@
   "join.rejected.started": "Spelet har redan börjat.",
   "join.rejected.version": "Värden har en annan version av Sure Thing. Ladda om sidan och försök igen.",
   "join.back": "Till startsidan",
-
   "lobby.title": "Lobby",
   "lobby.scan": "Skanna med telefonens kamera för att gå med",
   "lobby.copy": "Kopiera länk",
@@ -60,7 +56,6 @@
   "lobby.alone": "Väntar på att spelare ska gå med…",
   "lobby.waitHost": "Väntar på att {name} ställer in spelet…",
   "lobby.code": "Anslutningskod",
-
   "setup.title": "Inställningar",
   "setup.categories": "Kategorier (upp till 5)",
   "setup.length": "Frågor",
@@ -78,10 +73,8 @@
   "setup.waiting": "{name} ställer in spelet.",
   "setup.starting": "Startar…",
   "setup.noQuestions": "Hittade inga frågor för det valet.",
-
   "lang.en": "English",
   "lang.sv": "Svenska",
-
   "q.counter": "Fråga {n} av {total}",
   "q.lockIn": "Lås",
   "q.pickAnswer": "Välj ett svar",
@@ -113,7 +106,6 @@
   "q.optionLabel": "Alternativ {letter}: {text}",
   "q.lowHandle": "Nedre gräns",
   "q.highHandle": "Övre gräns",
-
   "reveal.right": "Rätt",
   "reveal.wrong": "Fel",
   "reveal.noAnswer": "Inget svar",
@@ -122,7 +114,6 @@
   "reveal.next": "Nästa fråga",
   "reveal.final": "Se resultatet",
   "reveal.waitHost": "Väntar på att {name} går vidare…",
-  "reveal.bonus": "Smalaste intervallet: myntet räknas dubbelt",
   "reveal.penalty": "Straff för övermod",
   "reveal.bets": "Insatser",
   "reveal.scores": "Ställning",
@@ -131,7 +122,6 @@
   "reveal.lost": "−{n} $",
   "reveal.lostCoin": "{n} $ förlorat",
   "reveal.yourResult": "{result}! {change}",
-
   "final.title": "Resultat",
   "final.winner": "{name} vinner!",
   "final.youWin": "Du vinner!",
@@ -154,7 +144,6 @@
   "final.curve": "Här hamnade alla",
   "final.place": "{n, plural, =1 {1:a} =2 {2:a} other {#:e}}",
   "final.pts": "{n} $",
-
   "zone.stupid": "Dumhetens topp",
   "zone.stupid.desc": "Djärva insatser, skakiga svar. De stora mynten hamnade på fel svar.",
   "zone.despair": "Förtvivlans dal",
@@ -163,7 +152,6 @@
   "zone.slope.desc": "Hyfsad träffsäkerhet och rimlig myntkänsla. Du är på väg.",
   "zone.plateau": "Hållbarhetens platå",
   "zone.plateau.desc": "Du visste vad du visste, och satsade på det.",
-
   "game.leave": "Lämna spelet",
   "game.leaveConfirm": "Lämna spelet? Du kan inte komma tillbaka till det.",
   "game.paused": "Spelet är pausat",
@@ -173,7 +161,6 @@
   "game.handoverSoon": "Väljer en ny värd…",
   "game.newHost": "{name} är värd nu.",
   "game.offline": "frånkopplad",
-
   "range": "{low}–{high}",
   "unit.km2": "{n} km²",
   "unit.tonnes": "{n} ton",
@@ -181,5 +168,9 @@
   "unit.days": "{count, plural, one {{n} dag} other {{n} dagar}}",
   "unit.hours": "{count, plural, one {{n} timme} other {{n} timmar}}",
   "unit.minutes": "{count, plural, one {{n} minut} other {{n} minuter}}",
-  "unit.people": "{n} personer"
+  "unit.people": "{n} personer",
+  "q.narrowestWins": "Valfri bredd. Bara det smalaste intervallet som innehåller svaret ger poäng.",
+  "reveal.narrowest": "Smalast!",
+  "reveal.held": "Rätt intervall, men någon var smalare",
+  "reveal.heldCoin": "{n} $ förlorat"
 }

@@ -1,7 +1,6 @@
 {
   "app.name": "Sure Thing",
   "app.tagline": "Know what you know. Bet on it.",
-
   "home.name": "Your name",
   "home.namePlaceholder": "Name shown to other players",
   "home.solo": "Play solo",
@@ -11,7 +10,7 @@
   "home.how1": "Every question comes with a bet. Pick your answer, then pick one of your coins, worth $1 to $10.",
   "home.how2": "Right answer: you win the coin's value. Wrong answer: the coin is lost.",
   "home.how3": "You get one set of $1 to $10 for every 10 questions, and each coin must be used once. Save your big coins for the questions you're sure of.",
-  "home.how4": "Ballpark questions: set a range. It counts if it holds the answer and isn't too wide. In a group game, the narrowest right range scores double.",
+  "home.how4": "Ballpark questions: set a range. In a group game, only the narrowest range that holds the answer scores. Playing solo, the range must hold the answer and not be too wide.",
   "home.how5": "At the end, see where you land on the confidence-versus-competence curve.",
   "home.group": "Play with friends: everyone uses their own phone. The host creates a game and the others scan its QR code.",
   "home.update": "A new version of Sure Thing is ready.",
@@ -26,12 +25,10 @@
   "home.on": "On",
   "home.off": "Off",
   "home.nameNeeded": "Enter your name first",
-
   "ios.title": "Install Sure Thing",
   "ios.body": "Tap {share} in Safari, then “Add to Home Screen”.",
   "ios.share": "Share",
   "ios.dismiss": "Got it",
-
   "join.title": "Join a game",
   "join.button": "Join",
   "join.scanTitle": "Scan the join code",
@@ -45,7 +42,6 @@
   "join.rejected.started": "This game has already started.",
   "join.rejected.version": "The host has a different version of Sure Thing. Reload the page and try again.",
   "join.back": "Back to home",
-
   "lobby.title": "Lobby",
   "lobby.scan": "Scan with your phone's camera to join",
   "lobby.copy": "Copy link",
@@ -60,7 +56,6 @@
   "lobby.alone": "Waiting for players to join…",
   "lobby.waitHost": "Waiting for {name} to set up the game…",
   "lobby.code": "Join code",
-
   "setup.title": "Game setup",
   "setup.categories": "Categories (up to 5)",
   "setup.length": "Questions",
@@ -78,10 +73,8 @@
   "setup.waiting": "{name} is setting up the game.",
   "setup.starting": "Starting…",
   "setup.noQuestions": "No questions found for this choice.",
-
   "lang.en": "English",
   "lang.sv": "Svenska",
-
   "q.counter": "Question {n} of {total}",
   "q.lockIn": "Lock in",
   "q.pickAnswer": "Pick an answer",
@@ -113,7 +106,6 @@
   "q.optionLabel": "Option {letter}: {text}",
   "q.lowHandle": "Bottom of your range",
   "q.highHandle": "Top of your range",
-
   "reveal.right": "Right",
   "reveal.wrong": "Wrong",
   "reveal.noAnswer": "No answer",
@@ -122,7 +114,6 @@
   "reveal.next": "Next question",
   "reveal.final": "See results",
   "reveal.waitHost": "Waiting for {name} to continue…",
-  "reveal.bonus": "Narrowest range: coin counts double",
   "reveal.penalty": "Overconfidence penalty",
   "reveal.bets": "Bets",
   "reveal.scores": "Scores",
@@ -131,7 +122,6 @@
   "reveal.lost": "−${n}",
   "reveal.lostCoin": "${n} lost",
   "reveal.yourResult": "{result}! {change}",
-
   "final.title": "Final results",
   "final.winner": "{name} wins!",
   "final.youWin": "You win!",
@@ -154,7 +144,6 @@
   "final.curve": "Where everyone landed",
   "final.place": "{n, plural, =1 {1st} =2 {2nd} =3 {3rd} other {#th}}",
   "final.pts": "${n}",
-
   "zone.stupid": "Peak of Mount Stupid",
   "zone.stupid.desc": "Bold bets, shaky answers. Big coins went on wrong ones.",
   "zone.despair": "Valley of Despair",
@@ -163,7 +152,6 @@
   "zone.slope.desc": "Decent accuracy and fair coin sense. You're getting there.",
   "zone.plateau": "Plateau of Sustainability",
   "zone.plateau.desc": "You knew what you knew, and bet on it.",
-
   "game.leave": "Leave game",
   "game.leaveConfirm": "Leave this game? You can't come back to it.",
   "game.paused": "Game paused",
@@ -173,7 +161,6 @@
   "game.handoverSoon": "Choosing a new host…",
   "game.newHost": "{name} is the host now.",
   "game.offline": "offline",
-
   "range": "{low} – {high}",
   "unit.km2": "{n} km²",
   "unit.tonnes": "{n} t",
@@ -181,5 +168,9 @@
   "unit.days": "{count, plural, one {{n} day} other {{n} days}}",
   "unit.hours": "{count, plural, one {{n} hour} other {{n} hours}}",
   "unit.minutes": "{count, plural, one {{n} minute} other {{n} minutes}}",
-  "unit.people": "{count, plural, one {{n} person} other {{n} people}}"
+  "unit.people": "{count, plural, one {{n} person} other {{n} people}}",
+  "q.narrowestWins": "Any width counts. Only the narrowest range that holds the answer scores.",
+  "reveal.narrowest": "Narrowest!",
+  "reveal.held": "Held it, but someone was narrower",
+  "reveal.heldCoin": "${n} lost"
 }

@@ -132,10 +132,10 @@ describe('group game', () => {
     }
     for (const n of all) expect(n.state!.phase).toBe('final');
     const score = (id: string) => host.state!.players.find((p) => p.id === id)!.score;
-    // Ballpark ties for narrowest range can add bonuses; at least the base must hold.
-    expect(score('h')).toBeGreaterThanOrEqual(55);
+    // h and p2 give the same ballpark ranges, so they tie for narrowest and both score.
+    expect(score('h')).toBe(55);
     expect(score('p1')).toBe(0);
-    expect(score('p2')).toBeGreaterThanOrEqual(55);
+    expect(score('p2')).toBe(55);
     expect(players[0].state).toEqual(host.state);
   });
 

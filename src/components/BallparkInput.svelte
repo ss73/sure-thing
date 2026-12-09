@@ -6,8 +6,6 @@
     formatNumber,
     formatRange,
     formatValue,
-    maxHigh,
-    minLow,
     parseNumber,
     roundNice,
     toPos,
@@ -17,9 +15,16 @@
 
   let {
     q,
+    solo = false,
     disabled = false,
     onchange,
-  }: { q: Question; disabled?: boolean; onchange: (range: [number, number] | null) => void } = $props();
+  }: {
+    q: Question;
+    /** Solo play keeps the width limit; in group games any width is allowed and the narrowest wins. */
+    solo?: boolean;
+    disabled?: boolean;
+    onchange: (range: [number, number] | null) => void;
+  } = $props();
 
   const limit = $derived(displayLimit(q));
 
@@ -46,7 +51,7 @@
   let grab = { p: 0, lo: 0, hi: 0 };
 
   const valid = $derived(Number.isFinite(lo) && Number.isFinite(hi) && lo <= hi && (q.scale !== 'log' || lo > 0));
-  const tooWide = $derived(valid && !withinWidth(q, lo, hi));
+  const tooWide = $derived(solo && valid && !withinWidth(q, lo, hi));
 
   $effect(() => {
     onchange(valid ? [lo, hi] : null);
@@ -56,16 +61,12 @@
     v = Math.max(q.min!, Math.min(q.max!, roundNice(q, v)));
     lo = v;
     if (hi < lo) hi = lo;
-    const top = maxHigh(q, lo, limit);
-    if (hi > top) hi = top;
   }
 
   function setHi(v: number) {
     v = Math.max(q.min!, Math.min(q.max!, roundNice(q, v)));
     hi = v;
     if (lo > hi) lo = hi;
-    const bottom = minLow(q, hi, limit);
-    if (lo < bottom) lo = bottom;
   }
 
   function posFromEvent(e: PointerEvent): number {
@@ -95,7 +96,7 @@
       const d = Math.max(-grab.lo, Math.min(1 - grab.hi, p - grab.p));
       const nLo = toValue(q, grab.lo + d);
       lo = Math.max(q.min!, nLo);
-      hi = Math.max(lo, Math.min(q.max!, toValue(q, grab.hi + d), maxHigh(q, lo, limit)));
+      hi = Math.max(lo, Math.min(q.max!, toValue(q, grab.hi + d)));
     }
   }
 
@@ -137,7 +138,9 @@
   }
 
   const limitText = $derived(
-    q.scale === 'log'
+    !solo
+      ? $t('q.narrowestWins')
+      : q.scale === 'log'
       ? $t('q.maxRatio', { ratio: formatNumber(limit, $lang) })
       : $t('q.maxWidth', {
           limit: formatValue(

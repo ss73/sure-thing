@@ -123,20 +123,6 @@ export function roundNice(q: Question, v: number): number {
   return clean(Math.round(v / step) * step);
 }
 
-/** Largest high end allowed for a low end, rounded down to the slider step. */
-export function maxHigh(q: Question, lo: number, limit: number): number {
-  const hi = q.scale === 'log' ? lo * limit : lo + limit;
-  const step = stepFor(q, hi);
-  return clean(Math.floor(hi / step + 1e-9) * step);
-}
-
-/** Smallest low end allowed for a high end, rounded up to the slider step. */
-export function minLow(q: Question, hi: number, limit: number): number {
-  const lo = q.scale === 'log' ? hi / limit : hi - limit;
-  const step = stepFor(q, lo);
-  return clean(Math.ceil(lo / step - 1e-9) * step);
-}
-
 /** Width limit in display terms: a ratio on log scales, an absolute width on linear ones. */
 export function displayLimit(q: Question): number {
   if (q.scale === 'log') return q.max_width && q.max_width > 1 ? q.max_width : 2;

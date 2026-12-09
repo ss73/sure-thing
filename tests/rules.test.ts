@@ -63,24 +63,39 @@ describe('scoring', () => {
     expect(scoreRound(q, bets, { group: true, penalty: false }).map((x) => x.delta)).toEqual([0, 0]);
   });
 
-  it('doubles the narrowest correct ballpark range in group games, ties included', () => {
+  it('in group games, only the narrowest range holding the answer scores; ties share', () => {
     const bets = [
       { pid: 'a', answer: [5000, 7000] as [number, number], coin: 5, missed: false },
       { pid: 'b', answer: [6000, 7000] as [number, number], coin: 3, missed: false },
       { pid: 'c', answer: [12000, 24000] as [number, number], coin: 9, missed: false },
       { pid: 'd', answer: [6000, 7000] as [number, number], coin: 2, missed: false },
     ];
-    const r = scoreRound(log, bets, { group: true, penalty: false });
-    expect(r.map((x) => x.delta)).toEqual([5, 6, 0, 4]);
-    const solo = scoreRound(log, bets.slice(1, 2), { group: false, penalty: false });
-    expect(solo[0].delta).toBe(3);
+    const r = scoreRound(log, bets, { group: true, penalty: true });
+    expect(r.map((x) => x.delta)).toEqual([0, 3, -4, 2]);
+    expect(r.map((x) => x.correct)).toEqual([false, true, false, true]);
+    expect(r[0].held).toBe(true); // held the answer, no penalty
+  });
+
+  it('allows any width in group games', () => {
+    const r = scoreRound(log, [
+      { pid: 'a', answer: [100, 20000], coin: 9, missed: false },
+      { pid: 'b', answer: [7000, 8000], coin: 4, missed: false },
+    ], { group: true, penalty: false });
+    expect(r.map((x) => x.delta)).toEqual([9, 0]);
+  });
+
+  it('keeps the width rule in solo play', () => {
+    const solo = (answer: [number, number]) =>
+      scoreRound(log, [{ pid: 'a', answer, coin: 3, missed: false }], { group: false, penalty: false })[0].delta;
+    expect(solo([6000, 7000])).toBe(3);
+    expect(solo([100, 20000])).toBe(0);
   });
 });
 
 describe('ranking', () => {
   it('breaks ties by correct answers, then by the coins on them, then shares', () => {
     const p = (id: string, score: number, order: number) => ({ id, name: id, color: 0, order, connected: true, coins: [], score });
-    const b = (pid: string, coin: number, correct: boolean) => ({ pid, coin, correct, answer: null, bonus: 0, penalty: 0, delta: correct ? coin : 0, missed: false });
+    const b = (pid: string, coin: number, correct: boolean) => ({ pid, coin, correct, answer: null, held: false, penalty: 0, delta: correct ? coin : 0, missed: false });
     const state = {
       players: [p('a', 10, 0), p('b', 10, 1), p('c', 10, 2), p('d', 10, 3)],
       results: [

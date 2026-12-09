@@ -52,7 +52,7 @@ On the last question only one coin is left, so only the answer is chosen.
 
 **Timer:** default 30 seconds per question, which the host can change or turn off. If a player has not locked in when time runs out, their lowest unused coin is placed on "no answer" and lost.
 
-**Ballpark questions:** each player sets a range, such as 4,000 to 8,000 km. A range is correct if it contains the answer and is within the width limit. The default limit is a high value at most 2 times the low value on a log scale, or at most 10% of the slider's span on a linear scale. A question can set its own limit in `maxWidth`. In a group game, the narrowest correct range also earns a bonus equal to its coin value, so the coin counts double. Equal narrowest ranges all get the bonus.
+**Ballpark questions:** each player sets a range, such as 4,000 to 8,000 km, of any width. In a group game, only the narrowest range that contains the answer scores its coin; every other range scores nothing. Equal narrowest ranges all score. A range that contains the answer but loses to a narrower one is not counted as wrong, so the overconfidence penalty doesn't apply to it. Width is measured on the question's own scale (see below).
 
 **Ties:** equal totals are broken by the number of correct answers, then by the coin values on correct answers from highest down. If still equal, players share the place.
 
@@ -65,7 +65,7 @@ One player can play alone on one phone. It uses the same rules, coin pool and qu
 - **Start:** **Play solo** on the home screen goes straight to setup. There is no QR code or lobby, and no connection is made.
 - **Offline:** once the app and question files are cached, solo works without internet.
 - **Pace:** the answer is revealed as soon as the player locks in, and the player taps **Next**. The timer is off by default.
-- **Ballpark questions:** the same width rule as group games, without the narrowest-range bonus.
+- **Ballpark questions:** with nobody to race, a range is correct if it contains the answer and is within the width limit: a high value at most 2 times the low value on a log scale, or at most 10% of the slider's span on a linear scale. A question can set its own limit in `max_width`. The slider still allows any width, and warns when a range is too wide to win.
 - **Results:** score out of the maximum, correct answers, and the Dunning–Kruger verdict. Personal bests per game length are kept on the phone.
 
 **Build note:** solo runs the same game engine as a group game, with the host and the only player on one phone and the network layer switched off. This also makes the rules easy to test without several phones.
@@ -109,7 +109,7 @@ Questions are static JSON files shipped with the site and cached by the service 
 | Multiple choice | 1 of 4 options, in an order shuffled once per game | The chosen option is right |
 | True or false | True or False | The choice is right |
 | Higher or lower | Whether a value is higher or lower than a given reference | The choice is right |
-| Ballpark | A range on a two-handle slider, or typed low and high values | The range contains the answer and is within the width limit. The narrowest correct range scores double. |
+| Ballpark | A range of any width on a two-handle slider, or typed low and high values | Group: the range is the narrowest that contains the answer. Solo: it contains the answer and is within the width limit. |
 
 **Ballpark slider:** each question sets the slider's limits and whether the scale is linear or logarithmic. A log scale suits answers like populations or distances, which span several orders of magnitude. Range width is measured on the same scale, so on a log scale 1,000 to 2,000 counts as as narrow as 100,000 to 200,000.
 
@@ -345,7 +345,7 @@ None right now.
 | 2026-12-09 | Every host message carries the full public game state (it is small), tagged with what changed (lobby, start, question, locked, result, end, state). A player who misses a message is corrected by the next one or by a `sync` request; `pong` carries the sequence number. Bets are still sent only as hashes until the host asks for them. |
 | 2026-12-09 | Interface text files live in `src/locales/` and are bundled with the app, so the interface works offline without extra requests. |
 | 2026-12-09 | Lobby and Setup are separate screens; players can join during either. After the game starts only known players can rejoin. |
-| 2026-12-09 | The ballpark slider keeps the range within the width limit (moving one handle pushes the other; dragging the band moves both). Typed ranges may be wider, with a "too wide to win" warning. |
+| 2026-12-09 | Ballpark ranges can be any width (dragging the band between the handles moves the whole range). In group games only the narrowest range containing the answer scores, at face value; ties all score. Solo keeps the width limit, shown as a warning. Replaces the earlier width cap and double-score bonus for group games. |
 | 2026-12-09 | A missed question (timeout or a bet the host can't verify) loses the lowest unused coin and never triggers the overconfidence penalty. If a host takes over and no candidate does, the next player in join order tries 20 seconds later. |
 
 ## Later ideas, not in v1

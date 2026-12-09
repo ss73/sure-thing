@@ -114,7 +114,7 @@
           </div>
         {:else}
           <div class="panel">
-            <BallparkInput {q} onchange={(r) => { answer = r; hasAnswer = r !== null; }} />
+            <BallparkInput {q} solo={!group} onchange={(r) => { answer = r; hasAnswer = r !== null; }} />
           </div>
         {/if}
       </section>

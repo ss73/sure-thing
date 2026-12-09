@@ -65,6 +65,19 @@ export function isValidAnswer(q: CoreQuestion, a: Answer): boolean {
   }
 }
 
+/** True if a ballpark range contains the answer, whatever its width. */
+export function containsAnswer(q: CoreQuestion, a: Answer): boolean {
+  if (q.type !== 'ballpark' || a === null || !isValidAnswer(q, a)) return false;
+  const [lo, hi] = a as [number, number];
+  const ans = q.answer_num ?? NaN;
+  return lo <= ans && ans <= hi;
+}
+
+/**
+ * Whether an answer is right on its own. For ballpark this is the solo rule:
+ * the range holds the answer and is within the width limit. In group games
+ * ballpark is decided by scoreRound instead: the narrowest range that holds the answer wins.
+ */
 export function isCorrect(q: CoreQuestion, a: Answer): boolean {
   if (a === null || !isValidAnswer(q, a)) return false;
   switch (q.type) {
@@ -76,8 +89,7 @@ export function isCorrect(q: CoreQuestion, a: Answer): boolean {
       return a === hlAnswer(q);
     case 'ballpark': {
       const [lo, hi] = a as [number, number];
-      const ans = q.answer_num ?? NaN;
-      return lo <= ans && ans <= hi && withinWidth(q, lo, hi);
+      return containsAnswer(q, a) && withinWidth(q, lo, hi);
     }
   }
 }
@@ -89,41 +101,40 @@ export interface BetEntry {
   missed: boolean;
 }
 
+/** Ids of the players whose range holds the answer and is the narrowest; ties all win. */
+function narrowestWinners(q: CoreQuestion, entries: BetEntry[]): Set<string> {
+  const held = entries
+    .filter((e) => !e.missed && containsAnswer(q, e.answer))
+    .map((e) => ({ pid: e.pid, w: rangeWidth(q, ...(e.answer as [number, number])) }));
+  if (!held.length) return new Set();
+  const min = Math.min(...held.map((x) => x.w));
+  return new Set(held.filter((x) => x.w <= min + Math.max(EPS, Math.abs(min) * 1e-9)).map((x) => x.pid));
+}
+
 /** Scores one question for every player. */
 export function scoreRound(
   q: CoreQuestion,
   entries: BetEntry[],
   opts: { group: boolean; penalty: boolean },
 ): BetResult[] {
-  const results: BetResult[] = entries.map((e) => {
-    const correct = !e.missed && isCorrect(q, e.answer);
-    const penalty = !correct && !e.missed && opts.penalty && e.coin >= 8 ? Math.floor(e.coin / 2) : 0;
+  const race = q.type === 'ballpark' && opts.group;
+  const winners = race ? narrowestWinners(q, entries) : null;
+  return entries.map((e) => {
+    const correct = !e.missed && (winners ? winners.has(e.pid) : isCorrect(q, e.answer));
+    // Held the answer but someone was narrower: no score, but not wrong either.
+    const held = !!winners && !correct && !e.missed && containsAnswer(q, e.answer);
+    const penalty = !correct && !held && !e.missed && opts.penalty && e.coin >= 8 ? Math.floor(e.coin / 2) : 0;
     return {
       pid: e.pid,
       answer: e.answer,
       coin: e.coin,
       correct,
-      bonus: 0,
+      held,
       penalty,
       delta: correct ? e.coin : penalty ? -penalty : 0,
       missed: e.missed,
     };
   });
-  if (q.type === 'ballpark' && opts.group) {
-    const widths = results
-      .filter((r) => r.correct)
-      .map((r) => ({ r, w: rangeWidth(q, ...(r.answer as [number, number])) }));
-    if (widths.length) {
-      const min = Math.min(...widths.map((x) => x.w));
-      for (const { r, w } of widths) {
-        if (w <= min + Math.max(EPS, Math.abs(min) * 1e-9)) {
-          r.bonus = r.coin;
-          r.delta += r.coin;
-        }
-      }
-    }
-  }
-  return results;
 }
 
 export interface RankRow {

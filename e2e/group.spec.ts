@@ -33,13 +33,16 @@ test('two phones play a group game over WebRTC', async ({ browser }) => {
   await host.getByRole('button', { name: 'Start game' }).click();
 
   for (let i = 0; i < 10; i++) {
-    await answerQuestion(player, 'group-player', i);
+    const ballpark = await answerQuestion(player, 'group-player', i, true);
     await expect(host.getByText('1 of 2 locked in')).toBeVisible();
     await answerQuestion(host, 'group-host', i);
     const next = host.getByRole('button', { name: i === 9 ? 'See results' : 'Next question' });
     await expect(next).toBeVisible();
     await expect(player.getByText('Waiting for Hosty to continue…')).toBeVisible();
-    if (i === 0) await shot(player, 'group-reveal-player');
+    if (i === 0 || ballpark) {
+      await player.waitForTimeout(900);
+      await shot(player, `group-reveal-player-${i + 1}`);
+    }
     await next.click();
   }
   await expect(host.getByText('Final results')).toBeVisible();

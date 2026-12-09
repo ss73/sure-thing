@@ -64,8 +64,8 @@ export interface BetResult {
   answer: Answer;
   coin: number;
   correct: boolean;
-  /** Narrowest correct ballpark range: extra points equal to the coin. */
-  bonus: number;
+  /** Group ballpark: the range held the answer, but a narrower one won. Scores nothing, no penalty. */
+  held: boolean;
   /** Overconfidence penalty (positive number, subtracted). */
   penalty: number;
   /** Total change in score this round. */

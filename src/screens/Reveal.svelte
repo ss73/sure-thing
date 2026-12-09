@@ -27,9 +27,10 @@
     else sound.lose();
   });
 
-  function change(b: { correct: boolean; coin: number; delta: number; bonus: number; penalty: number }): string {
+  function change(b: { correct: boolean; held: boolean; coin: number; delta: number; penalty: number }): string {
     if (b.correct) return $t('reveal.won', { n: b.delta });
     if (b.penalty) return $t('reveal.lost', { n: b.penalty });
+    if (b.held) return $t('reveal.heldCoin', { n: b.coin });
     return $t('reveal.lostCoin', { n: b.coin });
   }
 </script>
@@ -48,12 +49,11 @@
     </section>
 
     {#if mine}
-      <section class="mine" class:right={mine.correct} class:wrong={!mine.correct} role="status">
+      <section class="mine" class:right={mine.correct} class:wrong={!mine.correct && !mine.held} class:held={mine.held} role="status">
         <Coin value={mine.coin} size={60} />
         <div>
-          <div class="verdict">{mine.correct ? '✓ ' + $t('reveal.right') : mine.missed ? $t('reveal.noAnswer') : '✗ ' + $t('reveal.wrong')}</div>
+          <div class="verdict">{mine.correct ? '✓ ' + $t(q.type === 'ballpark' && group ? 'reveal.narrowest' : 'reveal.right') : mine.missed ? $t('reveal.noAnswer') : mine.held ? '≈ ' + $t('reveal.held') : '✗ ' + $t('reveal.wrong')}</div>
           <div class="delta">{change(mine)}</div>
-          {#if mine.bonus}<div class="small">★ {$t('reveal.bonus')}</div>{/if}
           {#if mine.penalty}<div class="small">{$t('reveal.penalty')}</div>{/if}
         </div>
       </section>
@@ -72,10 +72,10 @@
                 <div class="small muted" lang={text?.lang}>{answerLabel(q, text?.t, b.answer, $lang)}</div>
               </div>
               <Coin value={b.coin} size={34} />
-              <span class="mark" class:right={b.correct}>
-                {b.correct ? '✓' : '✗'}<span class="sr-only">{b.correct ? $t('reveal.right') : $t('reveal.wrong')}</span>
+              <span class="mark" class:right={b.correct} class:held={b.held}>
+                {b.correct ? '✓' : b.held ? '≈' : '✗'}<span class="sr-only">{b.correct ? $t('reveal.right') : b.held ? $t('reveal.held') : $t('reveal.wrong')}</span>
               </span>
-              <span class="pts" class:right={b.correct}>{b.correct ? $t('reveal.won', { n: b.delta }) : b.penalty ? $t('reveal.lost', { n: b.penalty }) : '0'}{b.bonus ? ' ★' : ''}</span>
+              <span class="pts" class:right={b.correct}>{b.correct ? $t('reveal.won', { n: b.delta }) : b.penalty ? $t('reveal.lost', { n: b.penalty }) : '0'}</span>
             </li>
           {/each}
         </ul>
@@ -157,6 +157,13 @@
   .mine.right {
     background: var(--right-bg);
     border-color: var(--right);
+  }
+  .mine.held {
+    background: rgba(0, 0, 0, 0.3);
+    border-color: var(--gold);
+  }
+  .mark.held {
+    color: var(--gold);
   }
   .mine.wrong {
     background: var(--wrong-bg);
