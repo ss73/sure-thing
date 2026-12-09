@@ -7,6 +7,7 @@
   import { answerLabel, correctLabel } from '../lib/format';
   import { lang, t } from '../lib/i18n';
   import type { Snapshot } from '../lib/net/node';
+  import { haptics } from '../lib/haptics';
   import { sound } from '../lib/sound';
 
   let { snap }: { snap: Snapshot } = $props();
@@ -23,8 +24,13 @@
   const rows = $derived(ranking(s));
 
   onMount(() => {
-    if (mine?.correct) sound.win();
-    else sound.lose();
+    if (mine?.correct) {
+      sound.win();
+      haptics.right();
+    } else {
+      sound.lose();
+      haptics.wrong();
+    }
   });
 
   function change(b: { correct: boolean; held: boolean; coin: number; delta: number; penalty: number }): string {

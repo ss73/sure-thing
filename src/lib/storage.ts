@@ -34,11 +34,12 @@ export interface Profile {
   name: string;
   lang: string | null;
   sound: boolean;
+  haptics: boolean;
 }
 
 export function loadProfile(): Profile {
   const p = read<Partial<Profile>>(KEY.profile, {});
-  const profile: Profile = { id: p.id || randomId(12), name: p.name ?? '', lang: p.lang ?? null, sound: p.sound ?? true };
+  const profile: Profile = { id: p.id || randomId(12), name: p.name ?? '', lang: p.lang ?? null, sound: p.sound ?? true, haptics: p.haptics ?? true };
   if (!p.id) write(KEY.profile, profile);
   return profile;
 }

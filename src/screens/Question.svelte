@@ -12,6 +12,7 @@
   import { answerLabel, formatValue } from '../lib/format';
   import { lang, t } from '../lib/i18n';
   import type { Snapshot } from '../lib/net/node';
+  import { haptics } from '../lib/haptics';
   import { sound } from '../lib/sound';
 
   let { snap }: { snap: Snapshot } = $props();
@@ -42,17 +43,20 @@
     answer = a;
     hasAnswer = a !== null;
     sound.chip();
+    haptics.tap();
   }
 
   function pickCoin(v: number) {
     coin = v;
     sound.chip();
+    haptics.tap();
   }
 
   async function lock() {
     if (!hasAnswer || coin === null || busy) return;
     busy = true;
     sound.lock();
+    haptics.lock();
     // A plain copy: $state wraps arrays (ballpark ranges) in a proxy that can't be sent or cloned.
     const ok = await currentNode()?.lockIn($state.snapshot(answer), coin);
     if (!ok) busy = false;

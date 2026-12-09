@@ -2,6 +2,7 @@
   import { createGame, manifest, playSolo, profile, updateReady } from '../lib/app';
   import { maxScore } from '../lib/engine/rules';
   import { UI_LANGUAGES, detectLang, t } from '../lib/i18n';
+  import { hapticsSupported } from '../lib/haptics';
   import { iosHint, loadBests } from '../lib/storage';
 
   let { onscan, loadError }: { onscan: () => void; loadError: boolean } = $props();
@@ -138,6 +139,15 @@
         {$profile.sound ? $t('home.on') : $t('home.off')}
       </button>
     </div>
+    {#if hapticsSupported}
+      <div class="row">
+        <span id="haptics-label">{$t('home.haptics')}</span>
+        <span class="spacer"></span>
+        <button class="chip-toggle" aria-labelledby="haptics-label" aria-pressed={$profile.haptics} onclick={() => ($profile.haptics = !$profile.haptics)}>
+          {$profile.haptics ? $t('home.on') : $t('home.off')}
+        </button>
+      </div>
+    {/if}
   </section>
 </main>
 

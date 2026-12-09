@@ -6,6 +6,7 @@ import { detectLang, lang, translate } from './i18n';
 import { GameNode, type NodeOptions, type Snapshot } from './net/node';
 import type { TransportFactory } from './net/protocol';
 import { QuestionBank, browserFetch, type Manifest } from './questions';
+import { setHaptics } from './haptics';
 import { keepAwake, setSound } from './sound';
 import * as store from './storage';
 
@@ -24,6 +25,7 @@ profile.subscribe((p) => {
   store.saveProfile(p);
   lang.set(p.lang ?? detectLang());
   setSound(p.sound);
+  setHaptics(p.haptics);
 });
 
 export function uiLang(): string {

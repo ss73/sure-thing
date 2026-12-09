@@ -177,5 +177,6 @@
   "game.leaveBodyHost": "You can't come back to this game. The others can play on: one of them takes over as host after a minute.",
   "game.leaveBodySolo": "This game ends and its score isn't saved.",
   "game.leaveYes": "Leave",
-  "game.stay": "Keep playing"
+  "game.stay": "Keep playing",
+  "home.haptics": "Haptics"
 }

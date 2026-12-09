@@ -177,5 +177,6 @@
   "game.leaveBodyHost": "Du kan inte komma tillbaka till spelet. De andra kan spela vidare: en av dem tar över som värd efter en minut.",
   "game.leaveBodySolo": "Spelet avslutas och poängen sparas inte.",
   "game.leaveYes": "Lämna",
-  "game.stay": "Fortsätt spela"
+  "game.stay": "Fortsätt spela",
+  "home.haptics": "Vibration"
 }

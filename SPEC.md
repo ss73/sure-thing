@@ -346,6 +346,7 @@ None right now.
 | 2026-12-09 | Interface text files live in `src/locales/` and are bundled with the app, so the interface works offline without extra requests. |
 | 2026-12-09 | Lobby and Setup are separate screens; players can join during either. After the game starts only known players can rejoin. |
 | 2026-12-09 | Ballpark ranges can be any width (dragging the band between the handles moves the whole range). In group games only the narrowest range containing the answer scores, at face value; ties all score. Solo keeps the width limit, shown as a warning. Replaces the earlier width cap and double-score bonus for group games. |
+| 2026-12-09 | Haptic feedback, on by default with an on/off setting next to Sound, and off when the phone asks for reduced motion. Android uses the Vibration API: taps for answer and coin, a pattern for lock-in, and different patterns for right and wrong. iOS Safari has no Vibration API; it gets a light system tick on answer, coin and lock-in through a native switch control (iOS 18+). |
 | 2026-12-09 | A missed question (timeout or a bet the host can't verify) loses the lowest unused coin and never triggers the overconfidence penalty. If a host takes over and no candidate does, the next player in join order tries 20 seconds later. |
 
 ## Later ideas, not in v1
