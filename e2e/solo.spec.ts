@@ -4,7 +4,7 @@ import { answerQuestion, shot } from './play';
 test('solo game from home screen to verdict', async ({ page }) => {
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(String(e)));
-  await page.goto('/');
+  await page.goto('./');
   await expect(page.getByRole('heading', { name: 'Sure Thing' })).toBeVisible();
   await page.getByLabel('Your name').fill('Ada');
   await shot(page, 'solo-home');
@@ -31,7 +31,7 @@ test('solo game from home screen to verdict', async ({ page }) => {
 test('Swedish interface follows the phone language', async ({ browser }) => {
   const ctx = await browser.newContext({ locale: 'sv-SE' });
   const page = await ctx.newPage();
-  await page.goto('/');
+  await page.goto('./');
   await expect(page.getByText('Vet vad du vet. Satsa på det.')).toBeVisible();
   await page.getByRole('button', { name: 'Spela själv' }).click();
   await page.getByRole('button', { name: 'Starta spelet' }).click();

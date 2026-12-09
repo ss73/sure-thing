@@ -12,7 +12,7 @@ test('two phones play a group game over WebRTC', async ({ browser }) => {
     p.on('console', (m) => m.type() === 'error' && console.log('console', m.text()));
   }
 
-  await host.goto('/');
+  await host.goto('./');
   await host.getByLabel('Your name').fill('Hosty');
   await host.getByRole('button', { name: 'Create game' }).click();
   const url = await host.locator('[data-url]').getAttribute('data-url');

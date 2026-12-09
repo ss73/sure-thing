@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 
 test('setup choices change the game', async ({ page }) => {
-  await page.goto('/');
+  await page.goto('./');
   await page.getByRole('button', { name: 'Play solo' }).click();
   for (const name of ['Geography', 'History', 'Science and nature']) {
     const b = page.getByRole('button', { name, exact: true });
