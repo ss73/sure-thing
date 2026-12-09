@@ -65,7 +65,7 @@ One player can play alone on one phone. It uses the same rules, coin pool and qu
 - **Start:** **Play solo** on the home screen goes straight to setup. There is no QR code or lobby, and no connection is made.
 - **Offline:** once the app and question files are cached, solo works without internet.
 - **Pace:** the answer is revealed as soon as the player locks in, and the player taps **Next**. The timer is off by default.
-- **Ballpark questions:** with nobody to race, a range is correct if it contains the answer and is within the width limit: a high value at most 2 times the low value on a log scale, or at most 10% of the slider's span on a linear scale. A question can set its own limit in `max_width`. The slider still allows any width, and warns when a range is too wide to win.
+- **Ballpark questions:** with nobody to race, a range is correct if it contains the answer and is within the width limit: a high value at most 2 times the low value on a log scale, or at most 10% of the slider's span on a linear scale. A question can set its own limit in `max_width`. Solo play only offers spreads within the limit, so a range can't be too wide to win.
 - **Results:** score out of the maximum, correct answers, and the Dunning–Kruger verdict. Personal bests per game length are kept on the phone.
 
 **Build note:** solo runs the same game engine as a group game, with the host and the only player on one phone and the network layer switched off. This also makes the rules easy to test without several phones.
@@ -109,9 +109,14 @@ Questions are static JSON files shipped with the site and cached by the service 
 | Multiple choice | 1 of 4 options, in an order shuffled once per game | The chosen option is right |
 | True or false | True or False | The choice is right |
 | Higher or lower | Whether a value is higher or lower than a given reference | The choice is right |
-| Ballpark | A range of any width on a two-handle slider, or typed low and high values | Group: the range is the narrowest that contains the answer. Solo: it contains the answer and is within the width limit. |
+| Ballpark | A guess and a spread either side of it (see below) | Group: the range is the narrowest that contains the answer. Solo: it contains the answer and is within the width limit. |
 
-**Ballpark slider:** each question sets the slider's limits and whether the scale is linear or logarithmic. A log scale suits answers like populations or distances, which span several orders of magnitude. Range width is measured on the same scale, so on a log scale 1,000 to 2,000 counts as as narrow as 100,000 to 200,000.
+**Ballpark input:** the player sets a guess and a spread, and the range runs from guess minus spread to guess plus spread.
+
+- **Guess:** a large number with − and + buttons (hold to repeat, faster the longer it's held), a one-knob slider for coarse moves, and tap-to-type for an exact figure. The slider shows the range as a band.
+- **Spread:** a row of chips. On a linear scale, half-widths in 1-2-5 steps from about 1/250 of the slider's span to a quarter of it, plus **Exact** for whole-number units such as years. On a log scale, factors ×1.1, ×1.25, ×1.5, ×2, ×3, ×5, ×10, so the range runs from guess ÷ f to guess × f. Solo play offers only spreads within the width limit, the widest allowed one included. The range is clipped to the slider's limits.
+
+Each question sets the slider's limits and whether the scale is linear or logarithmic. A log scale suits answers like populations or distances, which span several orders of magnitude. Range width is measured on the same scale, so on a log scale 1,000 to 2,000 counts as as narrow as 100,000 to 200,000.
 
 **Starter categories:** Geography, History, Science and nature, Sports and leisure, Arts and literature, Film, TV and music, Food and drink, Technology. The host can pick any 1 to 5 of them.
 
@@ -346,6 +351,7 @@ None right now.
 | 2026-12-09 | Interface text files live in `src/locales/` and are bundled with the app, so the interface works offline without extra requests. |
 | 2026-12-09 | Lobby and Setup are separate screens; players can join during either. After the game starts only known players can rejoin. |
 | 2026-12-09 | Ballpark ranges can be any width (dragging the band between the handles moves the whole range). In group games only the narrowest range containing the answer scores, at face value; ties all score. Solo keeps the width limit, shown as a warning. Replaces the earlier width cap and double-score bonus for group games. |
+| 2026-12-09 | Ballpark input is a guess plus a spread chip instead of a two-handle slider, which was too fiddly on a phone. Spreads are a fixed set, so equal-width ties are common; ties all score. Replaces typed low and high values. |
 | 2026-12-09 | Haptic feedback, on by default with an on/off setting next to Sound, and off when the phone asks for reduced motion. Android uses the Vibration API: taps for answer and coin, a pattern for lock-in, and different patterns for right and wrong. iOS Safari has no Vibration API; it gets a light system tick on answer, coin and lock-in through a native switch control (iOS 18+). |
 | 2026-12-09 | A missed question (timeout or a bet the host can't verify) loses the lowest unused coin and never triggers the overconfidence penalty. If a host takes over and no candidate does, the next player in join order tries 20 seconds later. |
 

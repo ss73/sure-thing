@@ -1,16 +1,7 @@
 <script lang="ts">
-  import { withinWidth } from '../lib/engine/rules';
   import type { Question } from '../lib/engine/types';
-  import {
-    displayLimit,
-    formatNumber,
-    formatRange,
-    formatValue,
-    parseNumber,
-    roundNice,
-    toPos,
-    toValue,
-  } from '../lib/format';
+  import { formatNumber, formatRange, formatValue, guessStep, parseNumber, rangeFor, roundNice, spreadOptions, toPos, toValue } from '../lib/format';
+  import { haptics } from '../lib/haptics';
   import { lang, t } from '../lib/i18n';
 
   let {
@@ -20,326 +11,331 @@
     onchange,
   }: {
     q: Question;
-    /** Solo play keeps the width limit; in group games any width is allowed and the narrowest wins. */
+    /** Solo play offers only spreads within the width limit; in group games the narrowest range wins. */
     solo?: boolean;
     disabled?: boolean;
     onchange: (range: [number, number] | null) => void;
   } = $props();
 
-  const limit = $derived(displayLimit(q));
+  const spreads = $derived(spreadOptions(q, solo));
+  // The parent re-creates this component for every question, so the guess starts once:
+  // in the middle of the slider, with the middle spread.
+  const start = () => ({ guess: toValue(q, 0.5), idx: Math.floor(spreadOptions(q, solo).length / 2) });
+  let guess = $state(start().guess);
+  let spreadIdx = $state(start().idx);
+  let typing = $state(false);
+  let typed = $state('');
+  let input = $state<HTMLInputElement>();
 
-  // Start in the middle of the slider with half the allowed width.
-  function initial(): [number, number] {
-    const mid = toValue(q, 0.5);
-    if (q.scale === 'log') {
-      const r = Math.sqrt(limit);
-      return [roundNice(q, mid / Math.sqrt(r)), roundNice(q, mid * Math.sqrt(r))];
-    }
-    return [roundNice(q, mid - limit / 4), roundNice(q, mid + limit / 4)];
-  }
-
-  // The parent re-creates this component for every question, so it initialises once.
-  const start = initial();
-  let lo = $state(start[0]);
-  let hi = $state(start[1]);
-  let mode = $state<'slider' | 'type'>('slider');
-  let loText = $state('');
-  let hiText = $state('');
-  let track = $state<HTMLDivElement>();
-  let dragging: 'lo' | 'hi' | 'both' | null = null;
-  /** For dragging the whole range: where the drag started, and the range then. */
-  let grab = { p: 0, lo: 0, hi: 0, off: 0 };
-
-  const valid = $derived(Number.isFinite(lo) && Number.isFinite(hi) && lo <= hi && (q.scale !== 'log' || lo > 0));
-  const tooWide = $derived(solo && valid && !withinWidth(q, lo, hi));
+  const spread = $derived(spreads[spreadIdx]);
+  const range = $derived(rangeFor(q, guess, spread));
 
   $effect(() => {
-    onchange(valid ? [lo, hi] : null);
+    onchange([range[0], range[1]]);
   });
 
-  function setLo(v: number) {
-    v = Math.max(q.min!, Math.min(q.max!, roundNice(q, v)));
-    lo = v;
-    if (hi < lo) hi = lo;
+  const clamp = (v: number) => Math.max(q.min!, Math.min(q.max!, v));
+
+  function setGuess(v: number) {
+    if (Number.isFinite(v)) guess = clamp(roundNice(q, v));
   }
 
-  function setHi(v: number) {
-    v = Math.max(q.min!, Math.min(q.max!, roundNice(q, v)));
-    hi = v;
-    if (lo > hi) lo = hi;
+  // ---- − and + buttons: tap for one step, hold to repeat, faster the longer it's held ----
+  let timer: ReturnType<typeof setTimeout> | undefined;
+
+  function bump(dir: 1 | -1, mult = 1) {
+    // Going down from a power of ten uses the smaller step below it (1,000,000 → 990,000).
+    const step = guessStep(q, dir < 0 ? guess * 0.999999 : guess) * mult;
+    setGuess(guess + dir * step);
   }
 
-  /** Pointer position along the track, 0–1, not clamped: handles stick out past the ends. */
-  function posFromEvent(e: PointerEvent): number {
-    const r = track!.getBoundingClientRect();
-    return (e.clientX - r.left) / r.width;
-  }
-
-  function down(e: PointerEvent) {
+  function startHold(dir: 1 | -1, e: PointerEvent) {
     if (disabled) return;
-    // Stop the browser from starting a text selection, which it would then treat as a
-    // native drag-and-drop (the semi-transparent "ghost" copy of the element).
     e.preventDefault();
-    (e.target as HTMLElement).focus?.();
-    const p = posFromEvent(e);
-    const pLo = toPos(q, lo);
-    const pHi = toPos(q, hi);
-    // Handles sit outside the range: left of it moves the bottom, right of it the top,
-    // and the band between them moves the whole range.
-    const onHandle = (e.target as HTMLElement).classList.contains('handle');
-    dragging = p < pLo ? 'lo' : p > pHi ? 'hi' : 'both';
-    if (onHandle) dragging = (e.target as HTMLElement).classList.contains('lo') ? 'lo' : 'hi';
-    // Grabbing a handle keeps its offset, so the value doesn't jump to the finger.
-    const off = onHandle ? (dragging === 'lo' ? pLo : pHi) - p : 0;
-    grab = { p, lo: pLo, hi: pHi, off };
-    track!.setPointerCapture(e.pointerId);
-    if (dragging !== 'both') move(e);
+    bump(dir);
+    let n = 0;
+    const tick = (delay: number) => {
+      timer = setTimeout(() => {
+        n++;
+        bump(dir, n > 25 ? 10 : 1);
+        tick(n > 6 ? 45 : 110);
+      }, delay);
+    };
+    tick(400);
   }
 
-  function move(e: PointerEvent) {
-    if (!dragging) return;
-    const p = posFromEvent(e);
-    const at = Math.max(0, Math.min(1, p + grab.off));
-    if (dragging === 'lo') setLo(toValue(q, at));
-    else if (dragging === 'hi') setHi(toValue(q, at));
-    else {
-      const d = Math.max(-grab.lo, Math.min(1 - grab.hi, p - grab.p));
-      const nLo = toValue(q, grab.lo + d);
-      lo = Math.max(q.min!, nLo);
-      hi = Math.max(lo, Math.min(q.max!, toValue(q, grab.hi + d)));
-    }
+  function stopHold() {
+    clearTimeout(timer);
+    timer = undefined;
   }
 
-  function up() {
-    dragging = null;
-  }
-
-  function key(which: 'lo' | 'hi', e: KeyboardEvent) {
+  // ---- typing the guess ----
+  function startTyping() {
     if (disabled) return;
-    const step = e.shiftKey ? 0.05 : 0.01;
-    const d = e.key === 'ArrowRight' || e.key === 'ArrowUp' ? step : e.key === 'ArrowLeft' || e.key === 'ArrowDown' ? -step : 0;
-    if (!d) return;
-    e.preventDefault();
-    if (which === 'lo') setLo(toValue(q, toPos(q, lo) + d));
-    else setHi(toValue(q, toPos(q, hi) + d));
+    typed = formatNumber(guess, $lang, q.unit);
+    typing = true;
+    queueMicrotask(() => {
+      input?.focus();
+      input?.select();
+    });
   }
 
-  function toTyping() {
-    loText = formatNumber(lo, $lang, q.unit);
-    hiText = formatNumber(hi, $lang, q.unit);
-    mode = 'type';
+  function commitTyping() {
+    setGuess(parseNumber(typed, $lang));
+    typing = false;
   }
 
-  function typed() {
-    const a = parseNumber(loText, $lang);
-    const b = parseNumber(hiText, $lang);
-    lo = a;
-    hi = b;
+  function pickSpread(i: number) {
+    if (disabled || i === spreadIdx) return;
+    spreadIdx = i;
+    haptics.tap();
   }
 
-  function toSlider() {
-    if (valid) {
-      setLo(lo);
-      setHi(hi);
-    } else {
-      [lo, hi] = initial();
-    }
-    mode = 'slider';
+  const widthUnit = $derived(q.unit === 'year' ? 'years' : q.unit);
+  function spreadLabel(s: number): string {
+    if (q.scale === 'log') return `×${formatNumber(s, $lang)}`;
+    if (s === 0) return $t('q.exact');
+    return `±${formatValue(s, widthUnit, $lang)}`;
   }
 
-  const limitText = $derived(
-    !solo
-      ? $t('q.narrowestWins')
-      : q.scale === 'log'
-      ? $t('q.maxRatio', { ratio: formatNumber(limit, $lang) })
-      : $t('q.maxWidth', {
-          limit: formatValue(
-            ['year', 'years', 'count', 'people', 'days'].includes(q.unit ?? '') ? Math.floor(limit) : limit,
-            q.unit === 'year' ? 'years' : q.unit,
-            $lang,
-          ),
-        }),
-  );
+  const SLIDER_STEPS = 1000;
 </script>
 
 <div class="ballpark" class:disabled>
-  <div class="readout" aria-live="polite">
-    {#if valid}{formatRange(lo, hi, q.unit, $lang)}{:else}–{/if}
-  </div>
-
-  {#if mode === 'slider'}
-    <div
-      class="track"
-      bind:this={track}
-      onpointerdown={down}
-      ondragstart={(e) => e.preventDefault()}
-      onpointermove={move}
-      onpointerup={up}
-      onpointercancel={up}
-      role="presentation"
+  <div class="label">{$t('q.guess')}</div>
+  <div class="guess-row">
+    <button
+      class="step"
+      aria-label={$t('q.guessDown')}
+      {disabled}
+      onpointerdown={(e) => startHold(-1, e)}
+      onpointerup={stopHold}
+      onpointerleave={stopHold}
+      onpointercancel={stopHold}
+      onclick={(e) => e.detail === 0 && bump(-1)}
+      oncontextmenu={(e) => e.preventDefault()}>−</button
     >
-      <div class="rail"></div>
-      <div class="fill" style="left:{toPos(q, lo) * 100}%; width:{(toPos(q, hi) - toPos(q, lo)) * 100}%"></div>
-      <div
-        class="handle lo"
-        style="left:{toPos(q, lo) * 100}%"
-        role="slider"
-        tabindex={disabled ? -1 : 0}
-        aria-label={$t('q.lowHandle')}
-        aria-valuemin={q.min}
-        aria-valuemax={q.max}
-        aria-valuenow={lo}
-        aria-valuetext={formatValue(lo, q.unit, $lang)}
-        aria-disabled={disabled}
-        onkeydown={(e) => key('lo', e)}
-      ></div>
-      <div
-        class="handle hi"
-        style="left:{toPos(q, hi) * 100}%"
-        role="slider"
-        tabindex={disabled ? -1 : 0}
-        aria-label={$t('q.highHandle')}
-        aria-valuemin={q.min}
-        aria-valuemax={q.max}
-        aria-valuenow={hi}
-        aria-valuetext={formatValue(hi, q.unit, $lang)}
-        aria-disabled={disabled}
-        onkeydown={(e) => key('hi', e)}
-      ></div>
-    </div>
-    <div class="ends muted small">
-      <span>{formatValue(q.min!, q.unit, $lang)}</span>
-      <span>{formatValue(q.max!, q.unit, $lang)}</span>
-    </div>
-  {:else}
-    <div class="typed">
-      <label>
-        <span class="label">{$t('q.low')}</span>
-        <input class="text-input" inputmode="decimal" bind:value={loText} oninput={typed} {disabled} />
-      </label>
-      <label>
-        <span class="label">{$t('q.high')}</span>
-        <input class="text-input" inputmode="decimal" bind:value={hiText} oninput={typed} {disabled} />
-      </label>
-    </div>
-    {#if !valid}<p class="warn">{$t('q.invalidRange')}</p>{/if}
-  {/if}
-
-  <div class="row small">
-    <span class="muted">{limitText}</span>
-    <span class="spacer"></span>
-    {#if !disabled}
-      <button class="btn-ghost link" onclick={mode === 'slider' ? toTyping : toSlider}>
-        {mode === 'slider' ? $t('q.typeRange') : $t('q.useSlider')}
+    {#if typing}
+      <input
+        class="text-input guess-input"
+        inputmode="decimal"
+        enterkeyhint="done"
+        aria-label={$t('q.guess')}
+        bind:this={input}
+        bind:value={typed}
+        onblur={commitTyping}
+        onkeydown={(e) => e.key === 'Enter' && input?.blur()}
+      />
+    {:else}
+      <button class="guess" onclick={startTyping} {disabled} aria-label="{$t('q.guess')}: {formatValue(guess, q.unit, $lang)}. {$t('q.tapToType')}">
+        {formatValue(guess, q.unit, $lang)}
       </button>
     {/if}
+    <button
+      class="step"
+      aria-label={$t('q.guessUp')}
+      {disabled}
+      onpointerdown={(e) => startHold(1, e)}
+      onpointerup={stopHold}
+      onpointerleave={stopHold}
+      onpointercancel={stopHold}
+      onclick={(e) => e.detail === 0 && bump(1)}
+      oncontextmenu={(e) => e.preventDefault()}>+</button
+    >
   </div>
-  {#if tooWide}<p class="warn" role="alert">⚠ {$t('q.tooWide')}</p>{/if}
+
+  <div class="track">
+    <div class="rail"></div>
+    <div class="band" style="left:{toPos(q, range[0]) * 100}%; width:{(toPos(q, range[1]) - toPos(q, range[0])) * 100}%"></div>
+    <input
+      type="range"
+      min="0"
+      max={SLIDER_STEPS}
+      step="1"
+      value={Math.round(toPos(q, guess) * SLIDER_STEPS)}
+      oninput={(e) => setGuess(toValue(q, Number(e.currentTarget.value) / SLIDER_STEPS))}
+      aria-label={$t('q.guess')}
+      aria-valuetext={formatValue(guess, q.unit, $lang)}
+      {disabled}
+    />
+  </div>
+  <div class="ends muted small">
+    <span>{formatValue(q.min!, q.unit, $lang)}</span>
+    <span>{formatValue(q.max!, q.unit, $lang)}</span>
+  </div>
+
+  <div class="label" id="spread-label">{$t('q.spread')}</div>
+  <div class="spreads" role="radiogroup" aria-labelledby="spread-label">
+    {#each spreads as s, i (s)}
+      <button class="chip" role="radio" aria-checked={i === spreadIdx} {disabled} onclick={() => pickSpread(i)}>{spreadLabel(s)}</button>
+    {/each}
+  </div>
+
+  <div class="readout" aria-live="polite">
+    <span class="muted small">{$t('q.yourRange')}</span>
+    {formatRange(range[0], range[1], q.unit, $lang)}
+  </div>
+  {#if !solo}<p class="muted small note">{$t('q.narrowestWins')}</p>{/if}
 </div>
 
 <style>
   .ballpark {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 8px;
   }
-  .readout {
-    text-align: center;
-    font-size: 1.5rem;
-    font-weight: 800;
-    color: var(--gold);
-    font-variant-numeric: tabular-nums;
-  }
-  .track,
-  .track * {
+  .ballpark button,
+  .track {
     user-select: none;
     -webkit-user-select: none;
-    -webkit-user-drag: none;
     -webkit-touch-callout: none;
+  }
+  .guess-row {
+    display: grid;
+    grid-template-columns: 56px 1fr 56px;
+    gap: 10px;
+    align-items: center;
+  }
+  .step {
+    height: 56px;
+    border-radius: 16px;
+    border: 2px solid var(--gold-2);
+    background: linear-gradient(180deg, #fff6d8, #f0d78a);
+    color: var(--ink);
+    font-size: 1.9rem;
+    font-weight: 800;
+    line-height: 1;
+    touch-action: manipulation;
+  }
+  .step:active:not([disabled]) {
+    transform: translateY(1px);
+    filter: brightness(0.95);
+  }
+  .guess,
+  .guess-input {
+    height: 56px;
+    font-size: 1.6rem;
+    font-weight: 800;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+  }
+  .guess {
+    border-radius: 14px;
+    border: 1px dashed var(--line);
+    background: rgba(0, 0, 0, 0.25);
+    color: var(--gold);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
   .track {
     position: relative;
-    height: 56px;
-    touch-action: none;
-    margin: 0 40px;
+    height: 40px;
+    margin-top: 4px;
   }
   .rail,
-  .fill {
+  .band {
     position: absolute;
     top: 50%;
-    height: 10px;
-    margin-top: -5px;
     border-radius: 999px;
+    pointer-events: none;
   }
   .rail {
-    left: -40px;
-    right: -40px;
+    height: 10px;
+    margin-top: -5px;
+    left: 0;
+    right: 0;
     background: rgba(0, 0, 0, 0.4);
     border: 1px solid var(--line);
   }
-  .fill {
+  /* Taller than the knob, so even a narrow range shows either side of it. */
+  .band {
+    height: 38px;
+    margin-top: -19px;
+    border-radius: 10px;
     background: var(--gold);
-    min-width: 4px;
+    opacity: 0.35;
+    min-width: 6px;
   }
-  .handle {
+  input[type='range'] {
     position: absolute;
-    top: 50%;
-    width: 38px;
-    height: 48px;
-    margin-top: -24px;
-    background: linear-gradient(180deg, #fff6d8, #f0d78a);
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    background: transparent;
+    -webkit-appearance: none;
+    appearance: none;
+    touch-action: pan-y;
+  }
+  input[type='range']::-webkit-slider-runnable-track {
+    background: transparent;
+    height: 100%;
+  }
+  input[type='range']::-moz-range-track {
+    background: transparent;
+  }
+  input[type='range']::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 30px;
+    height: 30px;
+    margin-top: 5px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 40% 35%, #fff6d8, #f0d78a);
     border: 3px solid var(--gold-2);
     box-shadow: 0 3px 8px rgba(0, 0, 0, 0.5);
   }
-  .handle.lo {
-    transform: translateX(-100%);
-    border-radius: 24px 4px 4px 24px;
-  }
-  .handle.hi {
-    border-radius: 4px 24px 24px 4px;
-  }
-  .handle::after {
-    content: '';
-    position: absolute;
-    top: 12px;
-    bottom: 12px;
-    width: 3px;
-    border-radius: 2px;
-    background: var(--gold-2);
-  }
-  .handle.lo::after {
-    right: 6px;
-  }
-  .handle.hi::after {
-    left: 6px;
-  }
-  .fill {
-    cursor: grab;
-  }
-  .disabled .handle {
-    opacity: 0.7;
+  input[type='range']::-moz-range-thumb {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 40% 35%, #fff6d8, #f0d78a);
+    border: 3px solid var(--gold-2);
   }
   .ends {
     display: flex;
     justify-content: space-between;
+    margin-top: -4px;
   }
-  .typed {
+  .spreads {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
+    grid-template-columns: repeat(auto-fit, minmax(72px, 1fr));
+    gap: 8px;
   }
-  .warn {
-    color: #ffd2cc;
-    background: var(--wrong-bg);
-    border-radius: 10px;
-    padding: 6px 10px;
-    margin: 0;
-    font-weight: 600;
+  .chip {
+    min-height: 44px;
+    padding: 6px 4px;
+    font-size: 0.95rem;
+    white-space: nowrap;
+    border-radius: 999px;
+    border: 2px solid var(--line);
+    background: rgba(0, 0, 0, 0.25);
+    color: var(--text);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
   }
-  .link {
-    background: none;
-    border: none;
-    text-decoration: underline;
+  .chip[aria-checked='true'] {
+    background: var(--gold);
+    border-color: var(--gold-2);
+    color: var(--ink);
+  }
+  .readout {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 6px;
+    font-size: 1.35rem;
+    font-weight: 800;
     color: var(--gold);
+    font-variant-numeric: tabular-nums;
+  }
+  .note {
+    margin: 0;
+    text-align: center;
+  }
+  .disabled .step,
+  .disabled .chip,
+  .disabled input[type='range'] {
+    opacity: 0.6;
   }
 </style>

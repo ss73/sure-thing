@@ -135,3 +135,35 @@ describe('option order', () => {
     expect([...optionOrder('g1', 'geo-001')].sort()).toEqual([0, 1, 2, 3]);
   });
 });
+
+import { rangeFor, spreadOptions } from '../src/lib/format';
+import { withinWidth as fits } from '../src/lib/engine/rules';
+
+describe('ballpark guess and spread', () => {
+  const years = { id: 'y', category: 'c', type: 'ballpark', difficulty: 1, unit: 'year', scale: 'linear', min: 1800, max: 2020, answer_num: 1900 } as never;
+  const area = { id: 'a', category: 'c', type: 'ballpark', difficulty: 1, unit: 'km2', scale: 'log', min: 500000, max: 50000000, answer_num: 9e6 } as never;
+  const pct = { id: 'p', category: 'c', type: 'ballpark', difficulty: 1, unit: 'percent', scale: 'linear', min: 0, max: 100, answer_num: 30 } as never;
+
+  it('offers 1-2-5 spreads, with an exact guess for whole units', () => {
+    expect(spreadOptions(years, false)).toEqual([0, 1, 2, 5, 10, 20, 50]);
+    expect(spreadOptions(pct, false)).toEqual([0.5, 1, 2, 5, 10, 20]);
+    expect(spreadOptions(area, false)).toEqual([1.1, 1.25, 1.5, 2, 3, 5, 10]);
+  });
+
+  it('in solo offers only spreads within the width limit, the widest allowed included', () => {
+    for (const q of [years, pct, area]) {
+      const opts = spreadOptions(q, true);
+      const guess = q === area ? 5e6 : q === years ? 1900 : 50;
+      for (const s of opts) expect(fits(q, ...rangeFor(q, guess, s))).toBe(true);
+    }
+    expect(spreadOptions(years, true)).toEqual([0, 1, 2, 5, 10]);
+    expect(spreadOptions(pct, true)).toEqual([0.5, 1, 2, 5]);
+    expect(spreadOptions(area, true)).toEqual([1.1, 1.25, 1.41]);
+  });
+
+  it('builds the range around the guess, kept inside the limits', () => {
+    expect(rangeFor(years, 1900, 5)).toEqual([1895, 1905]);
+    expect(rangeFor(years, 1802, 5)).toEqual([1800, 1807]);
+    expect(rangeFor(area, 4e6, 2)).toEqual([2e6, 8e6]);
+  });
+});

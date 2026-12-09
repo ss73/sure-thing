@@ -137,3 +137,64 @@ export function parseNumber(s: string, lang: string): number {
   else t = t.replace(/,/g, '');
   return t === '' ? NaN : Number(t);
 }
+
+// ---------- ballpark guess and spread ----------
+
+const LOG_FACTORS = [1.1, 1.25, 1.5, 2, 3, 5, 10];
+
+function wholeUnit(q: Question): boolean {
+  return WHOLE.has(q.unit ?? '') || q.unit === 'years' || q.unit === 'days';
+}
+
+/**
+ * Spread choices for a ballpark question: how far either side of the guess the range reaches.
+ * Linear scale: half-widths in 1-2-5 steps (0 means an exact guess, for whole-number units).
+ * Log scale: factors, so the range runs from guess ÷ f to guess × f.
+ * In solo play only spreads within the width limit are offered, the widest allowed one included.
+ */
+export function spreadOptions(q: Question, solo: boolean): number[] {
+  if (q.scale === 'log') {
+    if (!solo) return LOG_FACTORS;
+    const maxF = Math.sqrt(displayLimit(q));
+    const out = LOG_FACTORS.filter((f) => f <= maxF + 1e-9);
+    const top = Math.floor(maxF * 100) / 100;
+    if (!out.length || out[out.length - 1] < maxF / 1.1) out.push(top);
+    return out;
+  }
+  const span = q.max! - q.min!;
+  const whole = wholeUnit(q);
+  const from = Math.max(span / 250, whole ? 1 : 0);
+  const out: number[] = whole ? [0] : [];
+  for (let e = Math.floor(Math.log10(from || 1)); out.length < 12; e++) {
+    for (const m of [1, 2, 5]) {
+      const v = clean(m * Math.pow(10, e));
+      if (v >= from - 1e-9 && v <= span / 4 + 1e-9) out.push(v);
+    }
+    if (Math.pow(10, e) > span) break;
+  }
+  if (!solo) return out;
+  const half = displayLimit(q) / 2;
+  const allowed = out.filter((v) => v <= half + 1e-9);
+  const last = allowed[allowed.length - 1] ?? 0;
+  if (last < half / 1.2) {
+    // Rounded down, so the widest chip stays within the limit.
+    const unit = whole ? 1 : Math.pow(10, Math.floor(Math.log10(half)) - 1);
+    const top = clean(Math.floor(half / unit) * unit);
+    if (top > last) allowed.push(top);
+  }
+  return allowed;
+}
+
+/** The range for a guess and a spread, kept inside the question's limits. */
+export function rangeFor(q: Question, guess: number, spread: number): [number, number] {
+  const lo = q.scale === 'log' ? guess / spread : guess - spread;
+  const hi = q.scale === 'log' ? guess * spread : guess + spread;
+  const nice = (v: number) => (q.scale === 'log' ? Number(v.toPrecision(3)) : clean(v));
+  return [Math.max(q.min!, nice(lo)), Math.min(q.max!, nice(hi))];
+}
+
+/** Step for the − and + buttons next to the guess. */
+export function guessStep(q: Question, guess: number): number {
+  if (q.scale === 'log') return Math.pow(10, Math.floor(Math.log10(Math.abs(guess) || 1)) - 1);
+  return stepFor(q, guess);
+}
