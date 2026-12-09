@@ -1,0 +1,2608 @@
+[
+  {
+    "id": "food-001",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Saffron",
+    "en": {
+      "text": "Saffron threads are the dried parts of a crocus flower. Which parts?",
+      "options": [
+        "The seeds",
+        "The petals",
+        "The roots",
+        "The stigmas"
+      ],
+      "explanation": "Each flower has only three red stigmas, which are picked by hand. That is why saffron costs more by weight than almost any other spice."
+    },
+    "sv": {
+      "text": "Saffranstrådar är torkade delar av en krokusblomma. Vilka delar?",
+      "options": [
+        "Fröna",
+        "Kronbladen",
+        "Rötterna",
+        "Pistillmärkena"
+      ],
+      "explanation": "Varje blomma har bara tre röda pistillmärken som plockas för hand. Därför är saffran en av de dyraste kryddorna per gram."
+    }
+  },
+  {
+    "id": "food-002",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Cinnamon_roll",
+    "en": {
+      "text": "Besides cinnamon, which spice usually goes into the dough of a Swedish kanelbulle?",
+      "options": [
+        "Ginger",
+        "Clove",
+        "Cardamom",
+        "Nutmeg"
+      ],
+      "explanation": "Cardamom in the dough is what sets the Swedish bun apart from the American cinnamon roll. Nordic bakers use the spice far more than most of Europe."
+    },
+    "sv": {
+      "text": "Vilken krydda utöver kanel brukar finnas i degen till en svensk kanelbulle?",
+      "options": [
+        "Ingefära",
+        "Kryddnejlika",
+        "Kardemumma",
+        "Muskot"
+      ],
+      "explanation": "Kardemumman i degen skiljer den svenska bullen från den amerikanska cinnamon rollen. I Norden bakar man med kardemumma mer än nästan överallt annars i Europa."
+    }
+  },
+  {
+    "id": "food-003",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Surstr%C3%B6mming",
+    "en": {
+      "text": "Surströmming, Sweden's famously smelly delicacy, is fermented…",
+      "options": [
+        "Salmon",
+        "Mackerel",
+        "Cod",
+        "Baltic herring"
+      ],
+      "explanation": "Strömming is the smaller Baltic Sea herring. It keeps fermenting inside the can, which is why the tins often bulge."
+    },
+    "sv": {
+      "text": "Surströmming, Sveriges mest ökända delikatess, är fermenterad…",
+      "options": [
+        "lax",
+        "makrill",
+        "torsk",
+        "strömming"
+      ],
+      "explanation": "Strömming är den mindre sillen från Östersjön. Den fortsätter jäsa i burken, och därför buktar burkarna ofta ut."
+    }
+  },
+  {
+    "id": "food-004",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Sm%C3%B6rg%C3%A5sbord",
+    "en": {
+      "text": "In 'smörgås', 'gås' literally means goose. What did the word come to mean in this context?",
+      "options": [
+        "A goose-shaped loaf",
+        "Goose fat used as spread",
+        "Small lumps of butter formed when churning",
+        "The crust of the bread"
+      ],
+      "explanation": "The floating butter lumps were just the right size to flatten onto bread, so smörgås came to mean buttered bread. A smörgåsbord is simply a table of them."
+    },
+    "sv": {
+      "text": "I ordet ”smörgås” betyder ”gås” egentligen just gås. Vad kom ordet att syfta på här?",
+      "options": [
+        "Ett gåsformat bröd",
+        "Gåsfett som bredbart pålägg",
+        "Små smörklumpar som bildas vid kärning",
+        "Brödets skorpa"
+      ],
+      "explanation": "Smörklumparna som flöt upp var lagom stora att breda ut på bröd, så smörgås kom att betyda bröd med smör. Ett smörgåsbord är helt enkelt ett bord med sådana."
+    }
+  },
+  {
+    "id": "food-005",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Lingonberry",
+    "en": {
+      "text": "Which berry, as a jam, traditionally goes with Swedish meatballs?",
+      "options": [
+        "Blueberry",
+        "Cloudberry",
+        "Raspberry",
+        "Lingonberry"
+      ],
+      "explanation": "Lingonberries keep so well that people once stored them whole in bottles of water, with no sugar."
+    },
+    "sv": {
+      "text": "Vilket bär serveras traditionellt som sylt till svenska köttbullar?",
+      "options": [
+        "Blåbär",
+        "Hjortron",
+        "Hallon",
+        "Lingon"
+      ],
+      "explanation": "Lingon håller sig så bra att man förr förvarade dem hela i flaskor med vatten, helt utan socker."
+    }
+  },
+  {
+    "id": "food-006",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Cappuccino",
+    "en": {
+      "text": "The cappuccino is named after…",
+      "options": [
+        "An Italian town called Cappuccia",
+        "A small cap of foam, 'cappuccio'",
+        "The inventor, Luigi Cappuccino",
+        "Capuchin friars, for the colour of their robes"
+      ],
+      "explanation": "The milky brown colour reminded people of the habits worn by Capuchin monks."
+    },
+    "sv": {
+      "text": "Cappuccinon har fått sitt namn efter…",
+      "options": [
+        "en italiensk stad som heter Cappuccia",
+        "en liten skummössa, ”cappuccio”",
+        "uppfinnaren Luigi Cappuccino",
+        "kapucinermunkar och färgen på deras dräkter"
+      ],
+      "explanation": "Den mjölkbruna färgen påminde om de kåpor som kapucinermunkarna bar."
+    }
+  },
+  {
+    "id": "food-007",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Coffee",
+    "en": {
+      "text": "The earliest credible evidence of people drinking coffee, from the 1400s, comes from which country?",
+      "options": [
+        "Brazil",
+        "Ethiopia",
+        "Yemen",
+        "India"
+      ],
+      "explanation": "The first reliable accounts describe Sufi communities in Yemen drinking it in the mid-15th century."
+    },
+    "sv": {
+      "text": "De tidigaste trovärdiga beläggen för att människor drack kaffe, från 1400-talet, kommer från vilket land?",
+      "options": [
+        "Brasilien",
+        "Etiopien",
+        "Jemen",
+        "Indien"
+      ],
+      "explanation": "De första pålitliga skildringarna beskriver sufiska grupper i Jemen som drack kaffe i mitten av 1400-talet."
+    }
+  },
+  {
+    "id": "food-008",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Tequila",
+    "en": {
+      "text": "Tequila is distilled from which plant?",
+      "options": [
+        "Sugar cane",
+        "Corn",
+        "Blue agave",
+        "Cactus pear"
+      ],
+      "explanation": "It is named after the town of Tequila in the Mexican state of Jalisco. Agave is a succulent, not a cactus."
+    },
+    "sv": {
+      "text": "Tequila destilleras från vilken växt?",
+      "options": [
+        "Sockerrör",
+        "Majs",
+        "Blå agave",
+        "Fikonkaktus"
+      ],
+      "explanation": "Spriten har fått sitt namn efter staden Tequila i den mexikanska delstaten Jalisco. Agave är en suckulent, inte en kaktus."
+    }
+  },
+  {
+    "id": "food-009",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Roquefort",
+    "en": {
+      "text": "In 1925, which cheese became the first in France to get the protected AOC origin label?",
+      "options": [
+        "Roquefort",
+        "Brie de Meaux",
+        "Camembert",
+        "Comté"
+      ],
+      "explanation": "Roquefort must ripen in the natural Combalou caves at Roquefort-sur-Soulzon. A royal monopoly on ripening it there dates back to 1411."
+    },
+    "sv": {
+      "text": "Vilken ost blev 1925 först i Frankrike med den skyddade ursprungsmärkningen AOC?",
+      "options": [
+        "Roquefort",
+        "Brie de Meaux",
+        "Camembert",
+        "Comté"
+      ],
+      "explanation": "Roquefort måste mogna i de naturliga Combalougrottorna i Roquefort-sur-Soulzon. Ett kungligt monopol på att lagra osten där gavs redan 1411."
+    }
+  },
+  {
+    "id": "food-010",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Croissant",
+    "en": {
+      "text": "The croissant was inspired by the kipferl, a crescent-shaped pastry from which country?",
+      "options": [
+        "Hungary",
+        "Switzerland",
+        "Austria",
+        "Turkey"
+      ],
+      "explanation": "French bakers swapped the kipferl's dough for a buttery laminated dough. The popular stories about who invented the shape have no contemporary sources."
+    },
+    "sv": {
+      "text": "Croissanten inspirerades av kipferl, ett halvmåneformat bakverk från vilket land?",
+      "options": [
+        "Ungern",
+        "Schweiz",
+        "Österrike",
+        "Turkiet"
+      ],
+      "explanation": "Franska bagare bytte ut kipferlns deg mot en smörig, laminerad deg. De populära historierna om vem som hittade på formen saknar samtida källor."
+    }
+  },
+  {
+    "id": "food-011",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Potato",
+    "en": {
+      "text": "Where was the potato first domesticated?",
+      "options": [
+        "Ireland",
+        "The Mexican highlands",
+        "The Ethiopian highlands",
+        "The Andes, in today's Peru and Bolivia"
+      ],
+      "explanation": "It happened roughly 7,000 to 10,000 years ago. The Spanish brought potatoes to Europe in the second half of the 1500s."
+    },
+    "sv": {
+      "text": "Var odlades potatisen först?",
+      "options": [
+        "På Irland",
+        "I Mexikos högland",
+        "I Etiopiens högland",
+        "I Anderna, i dagens Peru och Bolivia"
+      ],
+      "explanation": "Det skedde för ungefär 7 000–10 000 år sedan. Spanjorerna förde potatisen till Europa under andra halvan av 1500-talet."
+    }
+  },
+  {
+    "id": "food-012",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Vanilla",
+    "en": {
+      "text": "Vanilla comes from the pods of which kind of plant?",
+      "options": [
+        "A cactus",
+        "A legume",
+        "A palm",
+        "An orchid"
+      ],
+      "explanation": "Vanilla orchids are native to Mexico and Central and South America. Outside their home range the flowers must be pollinated by hand."
+    },
+    "sv": {
+      "text": "Vanilj kommer från fröskidor från vilken sorts växt?",
+      "options": [
+        "En kaktus",
+        "En baljväxt",
+        "En palm",
+        "En orkidé"
+      ],
+      "explanation": "Vaniljorkidén kommer från Mexiko och Central- och Sydamerika. Utanför hemtrakterna måste blommorna pollineras för hand."
+    }
+  },
+  {
+    "id": "food-013",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Scoville_scale",
+    "en": {
+      "text": "Which compound makes chilli peppers taste hot?",
+      "options": [
+        "Tannin",
+        "Caffeine",
+        "Capsaicin",
+        "Menthol"
+      ],
+      "explanation": "Capsaicin and its close relatives are what the Scoville scale measures. Black pepper gets its heat from a different compound."
+    },
+    "sv": {
+      "text": "Vilket ämne gör att chili smakar starkt?",
+      "options": [
+        "Tannin",
+        "Koffein",
+        "Kapsaicin",
+        "Mentol"
+      ],
+      "explanation": "Det är kapsaicin och närbesläktade ämnen som Scovilleskalan mäter. Svartpeppar får sin hetta från ett annat ämne."
+    }
+  },
+  {
+    "id": "food-014",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Black_pepper",
+    "en": {
+      "text": "Which compound gives black pepper its bite?",
+      "options": [
+        "Allicin",
+        "Gingerol",
+        "Capsaicin",
+        "Piperine"
+      ],
+      "explanation": "Black pepper is roughly 5 to 10 percent piperine by weight. Black, green and white pepper all come from the same vine."
+    },
+    "sv": {
+      "text": "Vilket ämne ger svartpeppar dess hetta?",
+      "options": [
+        "Allicin",
+        "Gingerol",
+        "Kapsaicin",
+        "Piperin"
+      ],
+      "explanation": "Svartpeppar består till ungefär 5–10 procent av piperin. Svart, grön och vit peppar kommer alla från samma klätterväxt."
+    }
+  },
+  {
+    "id": "food-015",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Nutmeg",
+    "en": {
+      "text": "Mace is the red, lacy covering around the seed of which other spice?",
+      "options": [
+        "Nutmeg",
+        "Clove",
+        "Star anise",
+        "Cardamom"
+      ],
+      "explanation": "One tree gives two spices: nutmeg from the seed and mace from its covering. The tree is native to the Banda Islands in Indonesia."
+    },
+    "sv": {
+      "text": "Muskotblomma är det röda, spetsliknande höljet runt fröet till vilken annan krydda?",
+      "options": [
+        "Muskotnöt",
+        "Kryddnejlika",
+        "Stjärnanis",
+        "Kardemumma"
+      ],
+      "explanation": "Ett och samma träd ger två kryddor: muskotnöt från fröet och muskotblomma från höljet. Trädet kommer från Bandaöarna i Indonesien."
+    }
+  },
+  {
+    "id": "food-016",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Kiwifruit",
+    "en": {
+      "text": "The kiwifruit is native to which country?",
+      "options": [
+        "Chile",
+        "China",
+        "Australia",
+        "New Zealand"
+      ],
+      "explanation": "It was sold as the 'Chinese gooseberry' until New Zealand exporters renamed it after their national bird."
+    },
+    "sv": {
+      "text": "Kiwifrukten kommer ursprungligen från vilket land?",
+      "options": [
+        "Chile",
+        "Kina",
+        "Australien",
+        "Nya Zeeland"
+      ],
+      "explanation": "Den såldes som ”kinesiskt krusbär” tills exportörer på Nya Zeeland döpte om den efter landets nationalfågel."
+    }
+  },
+  {
+    "id": "food-017",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Pepsi",
+    "en": {
+      "text": "What was Pepsi called when it was first sold in 1893?",
+      "options": [
+        "Pep Cola",
+        "Doctor's Tonic",
+        "Carolina Fizz",
+        "Brad's Drink"
+      ],
+      "explanation": "Pharmacist Caleb Bradham named it after himself. It became Pepsi-Cola in 1898."
+    },
+    "sv": {
+      "text": "Vad hette Pepsi när den först såldes 1893?",
+      "options": [
+        "Pep Cola",
+        "Doctor's Tonic",
+        "Carolina Fizz",
+        "Brad's Drink"
+      ],
+      "explanation": "Apotekaren Caleb Bradham döpte drycken efter sig själv. Den bytte namn till Pepsi-Cola 1898."
+    }
+  },
+  {
+    "id": "food-018",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Fanta",
+    "en": {
+      "text": "Fanta was first created during the Second World War in which country?",
+      "options": [
+        "United States",
+        "Switzerland",
+        "Germany",
+        "Italy"
+      ],
+      "explanation": "A trade embargo stopped Coca-Cola syrup reaching Nazi Germany, so the local bottler made a drink from whey, apple pomace and other leftovers. The name comes from 'Fantasie'."
+    },
+    "sv": {
+      "text": "Fanta skapades under andra världskriget i vilket land?",
+      "options": [
+        "USA",
+        "Schweiz",
+        "Tyskland",
+        "Italien"
+      ],
+      "explanation": "Ett handelsembargo stoppade Coca-Colas sirap till Nazityskland, så den lokala tappningen gjorde en dryck av vassla, äppelrester och annat. Namnet kommer från ”Fantasie”."
+    }
+  },
+  {
+    "id": "food-019",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Ketchup",
+    "en": {
+      "text": "One leading theory traces the word 'ketchup' to a southern Chinese term. What did that term describe?",
+      "options": [
+        "Rice vinegar",
+        "Soy sauce",
+        "Tomato paste",
+        "Brine from pickled fish"
+      ],
+      "explanation": "The Hokkien word was defined in an 1873 dictionary as brine of pickled fish or shellfish. The first known tomato ketchup recipe appeared in 1812."
+    },
+    "sv": {
+      "text": "En vanlig teori härleder ordet ”ketchup” till ett sydkinesiskt ord. Vad betydde det?",
+      "options": [
+        "Risvinäger",
+        "Sojasås",
+        "Tomatpuré",
+        "Lake från inlagd fisk"
+      ],
+      "explanation": "En ordbok från 1873 förklarar hokkienordet som lake från inlagd fisk eller skaldjur. Det första kända receptet på tomatketchup kom 1812."
+    }
+  },
+  {
+    "id": "food-020",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Caesar_salad",
+    "en": {
+      "text": "In which country was the Caesar salad created?",
+      "options": [
+        "Mexico",
+        "Italy",
+        "United States",
+        "Spain"
+      ],
+      "explanation": "Italian immigrant Caesar Cardini is credited with making it at his restaurant in Tijuana, just across the border from California."
+    },
+    "sv": {
+      "text": "I vilket land skapades caesarsalladen?",
+      "options": [
+        "Mexiko",
+        "Italien",
+        "USA",
+        "Spanien"
+      ],
+      "explanation": "Den italienska invandraren Caesar Cardini anses ha gjort den på sin restaurang i Tijuana, strax söder om gränsen till Kalifornien."
+    }
+  },
+  {
+    "id": "food-021",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Hawaiian_pizza",
+    "en": {
+      "text": "Where was the Hawaiian pizza, with ham and pineapple, invented?",
+      "options": [
+        "Canada",
+        "Italy",
+        "Australia",
+        "Hawaii"
+      ],
+      "explanation": "Greek-born Sam Panopoulos first served it at his restaurant in Chatham, Ontario."
+    },
+    "sv": {
+      "text": "Var uppfanns Hawaiipizzan med skinka och ananas?",
+      "options": [
+        "I Kanada",
+        "I Italien",
+        "I Australien",
+        "På Hawaii"
+      ],
+      "explanation": "Grekfödde Sam Panopoulos serverade den först på sin restaurang i Chatham i Ontario."
+    }
+  },
+  {
+    "id": "food-022",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Gravlax",
+    "en": {
+      "text": "The 'grav' in gravlax comes from a Nordic word meaning what?",
+      "options": [
+        "To dig",
+        "Raw",
+        "Heavy",
+        "Grey"
+      ],
+      "explanation": "Medieval fishermen salted salmon and buried it in the sand above the high-tide line to ferment lightly. Today it is simply cured with salt, sugar and dill."
+    },
+    "sv": {
+      "text": "Ledet ”grav” i gravlax kommer från ett nordiskt ord med vilken betydelse?",
+      "options": [
+        "Att gräva",
+        "Rå",
+        "Tung",
+        "Grå"
+      ],
+      "explanation": "Medeltida fiskare saltade laxen och grävde ner den i sanden ovanför strandkanten där den fick jäsa lätt. I dag gravas den bara med salt, socker och dill."
+    }
+  },
+  {
+    "id": "food-023",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Lutefisk",
+    "en": {
+      "text": "Before being rinsed and cooked, lutfisk is soaked in what?",
+      "options": [
+        "Vinegar",
+        "Birch sap",
+        "Sea water",
+        "Lye"
+      ],
+      "explanation": "Dried whitefish, usually cod, soaks first in water, then in lye, then in fresh water again before cooking."
+    },
+    "sv": {
+      "text": "Vad blötläggs lutfisk i innan den sköljs och tillagas?",
+      "options": [
+        "Ättika",
+        "Björksav",
+        "Havsvatten",
+        "Lut"
+      ],
+      "explanation": "Torkad vitfisk, oftast torsk, läggs först i vatten, sedan i lut och sedan i färskt vatten igen innan den tillagas."
+    }
+  },
+  {
+    "id": "food-024",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Semla",
+    "en": {
+      "text": "Which Swedish king is said to have died in 1771 after a huge meal finished off with semlor?",
+      "options": [
+        "Karl XII",
+        "Gustav III",
+        "Adolf Fredrik",
+        "Gustav Vasa"
+      ],
+      "explanation": "The story says he had sauerkraut, turnips, caviar and smoked herring with champagne before the buns. It is best treated as a popular tale."
+    },
+    "sv": {
+      "text": "Vilken svensk kung sägs ha dött 1771 efter en enorm måltid som avslutades med semlor?",
+      "options": [
+        "Karl XII",
+        "Gustav III",
+        "Adolf Fredrik",
+        "Gustav Vasa"
+      ],
+      "explanation": "Enligt berättelsen åt han surkål, rovor, kaviar och rökt sill med champagne före bullarna. Det är nog mest en populär historia."
+    }
+  },
+  {
+    "id": "food-025",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Princess_cake",
+    "en": {
+      "text": "What colour is the marzipan on a classic Swedish princess cake?",
+      "options": [
+        "Yellow",
+        "Green",
+        "Pink",
+        "White"
+      ],
+      "explanation": "It was first called 'green cake'. The new name came because the Swedish princesses were said to love it."
+    },
+    "sv": {
+      "text": "Vilken färg har marsipanen på en klassisk prinsesstårta?",
+      "options": [
+        "Gul",
+        "Grön",
+        "Rosa",
+        "Vit"
+      ],
+      "explanation": "Den hette först ”grön tårta”. Det nya namnet kom av att de svenska prinsessorna sades tycka extra mycket om den."
+    }
+  },
+  {
+    "id": "food-026",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Akvavit",
+    "en": {
+      "text": "What happens to Norway's Linie akvavit before it is bottled?",
+      "options": [
+        "It is buried in snow for a winter",
+        "It is stored at the bottom of a fjord",
+        "It crosses the equator twice in oak casks",
+        "It is aged in an old silver mine"
+      ],
+      "explanation": "The casks sail to Australia and back. 'Linie' refers to the equator line the ship crosses."
+    },
+    "sv": {
+      "text": "Vad händer med norska Linie akvavit innan den tappas på flaska?",
+      "options": [
+        "Den grävs ner i snö över vintern",
+        "Den förvaras på botten av en fjord",
+        "Den korsar ekvatorn två gånger i ekfat",
+        "Den lagras i en gammal silvergruva"
+      ],
+      "explanation": "Faten seglar till Australien och tillbaka. ”Linie” syftar på ekvatorslinjen som fartyget passerar."
+    }
+  },
+  {
+    "id": "food-027",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Tempura",
+    "en": {
+      "text": "Japanese tempura frying was learned from missionaries from which country?",
+      "options": [
+        "France",
+        "Netherlands",
+        "Spain",
+        "Portugal"
+      ],
+      "explanation": "Portuguese missionaries brought batter-frying to Nagasaki in the late 1500s. Portugal still has a similar dish of fried green beans."
+    },
+    "sv": {
+      "text": "Japansk tempura lärde man sig från missionärer från vilket land?",
+      "options": [
+        "Frankrike",
+        "Nederländerna",
+        "Spanien",
+        "Portugal"
+      ],
+      "explanation": "Portugisiska missionärer förde frityr i smet till Nagasaki i slutet av 1500-talet. I Portugal finns fortfarande en liknande rätt med friterade gröna bönor."
+    }
+  },
+  {
+    "id": "food-028",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Ceviche",
+    "en": {
+      "text": "Ceviche, raw fish 'cooked' in citrus juice, is considered the national dish of which country?",
+      "options": [
+        "Mexico",
+        "Spain",
+        "Peru",
+        "Brazil"
+      ],
+      "explanation": "The acid in lime or lemon juice firms up the fish without any heat."
+    },
+    "sv": {
+      "text": "Ceviche, rå fisk som ”tillagas” i citrussaft, räknas som nationalrätt i vilket land?",
+      "options": [
+        "Mexiko",
+        "Spanien",
+        "Peru",
+        "Brasilien"
+      ],
+      "explanation": "Syran i lime- eller citronsaften gör fisken fast utan någon värme."
+    }
+  },
+  {
+    "id": "food-029",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Milk_chocolate",
+    "en": {
+      "text": "Milk chocolate was invented in which country?",
+      "options": [
+        "England",
+        "Belgium",
+        "Switzerland",
+        "Netherlands"
+      ],
+      "explanation": "Daniel Peter in Vevey made it using condensed milk from his neighbour, Henri Nestlé. The first version was meant for drinking."
+    },
+    "sv": {
+      "text": "I vilket land uppfanns mjölkchokladen?",
+      "options": [
+        "England",
+        "Belgien",
+        "Schweiz",
+        "Nederländerna"
+      ],
+      "explanation": "Daniel Peter i Vevey gjorde den med kondenserad mjölk från grannen Henri Nestlé. Den första varianten var tänkt att drickas."
+    }
+  },
+  {
+    "id": "food-030",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Kopi_luwak",
+    "en": {
+      "text": "Kopi luwak, one of the world's priciest coffees, is made from beans that have passed through which animal?",
+      "options": [
+        "A civet",
+        "A bat",
+        "An elephant",
+        "A monkey"
+      ],
+      "explanation": "The Asian palm civet eats ripe coffee cherries and excretes the beans. Most is produced in Indonesia."
+    },
+    "sv": {
+      "text": "Kopi luwak, ett av världens dyraste kaffen, görs av bönor som har passerat genom vilket djur?",
+      "options": [
+        "En palmmård",
+        "En fladdermus",
+        "En elefant",
+        "En apa"
+      ],
+      "explanation": "Den indiska palmmården äter mogna kaffebär och bajsar ut bönorna. Det mesta produceras i Indonesien."
+    }
+  },
+  {
+    "id": "food-031",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Phylloxera",
+    "en": {
+      "text": "What destroyed most of Europe's wine-grape vineyards in the late 1800s?",
+      "options": [
+        "A run of severe frosts",
+        "A tiny insect from North America",
+        "A virus spread by birds",
+        "A fungus from Asia"
+      ],
+      "explanation": "The phylloxera louse attacks vine roots. The fix, still used today, is grafting European vines onto resistant American roots."
+    },
+    "sv": {
+      "text": "Vad förstörde de flesta av Europas vinodlingar i slutet av 1800-talet?",
+      "options": [
+        "En rad svåra frostnätter",
+        "En liten insekt från Nordamerika",
+        "Ett virus som spreds av fåglar",
+        "En svamp från Asien"
+      ],
+      "explanation": "Vinlusen angriper vinstockens rötter. Lösningen, som används än i dag, är att ympa europeiska vinstockar på tåliga amerikanska rötter."
+    }
+  },
+  {
+    "id": "food-032",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Areni-1_winery",
+    "en": {
+      "text": "The world's oldest known winery, about 6,000 years old, was found in a cave in which country?",
+      "options": [
+        "Armenia",
+        "France",
+        "Egypt",
+        "Greece"
+      ],
+      "explanation": "The Areni-1 cave held a grape press, fermentation jars and cups from around 4100 BC."
+    },
+    "sv": {
+      "text": "Världens äldsta kända vinkällare, omkring 6 000 år gammal, hittades i en grotta i vilket land?",
+      "options": [
+        "Armenien",
+        "Frankrike",
+        "Egypten",
+        "Grekland"
+      ],
+      "explanation": "I grottan Areni-1 fanns en vinpress, jäskärl och bägare från omkring 4100 f.Kr."
+    }
+  },
+  {
+    "id": "food-033",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Apple",
+    "en": {
+      "text": "The wild ancestor of the cultivated apple grows in the mountains of which country?",
+      "options": [
+        "Kazakhstan",
+        "England",
+        "Turkey",
+        "Japan"
+      ],
+      "explanation": "The wild species, Malus sieversii, still grows in the mountains of Central Asia."
+    },
+    "sv": {
+      "text": "Det vilda ursprunget till det odlade äpplet växer i bergen i vilket land?",
+      "options": [
+        "Kazakstan",
+        "England",
+        "Turkiet",
+        "Japan"
+      ],
+      "explanation": "Den vilda arten, Malus sieversii, växer fortfarande i Centralasiens berg."
+    }
+  },
+  {
+    "id": "food-034",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Umami",
+    "en": {
+      "text": "In 1908 Kikunae Ikeda identified the umami taste by studying a broth made from what?",
+      "options": [
+        "Miso",
+        "Shiitake mushrooms",
+        "Kelp",
+        "Chicken bones"
+      ],
+      "explanation": "He traced the savoury taste of kombu dashi to glutamate. Umami roughly means 'pleasant savoury taste'."
+    },
+    "sv": {
+      "text": "År 1908 identifierade Kikunae Ikeda smaken umami genom att studera en buljong gjord på vad?",
+      "options": [
+        "Miso",
+        "Shiitakesvamp",
+        "Kelp",
+        "Kycklingben"
+      ],
+      "explanation": "Han spårade den fylliga smaken i kombudashi till glutamat. Umami betyder ungefär ”behaglig, fyllig smak”."
+    }
+  },
+  {
+    "id": "food-035",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Bagel",
+    "en": {
+      "text": "Bagels are first mentioned in 1610 in Jewish community rules in which city?",
+      "options": [
+        "New York",
+        "Vienna",
+        "Kraków",
+        "Amsterdam"
+      ],
+      "explanation": "The dough rings are boiled briefly before baking, which gives them a chewy crumb and shiny crust."
+    },
+    "sv": {
+      "text": "Bagels nämns första gången 1610 i den judiska församlingens regler i vilken stad?",
+      "options": [
+        "New York",
+        "Wien",
+        "Kraków",
+        "Amsterdam"
+      ],
+      "explanation": "Degringarna kokas kort innan de gräddas, vilket ger segt inkråm och blank yta."
+    }
+  },
+  {
+    "id": "food-036",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Tiramisu",
+    "en": {
+      "text": "What does the Italian name 'tiramisù' mean?",
+      "options": [
+        "Little cloud",
+        "Drunken cake",
+        "Sweet dream",
+        "Pick me up"
+      ],
+      "explanation": "The coffee and sugar give the lift. The modern recipe is usually credited to a restaurant in Treviso in 1969."
+    },
+    "sv": {
+      "text": "Vad betyder det italienska namnet ”tiramisù”?",
+      "options": [
+        "Litet moln",
+        "Berusad kaka",
+        "Söt dröm",
+        "Lyft upp mig"
+      ],
+      "explanation": "Det är kaffet och sockret som ger lyftet. Det moderna receptet brukar tillskrivas en restaurang i Treviso 1969."
+    }
+  },
+  {
+    "id": "food-037",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Pavlova_(dessert)",
+    "en": {
+      "text": "The pavlova meringue dessert is named after a…",
+      "options": [
+        "Russian composer",
+        "Russian ballerina",
+        "French chef",
+        "Polish princess"
+      ],
+      "explanation": "It honours Anna Pavlova. Australia and New Zealand have argued for decades over which of them created it."
+    },
+    "sv": {
+      "text": "Marängdesserten pavlova har fått sitt namn efter en…",
+      "options": [
+        "rysk kompositör",
+        "rysk ballerina",
+        "fransk kock",
+        "polsk prinsessa"
+      ],
+      "explanation": "Den hedrar Anna Pavlova. Australien och Nya Zeeland har i årtionden grälat om vem av dem som skapade den."
+    }
+  },
+  {
+    "id": "food-038",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Peach_Melba",
+    "en": {
+      "text": "Peach Melba was created by Auguste Escoffier in honour of whom?",
+      "options": [
+        "An opera singer",
+        "A racehorse",
+        "A queen",
+        "A ship"
+      ],
+      "explanation": "Escoffier made it for Australian soprano Nellie Melba at the Savoy Hotel in London in the early 1890s."
+    },
+    "sv": {
+      "text": "Persika Melba skapades av Auguste Escoffier för att hedra vem?",
+      "options": [
+        "En operasångerska",
+        "En kapplöpningshäst",
+        "En drottning",
+        "Ett fartyg"
+      ],
+      "explanation": "Escoffier gjorde den för den australiska sopranen Nellie Melba på Savoy Hotel i London i början av 1890-talet."
+    }
+  },
+  {
+    "id": "food-039",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Champagne",
+    "en": {
+      "text": "Almost all champagne is made from Chardonnay, Pinot noir and which third grape?",
+      "options": [
+        "Merlot",
+        "Pinot meunier",
+        "Syrah",
+        "Riesling"
+      ],
+      "explanation": "These three grapes account for almost all champagne. The oldest recorded sparkling wine, though, comes from Limoux in southern France."
+    },
+    "sv": {
+      "text": "Nästan all champagne görs av chardonnay, pinot noir och vilken tredje druva?",
+      "options": [
+        "Merlot",
+        "Pinot meunier",
+        "Syrah",
+        "Riesling"
+      ],
+      "explanation": "De tre druvorna står för nästan all champagne. Det äldsta kända mousserande vinet kommer dock från Limoux i södra Frankrike."
+    }
+  },
+  {
+    "id": "food-040",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Currywurst",
+    "en": {
+      "text": "Currywurst, sausage with curry-spiced ketchup, is credited to Herta Heuwer in which city?",
+      "options": [
+        "Vienna",
+        "Hamburg",
+        "Munich",
+        "Berlin"
+      ],
+      "explanation": "She is credited with inventing it in 1949, and it is still a Berlin street-food classic."
+    },
+    "sv": {
+      "text": "Currywurst, korv med kryddig curryketchup, tillskrivs Herta Heuwer i vilken stad?",
+      "options": [
+        "Wien",
+        "Hamburg",
+        "München",
+        "Berlin"
+      ],
+      "explanation": "Hon tillskrivs uppfinningen 1949, och korven är fortfarande en klassiker i Berlins gatukök."
+    }
+  },
+  {
+    "id": "food-041",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Cloudberry",
+    "en": {
+      "text": "Which berry appears on Finland's 2 euro coin?",
+      "options": [
+        "Rowanberry",
+        "Lingonberry",
+        "Cloudberry",
+        "Bilberry"
+      ],
+      "explanation": "Cloudberries grow in bogs and turn amber when ripe. They are prized all over the Nordic countries."
+    },
+    "sv": {
+      "text": "Vilket bär finns på Finlands 2-euromynt?",
+      "options": [
+        "Rönnbär",
+        "Lingon",
+        "Hjortron",
+        "Blåbär"
+      ],
+      "explanation": "Hjortron växer på myrar och blir bärnstensgula när de är mogna. De är eftertraktade i hela Norden."
+    }
+  },
+  {
+    "id": "food-042",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Crayfish_party",
+    "en": {
+      "text": "What is the star of a Swedish kräftskiva party in August?",
+      "options": [
+        "Shrimp",
+        "Herring",
+        "Crayfish",
+        "Eel"
+      ],
+      "explanation": "For much of the 20th century Swedish law only allowed crayfish fishing in late summer, which fixed the party season."
+    },
+    "sv": {
+      "text": "Vad står i centrum på en svensk kräftskiva i augusti?",
+      "options": [
+        "Räkor",
+        "Sill",
+        "Kräftor",
+        "Ål"
+      ],
+      "explanation": "Under stora delar av 1900-talet var kräftfisket i Sverige bara tillåtet på sensommaren, och det låste fast festsäsongen."
+    }
+  },
+  {
+    "id": "food-043",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Brunost",
+    "en": {
+      "text": "In 2013 a Norwegian road tunnel burned for days after a lorry caught fire. What was it carrying?",
+      "options": [
+        "Whale oil",
+        "Salted cod",
+        "Butter",
+        "Brown cheese"
+      ],
+      "explanation": "The fat and sugar in the brunost fuelled the blaze. The whey-based cheese gets its colour from caramelised milk sugar."
+    },
+    "sv": {
+      "text": "År 2013 brann en norsk vägtunnel i flera dagar efter att en lastbil fattat eld. Vad var den lastad med?",
+      "options": [
+        "Valolja",
+        "Saltad torsk",
+        "Smör",
+        "Brunost"
+      ],
+      "explanation": "Fettet och sockret i brunosten gav elden näring. Osten görs av vassla och får sin färg av karamelliserat mjölksocker."
+    }
+  },
+  {
+    "id": "food-044",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Salty_liquorice",
+    "en": {
+      "text": "Which compound gives Nordic salty liquorice its sharp taste?",
+      "options": [
+        "Citric acid",
+        "Ammonium chloride",
+        "Baking soda",
+        "Sodium chloride"
+      ],
+      "explanation": "Ammonium chloride is also called salmiak. Salty liquorice is mostly loved in the Nordic countries, the Netherlands and northern Germany."
+    },
+    "sv": {
+      "text": "Vilket ämne ger nordisk saltlakrits dess skarpa smak?",
+      "options": [
+        "Citronsyra",
+        "Ammoniumklorid",
+        "Bikarbonat",
+        "Natriumklorid"
+      ],
+      "explanation": "Ammoniumklorid kallas också salmiak. Saltlakrits är mest älskad i Norden, Nederländerna och norra Tyskland."
+    }
+  },
+  {
+    "id": "food-045",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/H%C3%A1karl",
+    "en": {
+      "text": "Iceland's hákarl is fermented meat from which animal?",
+      "options": [
+        "Minke whale",
+        "Greenland shark",
+        "Seal",
+        "Puffin"
+      ],
+      "explanation": "The fresh meat is poisonous because of its urea and TMAO content. After curing, it hangs to dry for four to five months."
+    },
+    "sv": {
+      "text": "Isländsk hákarl är fermenterat kött från vilket djur?",
+      "options": [
+        "Vikval",
+        "Håkäring",
+        "Säl",
+        "Lunnefågel"
+      ],
+      "explanation": "Färskt kött är giftigt på grund av urea och TMAO. Efter jäsningen hänger det på tork i fyra till fem månader."
+    }
+  },
+  {
+    "id": "food-046",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/PH",
+    "en": {
+      "text": "The pH scale was introduced in 1909 at a laboratory owned by what kind of company?",
+      "options": [
+        "A soap maker",
+        "A brewery",
+        "A sugar refinery",
+        "A dairy"
+      ],
+      "explanation": "Danish chemist Søren Sørensen introduced it at the Carlsberg Laboratory in Copenhagen."
+    },
+    "sv": {
+      "text": "pH-skalan infördes 1909 i ett laboratorium som ägdes av vilken sorts företag?",
+      "options": [
+        "En tvåltillverkare",
+        "Ett bryggeri",
+        "Ett sockerbruk",
+        "Ett mejeri"
+      ],
+      "explanation": "Den danske kemisten Søren Sørensen införde den på Carlsberglaboratoriet i Köpenhamn."
+    }
+  },
+  {
+    "id": "food-047",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Saint_Lucy%27s_Day",
+    "en": {
+      "text": "Which spice gives Swedish Lucia buns, lussekatter, their yellow colour?",
+      "options": [
+        "Cinnamon",
+        "Turmeric",
+        "Cardamom",
+        "Saffron"
+      ],
+      "explanation": "The S-shaped buns are eaten around Lucia on 13 December. The raisins are said to represent a cat's eyes."
+    },
+    "sv": {
+      "text": "Vilken krydda ger lussekatter deras gula färg?",
+      "options": [
+        "Kanel",
+        "Gurkmeja",
+        "Kardemumma",
+        "Saffran"
+      ],
+      "explanation": "De S-formade bullarna äts kring lucia den 13 december. Russinen sägs föreställa kattögon."
+    }
+  },
+  {
+    "id": "food-048",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Nutella",
+    "en": {
+      "text": "Nutella grew out of a hazelnut paste made in post-war Italy because of a shortage of what?",
+      "options": [
+        "Sugar",
+        "Butter",
+        "Cocoa",
+        "Milk"
+      ],
+      "explanation": "Pietro Ferrero in Piedmont first sold his hazelnut paste, based on gianduja, as a solid block."
+    },
+    "sv": {
+      "text": "Nutella växte fram ur en hasselnötskräm som gjordes i efterkrigstidens Italien på grund av brist på vad?",
+      "options": [
+        "Socker",
+        "Smör",
+        "Kakao",
+        "Mjölk"
+      ],
+      "explanation": "Pietro Ferrero i Piemonte sålde först sin hasselnötskräm, baserad på gianduja, som ett fast block."
+    }
+  },
+  {
+    "id": "food-049",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Fugu",
+    "en": {
+      "text": "Japanese fugu, which only licensed chefs may prepare, is which kind of fish?",
+      "options": [
+        "Swordfish",
+        "Pufferfish",
+        "Eel",
+        "Octopus"
+      ],
+      "explanation": "Parts of the fish contain tetrodotoxin, a deadly poison. Chefs need years of training and an exam to serve it."
+    },
+    "sv": {
+      "text": "Japansk fugu, som bara licensierade kockar får tillaga, är vilken sorts fisk?",
+      "options": [
+        "Svärdfisk",
+        "Blåsfisk",
+        "Ål",
+        "Bläckfisk"
+      ],
+      "explanation": "Delar av fisken innehåller tetrodotoxin, ett dödligt gift. Kockarna behöver flera års utbildning och ett prov för att få servera den."
+    }
+  },
+  {
+    "id": "food-050",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Haggis",
+    "en": {
+      "text": "Scottish haggis was traditionally cooked inside what?",
+      "options": [
+        "A pumpkin",
+        "A clay pot",
+        "A loaf of bread",
+        "A sheep's stomach"
+      ],
+      "explanation": "It contains minced sheep heart, liver and lungs with oatmeal and onion. It is the centrepiece of Burns suppers in January."
+    },
+    "sv": {
+      "text": "Skotsk haggis kokades traditionellt i vad?",
+      "options": [
+        "En pumpa",
+        "En lerkruka",
+        "Ett bröd",
+        "En fårmage"
+      ],
+      "explanation": "Den innehåller malet hjärta, lever och lungor från får med havregryn och lök. Den är huvudrätten på Burns supper i januari."
+    }
+  },
+  {
+    "id": "food-051",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Mojito",
+    "en": {
+      "text": "The mojito, with rum, lime, sugar, soda and mint, comes from which country?",
+      "options": [
+        "Jamaica",
+        "Mexico",
+        "Brazil",
+        "Cuba"
+      ],
+      "explanation": "Havana is usually named as its birthplace, though the exact origin is debated."
+    },
+    "sv": {
+      "text": "Mojito, med rom, lime, socker, sodavatten och mynta, kommer från vilket land?",
+      "options": [
+        "Jamaica",
+        "Mexiko",
+        "Brasilien",
+        "Kuba"
+      ],
+      "explanation": "Havanna brukar räknas som födelseort, men det exakta ursprunget är omstritt."
+    }
+  },
+  {
+    "id": "food-052",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Daim_bar",
+    "en": {
+      "text": "In which country was the Daim bar created?",
+      "options": [
+        "Denmark",
+        "Switzerland",
+        "Netherlands",
+        "Sweden"
+      ],
+      "explanation": "Marabou launched it in the early 1950s as Dajm. Inside is a crunchy almond caramel."
+    },
+    "sv": {
+      "text": "I vilket land skapades chokladkakan Daim?",
+      "options": [
+        "Danmark",
+        "Schweiz",
+        "Nederländerna",
+        "Sverige"
+      ],
+      "explanation": "Marabou lanserade den i början av 1950-talet under namnet Dajm. Inuti finns en krispig mandelkola."
+    }
+  },
+  {
+    "id": "food-053",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Cinnamon",
+    "en": {
+      "text": "'True' cinnamon is also called Ceylon cinnamon, after the old name of which country?",
+      "options": [
+        "Sri Lanka",
+        "Madagascar",
+        "Indonesia",
+        "India"
+      ],
+      "explanation": "Cinnamon is the inner bark of the tree. Most cinnamon sold worldwide is actually cassia, which is thicker and harder."
+    },
+    "sv": {
+      "text": "”Äkta” kanel kallas också ceylonkanel, efter det gamla namnet på vilket land?",
+      "options": [
+        "Sri Lanka",
+        "Madagaskar",
+        "Indonesien",
+        "Indien"
+      ],
+      "explanation": "Kanel är trädets innerbark. Det mesta som säljs i världen är egentligen kassia, som är tjockare och hårdare."
+    }
+  },
+  {
+    "id": "food-054",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Sushi",
+    "en": {
+      "text": "The word 'sushi' originally described a taste. Which one?",
+      "options": [
+        "Sour",
+        "Sweet",
+        "Bitter",
+        "Salty"
+      ],
+      "explanation": "Early sushi was fish packed in rice and left to ferment for months, which made it sour. The rice was a preservative."
+    },
+    "sv": {
+      "text": "Ordet ”sushi” beskrev ursprungligen en smak. Vilken?",
+      "options": [
+        "Sur",
+        "Söt",
+        "Besk",
+        "Salt"
+      ],
+      "explanation": "Tidig sushi var fisk inpackad i ris som fick jäsa i månader och blev sur. Riset var ett sätt att konservera fisken."
+    }
+  },
+  {
+    "id": "food-055",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Chili_pepper",
+    "en": {
+      "text": "Chili peppers were first cultivated in which present-day country?",
+      "options": [
+        "China",
+        "Mexico",
+        "Thailand",
+        "India"
+      ],
+      "explanation": "Portuguese traders later carried them to Africa and Asia, where they became central to many cuisines."
+    },
+    "sv": {
+      "text": "Chilipeppar odlades först i vilket nuvarande land?",
+      "options": [
+        "Kina",
+        "Mexiko",
+        "Thailand",
+        "Indien"
+      ],
+      "explanation": "Portugisiska handelsmän förde den senare till Afrika och Asien, där den blev central i många kök."
+    }
+  },
+  {
+    "id": "food-056",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Fika_(Sweden)",
+    "en": {
+      "text": "The Swedish word 'fika' is thought to be slang made by flipping which word?",
+      "options": [
+        "Kaffe (coffee)",
+        "Ficka (pocket)",
+        "Kaka (cake)",
+        "Fikon (fig)"
+      ],
+      "explanation": "The inverted slang dates back to the late 1800s. Today fika means a break with coffee and something sweet."
+    },
+    "sv": {
+      "text": "Ordet ”fika” tros vara slang som bildats genom att vända på vilket ord?",
+      "options": [
+        "Kaffe",
+        "Ficka",
+        "Kaka",
+        "Fikon"
+      ],
+      "explanation": "Det omvända slangordet går tillbaka till slutet av 1800-talet. I dag betyder fika en paus med kaffe och något sött."
+    }
+  },
+  {
+    "id": "food-057",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Sm%C3%B6rg%C3%A5st%C3%A5rta",
+    "en": {
+      "text": "What is a Swedish smörgåstårta?",
+      "options": [
+        "A savoury layered sandwich cake",
+        "A cream-filled dessert cake",
+        "A pie made with goose meat",
+        "A cold fish soup"
+      ],
+      "explanation": "Layers of bread are filled with things like egg, mayonnaise and shrimp, then decorated like a party cake."
+    },
+    "sv": {
+      "text": "Vad är en smörgåstårta?",
+      "options": [
+        "En matig tårta av bröd och fyllning i lager",
+        "En gräddtårta till efterrätt",
+        "En paj med gåskött",
+        "En kall fisksoppa"
+      ],
+      "explanation": "Lager av bröd fylls med till exempel ägg, majonnäs och räkor och dekoreras sedan som en festtårta."
+    }
+  },
+  {
+    "id": "food-058",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Borscht",
+    "en": {
+      "text": "Which vegetable gives borscht its deep red colour?",
+      "options": [
+        "Tomato",
+        "Red cabbage",
+        "Red pepper",
+        "Beetroot"
+      ],
+      "explanation": "In 2022 UNESCO listed Ukrainian borscht cooking as cultural heritage in need of urgent safeguarding."
+    },
+    "sv": {
+      "text": "Vilken grönsak ger borsjtj dess djupröda färg?",
+      "options": [
+        "Tomater",
+        "Rödkål",
+        "Röd paprika",
+        "Rödbetor"
+      ],
+      "explanation": "År 2022 tog Unesco upp ukrainsk borsjtjmatlagning som kulturarv i behov av akut skydd."
+    }
+  },
+  {
+    "id": "food-059",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Tofu",
+    "en": {
+      "text": "Nigari, used in Japan to set tofu, is made from what?",
+      "options": [
+        "Lemon juice",
+        "Crushed eggshells",
+        "Rice vinegar",
+        "Seawater"
+      ],
+      "explanation": "It is mostly magnesium chloride left over after salt is taken from seawater. Chinese tofu is traditionally set with gypsum."
+    },
+    "sv": {
+      "text": "Nigari, som används i Japan för att få tofu att stelna, görs av vad?",
+      "options": [
+        "Citronsaft",
+        "Krossade äggskal",
+        "Risvinäger",
+        "Havsvatten"
+      ],
+      "explanation": "Det är mest magnesiumklorid som blir kvar när saltet tagits ur havsvatten. Kinesisk tofu ystas traditionellt med gips."
+    }
+  },
+  {
+    "id": "food-060",
+    "category": "food",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Port_wine",
+    "en": {
+      "text": "Port wine takes its name from which city?",
+      "options": [
+        "Port-Vendres",
+        "Porto",
+        "Portsmouth",
+        "Lisbon"
+      ],
+      "explanation": "The grapes grow in the Douro Valley. A grape spirit is added to stop fermentation, leaving the wine sweet and strong."
+    },
+    "sv": {
+      "text": "Portvin har fått sitt namn efter vilken stad?",
+      "options": [
+        "Port-Vendres",
+        "Porto",
+        "Portsmouth",
+        "Lissabon"
+      ],
+      "explanation": "Druvorna växer i Dourodalen. Man tillsätter druvsprit som stoppar jäsningen, så vinet blir sött och starkt."
+    }
+  },
+  {
+    "id": "food-061",
+    "category": "food",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Wasabi",
+    "en": {
+      "text": "Most 'wasabi' served at sushi restaurants outside Japan contains no real wasabi.",
+      "explanation": "It is usually horseradish and mustard dyed green, because fresh wasabi is hard to get."
+    },
+    "sv": {
+      "text": "Det mesta ”wasabi” som serveras på sushirestauranger utanför Japan innehåller ingen riktig wasabi.",
+      "explanation": "Oftast är det pepparrot och senap som färgats grönt, eftersom färsk wasabi är svår att få tag på."
+    }
+  },
+  {
+    "id": "food-062",
+    "category": "food",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Peanut",
+    "en": {
+      "text": "Botanically, peanuts are not nuts but legumes.",
+      "explanation": "They are related to beans and peas. Unusually, the pods ripen underground."
+    },
+    "sv": {
+      "text": "Botaniskt sett är jordnötter inga nötter utan baljväxter.",
+      "explanation": "De är släkt med bönor och ärter. Ovanligt nog mognar baljorna under jorden."
+    }
+  },
+  {
+    "id": "food-063",
+    "category": "food",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Banana",
+    "en": {
+      "text": "Botanically, a banana is a berry.",
+      "explanation": "A berry, in botanical terms, is a fleshy fruit from a single ovary, and the banana qualifies."
+    },
+    "sv": {
+      "text": "Botaniskt sett är en banan ett bär.",
+      "explanation": "Ett bär är botaniskt en köttig frukt från ett enda fruktämne, och bananen uppfyller det."
+    }
+  },
+  {
+    "id": "food-064",
+    "category": "food",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Brassica_oleracea",
+    "en": {
+      "text": "Broccoli, cauliflower, kale and Brussels sprouts all belong to the same plant species.",
+      "explanation": "They are all varieties of Brassica oleracea, bred from wild cabbage, together with kohlrabi and ordinary cabbage."
+    },
+    "sv": {
+      "text": "Broccoli, blomkål, grönkål och brysselkål tillhör alla samma växtart.",
+      "explanation": "Alla är sorter av Brassica oleracea, förädlade ur vildkål, liksom kålrabbi och vanlig vitkål."
+    }
+  },
+  {
+    "id": "food-065",
+    "category": "food",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Camellia_sinensis",
+    "en": {
+      "text": "Green tea and black tea come from the same plant.",
+      "explanation": "White, green, oolong and black teas all come from Camellia sinensis. The difference lies in how the leaves are processed."
+    },
+    "sv": {
+      "text": "Grönt te och svart te kommer från samma växt.",
+      "explanation": "Vitt, grönt, oolong och svart te kommer alla från Camellia sinensis. Skillnaden ligger i hur bladen behandlas."
+    }
+  },
+  {
+    "id": "food-066",
+    "category": "food",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Carrot",
+    "en": {
+      "text": "The first cultivated carrots were purple or yellow rather than orange.",
+      "explanation": "Orange carrots were developed later, probably in the Netherlands. The story that they honoured William of Orange lacks solid evidence."
+    },
+    "sv": {
+      "text": "De första odlade morötterna var lila eller gula snarare än orangea.",
+      "explanation": "Orangea morötter togs fram senare, troligen i Nederländerna. Historien att de skulle hylla Vilhelm av Oranien saknar säkra belägg."
+    }
+  },
+  {
+    "id": "food-067",
+    "category": "food",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Julmust",
+    "en": {
+      "text": "In Sweden, the soft drink julmust can outsell Coca-Cola during the Christmas season.",
+      "explanation": "Julmust was created in 1910 as an alcohol-free alternative to beer. It is mostly sold at Christmas and Easter."
+    },
+    "sv": {
+      "text": "I Sverige kan julmust sälja mer än Coca-Cola under julen.",
+      "explanation": "Julmust skapades 1910 som ett alkoholfritt alternativ till öl. Den säljs mest vid jul och påsk."
+    }
+  },
+  {
+    "id": "food-068",
+    "category": "food",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Cannabaceae",
+    "en": {
+      "text": "Hops, used to flavour beer, belong to the same plant family as cannabis.",
+      "explanation": "Both are in the family Cannabaceae, along with hackberry trees."
+    },
+    "sv": {
+      "text": "Humle, som ger öl dess beska, tillhör samma växtfamilj som cannabis.",
+      "explanation": "Båda tillhör familjen hampväxter, tillsammans med bland annat bäralmar."
+    }
+  },
+  {
+    "id": "food-069",
+    "category": "food",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Dr_Pepper",
+    "en": {
+      "text": "Dr Pepper is older than Coca-Cola.",
+      "explanation": "Dr Pepper was first sold commercially in 1885, a year before Coca-Cola appeared in Atlanta."
+    },
+    "sv": {
+      "text": "Dr Pepper är äldre än Coca-Cola.",
+      "explanation": "Dr Pepper började säljas 1885, ett år innan Coca-Cola dök upp i Atlanta."
+    }
+  },
+  {
+    "id": "food-070",
+    "category": "food",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Chili_pepper",
+    "en": {
+      "text": "Birds cannot feel the heat of chilli peppers.",
+      "explanation": "Birds lack the pain receptor that capsaicin triggers in mammals, so they eat chillies and spread the seeds."
+    },
+    "sv": {
+      "text": "Fåglar känner inte hettan i chilipeppar.",
+      "explanation": "Fåglar saknar den smärtreceptor som kapsaicin aktiverar hos däggdjur, så de äter chili och sprider fröna."
+    }
+  },
+  {
+    "id": "food-071",
+    "category": "food",
+    "type": "tf",
+    "difficulty": 3,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Jansson%27s_temptation",
+    "en": {
+      "text": "The 'ansjovis' in Sweden's Jansson's temptation is actually sprat, not anchovy.",
+      "explanation": "Pickled sprats have been called ansjovis in Sweden since the mid-1800s. Real anchovies are sold as sardeller."
+    },
+    "sv": {
+      "text": "”Ansjovisen” i Janssons frestelse är egentligen skarpsill, inte riktig ansjovis.",
+      "explanation": "Inlagd skarpsill har kallats ansjovis i Sverige sedan mitten av 1800-talet. Riktig ansjovis säljs som sardeller."
+    }
+  },
+  {
+    "id": "food-072",
+    "category": "food",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Surstr%C3%B6mming",
+    "en": {
+      "text": "Several major airlines have banned surströmming, calling the cans potentially explosive.",
+      "explanation": "The fish keeps fermenting in the can. Producers called the 2006 ban culturally illiterate."
+    },
+    "sv": {
+      "text": "Flera stora flygbolag har förbjudit surströmming och kallat burkarna potentiellt explosiva.",
+      "explanation": "Fisken fortsätter jäsa i burken. Tillverkarna kallade förbudet 2006 kulturellt okunnigt."
+    }
+  },
+  {
+    "id": "food-073",
+    "category": "food",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/White_chocolate",
+    "en": {
+      "text": "White chocolate contains cocoa solids.",
+      "explanation": "It is made from cocoa butter, sugar and milk solids. Without cocoa solids it is pale and has none of their bitterness."
+    },
+    "sv": {
+      "text": "Vit choklad innehåller kakaomassa.",
+      "explanation": "Den görs av kakaosmör, socker och mjölkpulver. Utan den torra kakaomassan blir den ljus och saknar beskan."
+    }
+  },
+  {
+    "id": "food-074",
+    "category": "food",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Can_opener",
+    "en": {
+      "text": "The can opener was invented before the tin can.",
+      "explanation": "Cans were patented in 1810, but the first can openers came in 1855. Early cans were opened with a hammer and chisel."
+    },
+    "sv": {
+      "text": "Konservöppnaren uppfanns före konservburken.",
+      "explanation": "Konservburken patenterades 1810, men de första konservöppnarna kom först 1855. Tidiga burkar öppnades med hammare och mejsel."
+    }
+  },
+  {
+    "id": "food-075",
+    "category": "food",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Fortune_cookie",
+    "en": {
+      "text": "Fortune cookies are a traditional dessert from China.",
+      "explanation": "They were popularised in California and most likely grew out of cookies made by Japanese immigrants. In China they were seen as too American."
+    },
+    "sv": {
+      "text": "Lyckokakor är en traditionell efterrätt från Kina.",
+      "explanation": "De blev populära i Kalifornien och kommer troligen från kakor som japanska invandrare bakade. I Kina ansågs de för amerikanska."
+    }
+  },
+  {
+    "id": "food-076",
+    "category": "food",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/H%C3%A4agen-Dazs",
+    "en": {
+      "text": "The ice cream brand Häagen-Dazs was founded in Denmark.",
+      "explanation": "It was founded in the Bronx, New York. The name is invented to sound Danish, even though Danish has no 'ä' or 'zs'."
+    },
+    "sv": {
+      "text": "Glassmärket Häagen-Dazs grundades i Danmark.",
+      "explanation": "Det grundades i Bronx i New York. Namnet är påhittat för att låta danskt, trots att danskan saknar både ”ä” och ”zs”."
+    }
+  },
+  {
+    "id": "food-077",
+    "category": "food",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Pasta",
+    "en": {
+      "text": "Marco Polo brought pasta to Italy from China.",
+      "explanation": "Historians call this a myth. Sicily was exporting dried pasta in 1154, before Marco Polo was born."
+    },
+    "sv": {
+      "text": "Marco Polo tog med sig pastan till Italien från Kina.",
+      "explanation": "Historiker kallar det en myt. Sicilien exporterade torkad pasta redan 1154, innan Marco Polo var född."
+    }
+  },
+  {
+    "id": "food-078",
+    "category": "food",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Allspice",
+    "en": {
+      "text": "Allspice is a blend of several spices.",
+      "explanation": "It is a single berry from the Pimenta dioica tree. It was named because it tastes like cinnamon, nutmeg and clove together."
+    },
+    "sv": {
+      "text": "Kryddpeppar är en blandning av flera kryddor.",
+      "explanation": "Det är ett enda bär från trädet Pimenta dioica. Det engelska namnet ”allspice” kommer av att smaken liknar kanel, muskot och kryddnejlika på en gång."
+    }
+  },
+  {
+    "id": "food-079",
+    "category": "food",
+    "type": "tf",
+    "difficulty": 3,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Kimchi",
+    "en": {
+      "text": "Chilli peppers have been an ingredient in Korean kimchi for well over a thousand years.",
+      "explanation": "Chillies were unknown in Korea until the early 1600s and only became common in kimchi in the 1800s."
+    },
+    "sv": {
+      "text": "Chili har varit en ingrediens i koreansk kimchi i över tusen år.",
+      "explanation": "Chili var okänd i Korea fram till början av 1600-talet och blev vanlig i kimchi först på 1800-talet."
+    }
+  },
+  {
+    "id": "food-080",
+    "category": "food",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Champagne",
+    "en": {
+      "text": "The monk Dom Pérignon invented sparkling champagne.",
+      "explanation": "This is a myth. He improved champagne's quality, but monks in Limoux recorded a sparkling wine in 1531, long before him."
+    },
+    "sv": {
+      "text": "Munken Dom Pérignon uppfann den mousserande champagnen.",
+      "explanation": "Det är en myt. Han förbättrade champagnens kvalitet, men munkar i Limoux gjorde mousserande vin redan 1531, långt före honom."
+    }
+  },
+  {
+    "id": "food-081",
+    "category": "food",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Maple_syrup",
+    "en": {
+      "text": "It takes less than 10 litres of maple sap to make one litre of maple syrup.",
+      "explanation": "It takes between 20 and 50 litres, depending on the sap's sugar content. The water is boiled away."
+    },
+    "sv": {
+      "text": "Det går åt mindre än 10 liter lönnsav för att göra en liter lönnsirap.",
+      "explanation": "Det går åt mellan 20 och 50 liter beroende på hur söt saven är. Vattnet kokas bort."
+    }
+  },
+  {
+    "id": "food-082",
+    "category": "food",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 9000,
+    "reference_num": 999,
+    "unit": "years",
+    "source_url": "https://en.wikipedia.org/wiki/St._James%27s_Gate_Brewery",
+    "en": {
+      "text": "In 1759 Arthur Guinness signed a lease on his Dublin brewery. How many years did the lease run for?",
+      "explanation": "He paid £45 a year for 9,000 years. The lease no longer applies because the company later bought the land."
+    },
+    "sv": {
+      "text": "År 1759 skrev Arthur Guinness på ett hyresavtal för sitt bryggeri i Dublin. Hur många år gällde avtalet?",
+      "explanation": "Han betalade 45 pund om året i 9 000 år. Avtalet gäller inte längre eftersom företaget senare köpte marken."
+    }
+  },
+  {
+    "id": "food-083",
+    "category": "food",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 51,
+    "reference_num": 75,
+    "unit": "percent",
+    "source_url": "https://en.wikipedia.org/wiki/Bourbon_whiskey",
+    "en": {
+      "text": "At least what percentage of the grain in bourbon must be corn?",
+      "explanation": "Just over half is enough. Bourbon must also be aged in new, charred oak containers."
+    },
+    "sv": {
+      "text": "Minst hur stor andel av spannmålen i bourbon måste vara majs?",
+      "explanation": "Det räcker med drygt hälften. Bourbon måste också lagras i nya, kolade ekfat."
+    }
+  },
+  {
+    "id": "food-084",
+    "category": "food",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 37.5,
+    "reference_num": 30,
+    "unit": "percent",
+    "source_url": "https://en.wikipedia.org/wiki/Vodka",
+    "en": {
+      "text": "What is the minimum alcohol content for vodka sold in the EU?",
+      "explanation": "The EU minimum is 37.5 percent. The word vodka means 'little water' in Russian."
+    },
+    "sv": {
+      "text": "Vilken är den lägsta tillåtna alkoholhalten för vodka i EU?",
+      "explanation": "EU:s gräns är 37,5 procent. Ordet vodka betyder ”litet vatten” på ryska."
+    }
+  },
+  {
+    "id": "food-085",
+    "category": "food",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 3,
+    "reference_num": 5,
+    "unit": "years",
+    "source_url": "https://en.wikipedia.org/wiki/Scotch_whisky",
+    "en": {
+      "text": "For at least how many years must Scotch whisky be aged in oak casks?",
+      "explanation": "The legal minimum is three years. It must also be bottled at 40 percent alcohol or more."
+    },
+    "sv": {
+      "text": "Hur många år måste skotsk whisky minst lagras på ekfat?",
+      "explanation": "Lagens minimikrav är tre år. Den måste också tappas med minst 40 procents alkoholhalt."
+    }
+  },
+  {
+    "id": "food-086",
+    "category": "food",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 38,
+    "reference_num": 20,
+    "unit": "kg",
+    "source_url": "https://en.wikipedia.org/wiki/Parmigiano_Reggiano",
+    "en": {
+      "text": "How much does a typical wheel of Parmigiano Reggiano weigh?",
+      "explanation": "A typical wheel weighs about 38 kg. It must age for at least a year before sale."
+    },
+    "sv": {
+      "text": "Hur mycket väger ett typiskt hjul Parmigiano Reggiano?",
+      "explanation": "Ett typiskt hjul väger omkring 38 kg. Osten måste lagras minst ett år innan den säljs."
+    }
+  },
+  {
+    "id": "food-087",
+    "category": "food",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 1.4,
+    "reference_num": 0.8,
+    "unit": "kg",
+    "source_url": "https://en.wikipedia.org/wiki/Common_ostrich",
+    "en": {
+      "text": "How much does an ostrich egg weigh?",
+      "explanation": "About 1.4 kg, more than 20 times as much as a hen's egg."
+    },
+    "sv": {
+      "text": "Hur mycket väger ett strutsägg?",
+      "explanation": "Ungefär 1,4 kg, mer än 20 gånger så mycket som ett hönsägg."
+    }
+  },
+  {
+    "id": "food-088",
+    "category": "food",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 91,
+    "reference_num": 80,
+    "unit": "percent",
+    "source_url": "https://en.wikipedia.org/wiki/Watermelon",
+    "en": {
+      "text": "What percentage of watermelon flesh is water?",
+      "explanation": "About 91 percent. Most of the rest is sugar. Watermelon was first domesticated in Sudan."
+    },
+    "sv": {
+      "text": "Hur stor andel av vattenmelonens fruktkött är vatten?",
+      "explanation": "Ungefär 91 procent. Det mesta av resten är socker. Vattenmelonen domesticerades först i Sudan."
+    }
+  },
+  {
+    "id": "food-089",
+    "category": "food",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 4000,
+    "reference_num": 2000,
+    "unit": "years",
+    "source_url": "https://en.wikipedia.org/wiki/Noodle",
+    "en": {
+      "text": "A bowl of noodles found at the Lajia site in China is the oldest known. Roughly how old are they?",
+      "explanation": "They are about 4,000 years old and were probably made partly from millet."
+    },
+    "sv": {
+      "text": "En skål nudlar som hittats vid Lajia i Kina är de äldsta kända. Ungefär hur gamla är de?",
+      "explanation": "De är omkring 4 000 år gamla och gjordes troligen delvis av hirs."
+    }
+  },
+  {
+    "id": "food-090",
+    "category": "food",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 5300,
+    "reference_num": 3000,
+    "unit": "years",
+    "source_url": "https://en.wikipedia.org/wiki/Chocolate",
+    "en": {
+      "text": "Cacao was first used as food in what is now Ecuador. Roughly how many years ago?",
+      "explanation": "At least 5,300 years ago, by the Mayo-Chinchipe culture, long before the Maya and Aztecs."
+    },
+    "sv": {
+      "text": "Kakao användes först som föda i nuvarande Ecuador. För ungefär hur många år sedan?",
+      "explanation": "För minst 5 300 år sedan, av Mayo-Chinchipe-kulturen, långt före mayafolket och aztekerna."
+    }
+  },
+  {
+    "id": "food-091",
+    "category": "food",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 170,
+    "reference_num": 120,
+    "unit": "celsius",
+    "source_url": "https://en.wikipedia.org/wiki/Caramelization",
+    "en": {
+      "text": "At about what temperature does ordinary sugar (sucrose) start to caramelise?",
+      "explanation": "Sucrose caramelises at about 170 °C. Fructose starts much lower, at about 105 °C."
+    },
+    "sv": {
+      "text": "Vid ungefär vilken temperatur börjar vanligt socker (sackaros) att karamellisera?",
+      "explanation": "Sackaros karamelliseras vid omkring 170 °C. Fruktos börjar redan vid ungefär 105 °C."
+    }
+  },
+  {
+    "id": "food-092",
+    "category": "food",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 9,
+    "reference_num": 5,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/Food_energy",
+    "en": {
+      "text": "How many kilocalories does one gram of fat provide?",
+      "explanation": "Fat gives about 9 kcal per gram, alcohol 7, and protein and carbohydrates about 4 each."
+    },
+    "sv": {
+      "text": "Hur många kilokalorier ger ett gram fett?",
+      "explanation": "Fett ger omkring 9 kcal per gram, alkohol 7 och protein och kolhydrater ungefär 4 vardera."
+    }
+  },
+  {
+    "id": "food-093",
+    "category": "food",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 12,
+    "reference_num": 20,
+    "unit": "years",
+    "source_url": "https://en.wikipedia.org/wiki/Vanilla",
+    "en": {
+      "text": "In 1841 an enslaved boy, Edmond Albius, worked out how to hand-pollinate vanilla. How old was he?",
+      "explanation": "He was 12. His technique is still how vanilla is pollinated by hand today."
+    },
+    "sv": {
+      "text": "År 1841 kom en förslavad pojke, Edmond Albius, på hur man pollinerar vanilj för hand. Hur gammal var han?",
+      "explanation": "Han var 12 år. Hans teknik används fortfarande när vanilj pollineras för hand."
+    }
+  },
+  {
+    "id": "food-094",
+    "category": "food",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 30,
+    "reference_num": 50,
+    "unit": "percent",
+    "source_url": "https://en.wikipedia.org/wiki/Feta",
+    "en": {
+      "text": "Feta is made from sheep milk with some goat milk allowed. At most what percentage of goat milk?",
+      "explanation": "Up to 30 percent. Feta has been a protected designation of origin in the EU since 2002."
+    },
+    "sv": {
+      "text": "Fetaost görs av fårmjölk men får innehålla lite getmjölk. Högst hur stor andel getmjölk?",
+      "explanation": "Högst 30 procent. Feta är sedan 2002 en skyddad ursprungsbeteckning i EU."
+    }
+  },
+  {
+    "id": "food-095",
+    "category": "food",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 31,
+    "reference_num": 50,
+    "unit": "percent",
+    "source_url": "https://en.wikipedia.org/wiki/Coffee",
+    "en": {
+      "text": "What share of the world's coffee did Brazil produce in 2023?",
+      "explanation": "About 31 percent, making it the largest producer. Brazil had already taken the top spot by 1852."
+    },
+    "sv": {
+      "text": "Hur stor andel av världens kaffe producerade Brasilien 2023?",
+      "explanation": "Ungefär 31 procent, vilket gör landet till störst. Brasilien låg redan i topp år 1852."
+    }
+  },
+  {
+    "id": "food-096",
+    "category": "food",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 72,
+    "reference_num": 45,
+    "unit": "percent",
+    "source_url": "https://en.wikipedia.org/wiki/Maple_syrup",
+    "en": {
+      "text": "Roughly what share of the world's maple syrup comes from the Canadian province of Quebec alone?",
+      "explanation": "About 72 percent. Canada as a whole makes more than three quarters of the world's supply."
+    },
+    "sv": {
+      "text": "Ungefär hur stor andel av världens lönnsirap kommer enbart från den kanadensiska provinsen Québec?",
+      "explanation": "Omkring 72 procent. Kanada som helhet står för mer än tre fjärdedelar av världens produktion."
+    }
+  },
+  {
+    "id": "food-097",
+    "category": "food",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1810,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1600,
+    "max": 1960,
+    "source_url": "https://en.wikipedia.org/wiki/Oktoberfest",
+    "en": {
+      "text": "In which year was the first Oktoberfest held in Munich?",
+      "explanation": "It celebrated the wedding of Crown Prince Ludwig of Bavaria and Princess Therese in October 1810."
+    },
+    "sv": {
+      "text": "Vilket år hölls den första Oktoberfesten i München?",
+      "explanation": "Den firade bröllopet mellan kronprins Ludvig av Bayern och prinsessan Therese i oktober 1810."
+    }
+  },
+  {
+    "id": "food-098",
+    "category": "food",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 16000000,
+    "unit": "count",
+    "scale": "log",
+    "min": 10000,
+    "max": 1000000000,
+    "source_url": "https://en.wikipedia.org/wiki/Scoville_scale",
+    "en": {
+      "text": "How many Scoville heat units does pure capsaicin rate?",
+      "explanation": "About 16 million. A jalapeño rates only 2,500 to 10,000."
+    },
+    "sv": {
+      "text": "Hur många scovilleenheter har rent kapsaicin?",
+      "explanation": "Omkring 16 miljoner. En jalapeño ligger bara på 2 500–10 000."
+    }
+  },
+  {
+    "id": "food-099",
+    "category": "food",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 1912,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1800,
+    "max": 2000,
+    "source_url": "https://en.wikipedia.org/wiki/Scoville_scale",
+    "en": {
+      "text": "In which year did Wilbur Scoville devise his test for measuring chilli heat?",
+      "explanation": "His 1912 test used a panel of tasters who diluted pepper extract until they could no longer feel the heat."
+    },
+    "sv": {
+      "text": "Vilket år tog Wilbur Scoville fram sitt test för att mäta chilins hetta?",
+      "explanation": "Testet från 1912 byggde på en panel som späddes ut chiliextrakt tills ingen längre kände hettan."
+    }
+  },
+  {
+    "id": "food-100",
+    "category": "food",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1886,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1800,
+    "max": 1990,
+    "source_url": "https://en.wikipedia.org/wiki/Coca-Cola",
+    "en": {
+      "text": "In which year was Coca-Cola first sold?",
+      "explanation": "It was first sold at a pharmacy in Atlanta in 1886. The name comes from coca leaves and kola nuts."
+    },
+    "sv": {
+      "text": "Vilket år såldes Coca-Cola för första gången?",
+      "explanation": "Den såldes först på ett apotek i Atlanta 1886. Namnet kommer från kokablad och kolanötter."
+    }
+  },
+  {
+    "id": "food-101",
+    "category": "food",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1928,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1850,
+    "max": 2000,
+    "source_url": "https://en.wikipedia.org/wiki/Sliced_bread",
+    "en": {
+      "text": "In which year was pre-sliced bread first sold?",
+      "explanation": "Otto Rohwedder's slicing machine went into use at a Missouri bakery in July 1928."
+    },
+    "sv": {
+      "text": "Vilket år såldes skivat bröd för första gången?",
+      "explanation": "Otto Rohwedders skärmaskin togs i bruk på ett bageri i Missouri i juli 1928."
+    }
+  },
+  {
+    "id": "food-102",
+    "category": "food",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1516,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1200,
+    "max": 1900,
+    "source_url": "https://en.wikipedia.org/wiki/Reinheitsgebot",
+    "en": {
+      "text": "In which year did Bavaria pass its beer purity law, allowing only water, barley and hops?",
+      "explanation": "The Reinheitsgebot dates from 1516. Yeast wasn't listed, probably because brewers saw it as part of the process rather than an ingredient."
+    },
+    "sv": {
+      "text": "Vilket år antog Bayern sin renhetslag för öl, som bara tillät vatten, korn och humle?",
+      "explanation": "Reinheitsgebot är från 1516. Jäst fanns inte med, troligen för att bryggarna såg den som en del av processen och inte som en ingrediens."
+    }
+  },
+  {
+    "id": "food-103",
+    "category": "food",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 14500,
+    "unit": "years",
+    "scale": "log",
+    "min": 1000,
+    "max": 100000,
+    "source_url": "https://en.wikipedia.org/wiki/Bread",
+    "en": {
+      "text": "The oldest evidence of bread-making was found at a site in Jordan. Roughly how many years old is it?",
+      "explanation": "About 14,500 years. The site belonged to the Natufian culture in north-eastern Jordan."
+    },
+    "sv": {
+      "text": "De äldsta spåren av bakat bröd hittades i Jordanien. Ungefär hur många år gamla är de?",
+      "explanation": "Omkring 14 500 år. Platsen tillhörde natufkulturen i nordöstra Jordanien."
+    }
+  },
+  {
+    "id": "food-104",
+    "category": "food",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1958,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1880,
+    "max": 2010,
+    "source_url": "https://en.wikipedia.org/wiki/Instant_noodle",
+    "en": {
+      "text": "In which year did Momofuku Ando launch the first instant noodles?",
+      "explanation": "His Chikin Ramen, made by Nissin, went on sale in Japan in 1958."
+    },
+    "sv": {
+      "text": "Vilket år lanserade Momofuku Ando de första snabbnudlarna?",
+      "explanation": "Hans Chikin Ramen från Nissin började säljas i Japan 1958."
+    }
+  },
+  {
+    "id": "food-105",
+    "category": "food",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 1875,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1700,
+    "max": 2000,
+    "source_url": "https://en.wikipedia.org/wiki/Milk_chocolate",
+    "en": {
+      "text": "In which year did Daniel Peter first make milk chocolate?",
+      "explanation": "He managed it in 1875 using condensed milk from his neighbour Henri Nestlé."
+    },
+    "sv": {
+      "text": "Vilket år gjorde Daniel Peter den första mjölkchokladen?",
+      "explanation": "Han lyckades 1875 med kondenserad mjölk från grannen Henri Nestlé."
+    }
+  },
+  {
+    "id": "food-106",
+    "category": "food",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1951,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1880,
+    "max": 2010,
+    "source_url": "https://en.wikipedia.org/wiki/Tetra_Pak",
+    "en": {
+      "text": "In which year was Tetra Pak founded in Lund?",
+      "explanation": "Ruben Rausing's company was founded in 1951. Its first carton was shaped like a tetrahedron."
+    },
+    "sv": {
+      "text": "Vilket år grundades Tetra Pak i Lund?",
+      "explanation": "Ruben Rausings företag grundades 1951. Den första förpackningen var formad som en tetraeder."
+    }
+  },
+  {
+    "id": "food-107",
+    "category": "food",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1964,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1900,
+    "max": 2010,
+    "source_url": "https://en.wikipedia.org/wiki/Nutella",
+    "en": {
+      "text": "In which year was the Nutella brand launched?",
+      "explanation": "Nutella arrived in 1964, but Ferrero had sold a solid hazelnut paste since 1946."
+    },
+    "sv": {
+      "text": "Vilket år lanserades varumärket Nutella?",
+      "explanation": "Nutella kom 1964, men Ferrero hade sålt en fast hasselnötskräm sedan 1946."
+    }
+  },
+  {
+    "id": "food-108",
+    "category": "food",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 1959,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1850,
+    "max": 2010,
+    "source_url": "https://en.wikipedia.org/wiki/Kiwifruit",
+    "en": {
+      "text": "In which year did New Zealand exporters start selling the fruit as 'kiwifruit'?",
+      "explanation": "The new name was registered in 1959, partly because 'gooseberry' shipments were running into trouble with US quarantine."
+    },
+    "sv": {
+      "text": "Vilket år började exportörer på Nya Zeeland sälja frukten som ”kiwifrukt”?",
+      "explanation": "Det nya namnet registrerades 1959, delvis för att sändningar av ”krusbär” fick problem i den amerikanska karantänkontrollen."
+    }
+  },
+  {
+    "id": "food-109",
+    "category": "food",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 1949,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1850,
+    "max": 2010,
+    "source_url": "https://en.wikipedia.org/wiki/Currywurst",
+    "en": {
+      "text": "In which year is Herta Heuwer said to have invented currywurst?",
+      "explanation": "She is credited with creating it in 1949, in the hungry years after the Second World War."
+    },
+    "sv": {
+      "text": "Vilket år sägs Herta Heuwer ha uppfunnit currywursten?",
+      "explanation": "Hon tillskrivs uppfinningen 1949, under de magra åren efter andra världskriget."
+    }
+  },
+  {
+    "id": "food-110",
+    "category": "food",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1924,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1850,
+    "max": 2010,
+    "source_url": "https://en.wikipedia.org/wiki/Caesar_salad",
+    "en": {
+      "text": "In which year is the Caesar salad said to have been created?",
+      "explanation": "Caesar Cardini is credited with making it on 4 July 1924, though others have also claimed the invention."
+    },
+    "sv": {
+      "text": "Vilket år sägs caesarsalladen ha skapats?",
+      "explanation": "Caesar Cardini anses ha gjort den den 4 juli 1924, men även andra har gjort anspråk på uppfinningen."
+    }
+  },
+  {
+    "id": "food-111",
+    "category": "food",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1962,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1880,
+    "max": 2015,
+    "source_url": "https://en.wikipedia.org/wiki/Hawaiian_pizza",
+    "en": {
+      "text": "In which year was the Hawaiian pizza first made?",
+      "explanation": "Sam Panopoulos first served it in 1962, and pineapple on pizza has divided opinion ever since."
+    },
+    "sv": {
+      "text": "Vilket år gjordes den första Hawaiipizzan?",
+      "explanation": "Sam Panopoulos serverade den första gången 1962, och ananas på pizza har delat folk sedan dess."
+    }
+  },
+  {
+    "id": "food-112",
+    "category": "food",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 150000,
+    "unit": "count",
+    "scale": "log",
+    "min": 1000,
+    "max": 10000000,
+    "source_url": "https://en.wikipedia.org/wiki/Saffron",
+    "en": {
+      "text": "Roughly how many crocus flowers does it take to make one kilogram of dried saffron?",
+      "explanation": "About 150,000 flowers, or 150 for a single gram. Iran produces about 90 percent of the world's saffron."
+    },
+    "sv": {
+      "text": "Ungefär hur många krokusblommor går det åt till ett kilo torkad saffran?",
+      "explanation": "Omkring 150 000 blommor, eller 150 för ett enda gram. Iran står för ungefär 90 procent av världens saffran."
+    }
+  }
+]

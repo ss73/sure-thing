@@ -1,0 +1,2516 @@
+[
+  {
+    "id": "art-001",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/The_Starry_Night",
+    "en": {
+      "text": "Van Gogh painted The Starry Night from his window in a mental asylum. Near which French town was it?",
+      "options": [
+        "Arles",
+        "Auvers-sur-Oise",
+        "Saint-Rémy-de-Provence",
+        "Nuenen"
+      ],
+      "explanation": "He had admitted himself to the asylum at Saint-Rémy in May 1889. The village in the painting is imaginary; it was not visible from his window."
+    },
+    "sv": {
+      "text": "Van Gogh målade Stjärnenatt från fönstret på ett mentalsjukhus. Nära vilken fransk stad låg det?",
+      "options": [
+        "Arles",
+        "Auvers-sur-Oise",
+        "Saint-Rémy-de-Provence",
+        "Nuenen"
+      ],
+      "explanation": "Han lade in sig frivilligt i Saint-Rémy i maj 1889. Byn i målningen är påhittad och syntes inte från hans fönster."
+    }
+  },
+  {
+    "id": "art-002",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/The_Scream",
+    "en": {
+      "text": "The Scream was painted by an artist from which country?",
+      "options": [
+        "Norway",
+        "Sweden",
+        "Denmark",
+        "Germany"
+      ],
+      "explanation": "Edvard Munch was Norwegian. He made two painted and two pastel versions, and both painted ones have been stolen at some point."
+    },
+    "sv": {
+      "text": "Skriet målades av en konstnär från vilket land?",
+      "options": [
+        "Norge",
+        "Sverige",
+        "Danmark",
+        "Tyskland"
+      ],
+      "explanation": "Edvard Munch var norrman. Han gjorde två målade och två pastellversioner, och båda de målade har stulits någon gång."
+    }
+  },
+  {
+    "id": "art-003",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring",
+    "en": {
+      "text": "Who painted Girl with a Pearl Earring?",
+      "options": [
+        "Rembrandt",
+        "Johannes Vermeer",
+        "Frans Hals",
+        "Peter Paul Rubens"
+      ],
+      "explanation": "Vermeer painted it around 1665. During the Nazi occupation it was hidden in a bombproof bunker under the Mauritshuis in The Hague."
+    },
+    "sv": {
+      "text": "Vem målade Flickan med pärlörhänget?",
+      "options": [
+        "Rembrandt",
+        "Johannes Vermeer",
+        "Frans Hals",
+        "Peter Paul Rubens"
+      ],
+      "explanation": "Vermeer målade den runt 1665. Under den tyska ockupationen gömdes den i en bombsäker bunker under Mauritshuis i Haag."
+    }
+  },
+  {
+    "id": "art-004",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Guernica_(Picasso)",
+    "en": {
+      "text": "In which city can you see Picasso's Guernica today?",
+      "options": [
+        "Paris",
+        "Barcelona",
+        "New York",
+        "Madrid"
+      ],
+      "explanation": "It hangs in the Museo Reina Sofía in Madrid. The huge canvas is almost 3.5 metres tall and 7.8 metres wide."
+    },
+    "sv": {
+      "text": "I vilken stad kan man se Picassos Guernica i dag?",
+      "options": [
+        "Paris",
+        "Barcelona",
+        "New York",
+        "Madrid"
+      ],
+      "explanation": "Den hänger på Museo Reina Sofía i Madrid. Den enorma duken är nästan 3,5 meter hög och 7,8 meter bred."
+    }
+  },
+  {
+    "id": "art-005",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)",
+    "en": {
+      "text": "Leonardo da Vinci's The Last Supper is painted on a wall in which city?",
+      "options": [
+        "Milan",
+        "Florence",
+        "Rome",
+        "Venice"
+      ],
+      "explanation": "It covers a wall of the refectory at Santa Maria delle Grazie in Milan and is about 4.6 by 8.8 metres."
+    },
+    "sv": {
+      "text": "Leonardo da Vincis Nattvarden är målad på en vägg i vilken stad?",
+      "options": [
+        "Milano",
+        "Florens",
+        "Rom",
+        "Venedig"
+      ],
+      "explanation": "Den täcker en vägg i matsalen i klostret Santa Maria delle Grazie i Milano och mäter ungefär 4,6 gånger 8,8 meter."
+    }
+  },
+  {
+    "id": "art-006",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Impression,_Sunrise",
+    "en": {
+      "text": "Monet's Impression, Sunrise, which gave Impressionism its name, shows the harbour of which town?",
+      "options": [
+        "Marseille",
+        "Le Havre",
+        "Calais",
+        "Brest"
+      ],
+      "explanation": "Le Havre was Monet's hometown. Critic Louis Leroy headlined his review 'The Exhibition of the Impressionists', and the name stuck."
+    },
+    "sv": {
+      "text": "Monets Impression, soluppgång, som gav impressionismen dess namn, visar hamnen i vilken stad?",
+      "options": [
+        "Marseille",
+        "Le Havre",
+        "Calais",
+        "Brest"
+      ],
+      "explanation": "Le Havre var Monets hemstad. Kritikern Louis Leroy kallade sin recension 'Impressionisternas utställning', och namnet fastnade."
+    }
+  },
+  {
+    "id": "art-007",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+    "en": {
+      "text": "Who designed the internal iron framework of the Statue of Liberty?",
+      "options": [
+        "Frédéric Bartholdi",
+        "Auguste Rodin",
+        "Gustave Eiffel",
+        "Le Corbusier"
+      ],
+      "explanation": "Bartholdi designed the copper statue, but Gustave Eiffel built its skeleton a few years before his famous tower."
+    },
+    "sv": {
+      "text": "Vem konstruerade det inre järnskelettet i Frihetsgudinnan?",
+      "options": [
+        "Frédéric Bartholdi",
+        "Auguste Rodin",
+        "Gustave Eiffel",
+        "Le Corbusier"
+      ],
+      "explanation": "Bartholdi formgav själva kopparstatyn, men Gustave Eiffel byggde skelettet några år före sitt berömda torn."
+    }
+  },
+  {
+    "id": "art-008",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+    "en": {
+      "text": "What was the Leaning Tower of Pisa built as?",
+      "options": [
+        "A bell tower",
+        "A lighthouse",
+        "A defensive tower",
+        "An observatory"
+      ],
+      "explanation": "It is the freestanding bell tower of Pisa Cathedral. It started to lean in the 12th century, while still being built."
+    },
+    "sv": {
+      "text": "Vad byggdes det lutande tornet i Pisa som?",
+      "options": [
+        "Klocktorn",
+        "Fyrtorn",
+        "Försvarstorn",
+        "Observatorium"
+      ],
+      "explanation": "Det är det fristående klocktornet till Pisas katedral. Det började luta redan på 1100-talet, medan det fortfarande byggdes."
+    }
+  },
+  {
+    "id": "art-009",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Stockholm_City_Hall",
+    "en": {
+      "text": "Which famous banquet is held every year in Stockholm City Hall?",
+      "options": [
+        "The Polar Music Prize dinner",
+        "The Nobel Prize banquet",
+        "The Royal Opera gala",
+        "The Swedish Academy's anniversary dinner"
+      ],
+      "explanation": "The Nobel banquet takes place there every December. The building took twelve years to build and used nearly eight million bricks."
+    },
+    "sv": {
+      "text": "Vilken berömd bankett hålls varje år i Stockholms stadshus?",
+      "options": [
+        "Polarprisets middag",
+        "Nobelfesten",
+        "Kungliga Operans gala",
+        "Svenska Akademiens högtidsmiddag"
+      ],
+      "explanation": "Nobelfesten hålls där varje december. Bygget tog tolv år och krävde nästan åtta miljoner tegelstenar."
+    }
+  },
+  {
+    "id": "art-010",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa",
+    "en": {
+      "text": "Which Japanese artist made the woodblock print The Great Wave off Kanagawa?",
+      "options": [
+        "Utamaro",
+        "Hiroshige",
+        "Hokusai",
+        "Kuniyoshi"
+      ],
+      "explanation": "Hokusai made it around 1831, when he was about 70. Because it is a woodblock print, many original copies exist in museums around the world."
+    },
+    "sv": {
+      "text": "Vilken japansk konstnär gjorde träsnittet Den stora vågen vid Kanagawa?",
+      "options": [
+        "Utamaro",
+        "Hiroshige",
+        "Hokusai",
+        "Kuniyoshi"
+      ],
+      "explanation": "Hokusai gjorde det runt 1831, då han var runt 70 år. Eftersom det är ett träsnitt finns många originaltryck på museer runt om i världen."
+    }
+  },
+  {
+    "id": "art-011",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/The_Treachery_of_Images",
+    "en": {
+      "text": "Which painter wrote 'Ceci n'est pas une pipe' (This is not a pipe) under a painted pipe?",
+      "options": [
+        "Salvador Dalí",
+        "René Magritte",
+        "Marcel Duchamp",
+        "Joan Miró"
+      ],
+      "explanation": "The Belgian surrealist René Magritte painted it in 1929. His point: it is a picture of a pipe, not a pipe you can smoke."
+    },
+    "sv": {
+      "text": "Vilken målare skrev 'Ceci n'est pas une pipe' (Det här är inte en pipa) under en målad pipa?",
+      "options": [
+        "Salvador Dalí",
+        "René Magritte",
+        "Marcel Duchamp",
+        "Joan Miró"
+      ],
+      "explanation": "Den belgiske surrealisten René Magritte målade den 1929. Poängen är att det är en bild av en pipa, inte en pipa man kan röka."
+    }
+  },
+  {
+    "id": "art-013",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Turning_Torso",
+    "en": {
+      "text": "Which architect designed the twisting Turning Torso skyscraper in Malmö?",
+      "options": [
+        "Bjarke Ingels",
+        "Frank Gehry",
+        "Norman Foster",
+        "Santiago Calatrava"
+      ],
+      "explanation": "The Spanish architect Santiago Calatrava based it on his own sculpture of a twisting human body. It is 190 metres tall."
+    },
+    "sv": {
+      "text": "Vilken arkitekt ritade det vridna höghuset Turning Torso i Malmö?",
+      "options": [
+        "Bjarke Ingels",
+        "Frank Gehry",
+        "Norman Foster",
+        "Santiago Calatrava"
+      ],
+      "explanation": "Spanjoren Santiago Calatrava utgick från sin egen skulptur av en vriden människokropp. Huset är 190 meter högt."
+    }
+  },
+  {
+    "id": "art-014",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Angkor_Wat",
+    "en": {
+      "text": "Angkor Wat in Cambodia was first built as a temple to which god?",
+      "options": [
+        "Buddha",
+        "Vishnu",
+        "Shiva",
+        "Brahma"
+      ],
+      "explanation": "It was built as a Hindu temple to Vishnu in the 12th century and gradually became a Buddhist temple from the late 13th century."
+    },
+    "sv": {
+      "text": "Angkor Wat i Kambodja byggdes först som ett tempel åt vilken gud?",
+      "options": [
+        "Buddha",
+        "Vishnu",
+        "Shiva",
+        "Brahma"
+      ],
+      "explanation": "Det byggdes som ett hinduiskt tempel åt Vishnu på 1100-talet och blev gradvis ett buddhistiskt tempel från slutet av 1200-talet."
+    }
+  },
+  {
+    "id": "art-015",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Carl_Larsson",
+    "en": {
+      "text": "Carl Larsson's famous paintings of family life show his home Lilla Hyttnäs. Where is it?",
+      "options": [
+        "Skagen",
+        "Österlen",
+        "Sundborn",
+        "Gotland"
+      ],
+      "explanation": "The house is in Sundborn near Falun in Dalarna. Many of the interiors he painted were designed by his wife Karin."
+    },
+    "sv": {
+      "text": "Carl Larssons kända bilder av familjelivet visar hemmet Lilla Hyttnäs. Var ligger det?",
+      "options": [
+        "Skagen",
+        "Österlen",
+        "Sundborn",
+        "Gotland"
+      ],
+      "explanation": "Huset ligger i Sundborn nära Falun i Dalarna. Många av interiörerna han målade var skapade av hustrun Karin."
+    }
+  },
+  {
+    "id": "art-016",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Pippi_Longstocking",
+    "en": {
+      "text": "What is the name of Pippi Longstocking's monkey?",
+      "options": [
+        "Mr Andersson",
+        "Mr Svensson",
+        "Mr Nilsson",
+        "Mr Larsson"
+      ],
+      "explanation": "Mr Nilsson lives with Pippi in Villa Villekulla, along with her horse."
+    },
+    "sv": {
+      "text": "Vad heter Pippi Långstrumps apa?",
+      "options": [
+        "Herr Andersson",
+        "Herr Svensson",
+        "Herr Nilsson",
+        "Herr Larsson"
+      ],
+      "explanation": "Herr Nilsson bor med Pippi i Villa Villekulla, tillsammans med hennes häst."
+    }
+  },
+  {
+    "id": "art-017",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Selma_Lagerlöf",
+    "en": {
+      "text": "Who was the first woman to win the Nobel Prize in Literature?",
+      "options": [
+        "Sigrid Undset",
+        "Pearl S. Buck",
+        "Grazia Deledda",
+        "Selma Lagerlöf"
+      ],
+      "explanation": "Selma Lagerlöf won in 1909. Five years later she also became the first woman elected to the Swedish Academy."
+    },
+    "sv": {
+      "text": "Vem blev första kvinna att få Nobelpriset i litteratur?",
+      "options": [
+        "Sigrid Undset",
+        "Pearl S. Buck",
+        "Grazia Deledda",
+        "Selma Lagerlöf"
+      ],
+      "explanation": "Selma Lagerlöf fick priset 1909. Fem år senare blev hon också första kvinna i Svenska Akademien."
+    }
+  },
+  {
+    "id": "art-018",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/A_Doll's_House",
+    "en": {
+      "text": "What is the name of the wife who walks out on her husband at the end of Ibsen's A Doll's House?",
+      "options": [
+        "Nora",
+        "Hedda",
+        "Julie",
+        "Solveig"
+      ],
+      "explanation": "Nora slams the door on Torvald in the final scene of the 1879 play, which caused a scandal across Europe."
+    },
+    "sv": {
+      "text": "Vad heter hustrun som lämnar sin man i slutet av Ibsens Ett dockhem?",
+      "options": [
+        "Nora",
+        "Hedda",
+        "Julie",
+        "Solveig"
+      ],
+      "explanation": "Nora smäller igen dörren efter sig i slutscenen av pjäsen från 1879, vilket väckte skandal i hela Europa."
+    }
+  },
+  {
+    "id": "art-019",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Peer_Gynt",
+    "en": {
+      "text": "Who composed the music for Ibsen's Peer Gynt, including In the Hall of the Mountain King?",
+      "options": [
+        "Jean Sibelius",
+        "Edvard Grieg",
+        "Carl Nielsen",
+        "Wilhelm Stenhammar"
+      ],
+      "explanation": "Fellow Norwegian Edvard Grieg wrote the music for the play. Morning Mood also comes from the same score."
+    },
+    "sv": {
+      "text": "Vem skrev musiken till Ibsens Peer Gynt, bland annat I Bergakungens sal?",
+      "options": [
+        "Jean Sibelius",
+        "Edvard Grieg",
+        "Carl Nielsen",
+        "Wilhelm Stenhammar"
+      ],
+      "explanation": "Landsmannen Edvard Grieg skrev musiken till pjäsen. Även Morgonstämning kommer från samma musik."
+    }
+  },
+  {
+    "id": "art-020",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Miss_Julie",
+    "en": {
+      "text": "Who wrote the play Miss Julie (1888)?",
+      "options": [
+        "August Strindberg",
+        "Henrik Ibsen",
+        "Hjalmar Söderberg",
+        "Anton Chekhov"
+      ],
+      "explanation": "Strindberg wrote it in 1888. It takes place on a single Midsummer Eve in the kitchen of a count's manor."
+    },
+    "sv": {
+      "text": "Vem skrev pjäsen Fröken Julie (1888)?",
+      "options": [
+        "August Strindberg",
+        "Henrik Ibsen",
+        "Hjalmar Söderberg",
+        "Anton Tjechov"
+      ],
+      "explanation": "Strindberg skrev den 1888. Den utspelar sig under en enda midsommarafton i köket på en grevegård."
+    }
+  },
+  {
+    "id": "art-021",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/The_Little_Mermaid_(statue)",
+    "en": {
+      "text": "Copenhagen's Little Mermaid statue was paid for by the son of the founder of which company?",
+      "options": [
+        "Lego",
+        "Maersk",
+        "Carlsberg",
+        "Tuborg"
+      ],
+      "explanation": "Carl Jacobsen of Carlsberg commissioned it in 1909 after seeing a ballet of the fairy tale. It was unveiled in 1913."
+    },
+    "sv": {
+      "text": "Den lilla sjöjungfrun i Köpenhamn bekostades av sonen till grundaren av vilket företag?",
+      "options": [
+        "Lego",
+        "Maersk",
+        "Carlsberg",
+        "Tuborg"
+      ],
+      "explanation": "Carl Jacobsen på Carlsberg beställde den 1909 efter att ha sett en balett om sagan. Den invigdes 1913."
+    }
+  },
+  {
+    "id": "art-022",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/The_Steadfast_Tin_Soldier",
+    "en": {
+      "text": "In H.C. Andersen's tale, what is the steadfast tin soldier missing?",
+      "options": [
+        "A leg",
+        "An arm",
+        "An eye",
+        "His rifle"
+      ],
+      "explanation": "He was the last of 25 soldiers cast from one old tin spoon, and there was not enough tin left to finish him."
+    },
+    "sv": {
+      "text": "Vad saknar den ståndaktige tennsoldaten i H.C. Andersens saga?",
+      "options": [
+        "Ett ben",
+        "En arm",
+        "Ett öga",
+        "Sitt gevär"
+      ],
+      "explanation": "Han var den siste av 25 soldater som göts av en gammal tennsked, och tennet räckte inte till honom."
+    }
+  },
+  {
+    "id": "art-023",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Don_Quixote",
+    "en": {
+      "text": "What is the name of Don Quixote's old horse?",
+      "options": [
+        "Babieca",
+        "Rocinante",
+        "Bucephalus",
+        "Marengo"
+      ],
+      "explanation": "Rocinante is a pun on 'rocín', a worn-out nag. Babieca, Bucephalus and Marengo were the real horses of El Cid, Alexander and Napoleon."
+    },
+    "sv": {
+      "text": "Vad heter Don Quijotes gamla häst?",
+      "options": [
+        "Babieca",
+        "Rocinante",
+        "Bukefalos",
+        "Marengo"
+      ],
+      "explanation": "Rocinante är en ordlek med 'rocín', en utsliten hästkrake. Babieca, Bukefalos och Marengo var El Cids, Alexanders och Napoleons riktiga hästar."
+    }
+  },
+  {
+    "id": "art-024",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude",
+    "en": {
+      "text": "What is the name of the fictional town in García Márquez's One Hundred Years of Solitude?",
+      "options": [
+        "Comala",
+        "Santa Teresa",
+        "Macondo",
+        "Aracataca"
+      ],
+      "explanation": "Macondo is founded by the Buendía patriarch. Aracataca is the real Colombian town where García Márquez was born."
+    },
+    "sv": {
+      "text": "Vad heter den påhittade byn i García Márquez Hundra år av ensamhet?",
+      "options": [
+        "Comala",
+        "Santa Teresa",
+        "Macondo",
+        "Aracataca"
+      ],
+      "explanation": "Macondo grundas av familjen Buendías patriark. Aracataca är den verkliga colombianska stad där García Márquez föddes."
+    }
+  },
+  {
+    "id": "art-025",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Divine_Comedy",
+    "en": {
+      "text": "Who guides Dante through Hell in the Divine Comedy?",
+      "options": [
+        "Homer",
+        "Ovid",
+        "Aristotle",
+        "Virgil"
+      ],
+      "explanation": "The Roman poet Virgil leads him through Hell and most of Purgatory. Beatrice takes over for Paradise."
+    },
+    "sv": {
+      "text": "Vem leder Dante genom helvetet i Den gudomliga komedin?",
+      "options": [
+        "Homeros",
+        "Ovidius",
+        "Aristoteles",
+        "Vergilius"
+      ],
+      "explanation": "Den romerske poeten Vergilius leder honom genom helvetet och större delen av skärselden. Beatrice tar över i paradiset."
+    }
+  },
+  {
+    "id": "art-026",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Odyssey",
+    "en": {
+      "text": "Odysseus spends ten years trying to get home after the Trojan War. Which island is home?",
+      "options": [
+        "Ithaca",
+        "Crete",
+        "Rhodes",
+        "Corfu"
+      ],
+      "explanation": "Odysseus is king of Ithaca. When he finally arrives in disguise, his old dog Argos is the first to recognise him."
+    },
+    "sv": {
+      "text": "Odysseus försöker i tio år ta sig hem efter trojanska kriget. Vilken ö är hans hem?",
+      "options": [
+        "Ithaka",
+        "Kreta",
+        "Rhodos",
+        "Korfu"
+      ],
+      "explanation": "Odysseus är kung på Ithaka. När han till slut kommer hem förklädd är det hans gamla hund Argos som känner igen honom först."
+    }
+  },
+  {
+    "id": "art-027",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Moby-Dick",
+    "en": {
+      "text": "What is the name of Captain Ahab's whaling ship in Moby-Dick?",
+      "options": [
+        "The Nautilus",
+        "The Hispaniola",
+        "The Bounty",
+        "The Pequod"
+      ],
+      "explanation": "Ahab is hunting the white whale that bit off his leg on the ship's previous voyage."
+    },
+    "sv": {
+      "text": "Vad heter kapten Ahabs valfångstfartyg i Moby Dick?",
+      "options": [
+        "Nautilus",
+        "Hispaniola",
+        "Bounty",
+        "Pequod"
+      ],
+      "explanation": "Ahab jagar den vita val som bet av honom benet under fartygets förra resa."
+    }
+  },
+  {
+    "id": "art-028",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Tomas_Tranströmer",
+    "en": {
+      "text": "Which Swedish poet won the Nobel Prize in Literature in 2011?",
+      "options": [
+        "Harry Martinson",
+        "Tomas Tranströmer",
+        "Pär Lagerkvist",
+        "Gunnar Ekelöf"
+      ],
+      "explanation": "Tranströmer was also a psychologist. Martinson and Lagerkvist won too, but in 1974 and 1951."
+    },
+    "sv": {
+      "text": "Vilken svensk poet fick Nobelpriset i litteratur 2011?",
+      "options": [
+        "Harry Martinson",
+        "Tomas Tranströmer",
+        "Pär Lagerkvist",
+        "Gunnar Ekelöf"
+      ],
+      "explanation": "Tranströmer var också psykolog. Martinson och Lagerkvist fick också priset, men 1974 och 1951."
+    }
+  },
+  {
+    "id": "art-029",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Kalevala",
+    "en": {
+      "text": "Who compiled Finland's national epic, the Kalevala, from folk poems?",
+      "options": [
+        "Johan Ludvig Runeberg",
+        "Elias Lönnrot",
+        "Aleksis Kivi",
+        "Zachris Topelius"
+      ],
+      "explanation": "The doctor Elias Lönnrot travelled through Finland and Karelia collecting oral poetry and published the Kalevala in 1835."
+    },
+    "sv": {
+      "text": "Vem sammanställde Finlands nationalepos Kalevala av folkdikter?",
+      "options": [
+        "Johan Ludvig Runeberg",
+        "Elias Lönnrot",
+        "Aleksis Kivi",
+        "Zacharias Topelius"
+      ],
+      "explanation": "Läkaren Elias Lönnrot reste runt i Finland och Karelen och samlade muntlig diktning. Kalevala kom ut 1835."
+    }
+  },
+  {
+    "id": "art-030",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/The_Girl_with_the_Dragon_Tattoo",
+    "en": {
+      "text": "The Girl with the Dragon Tattoo has a different title in Swedish. What does it translate to?",
+      "options": [
+        "Men Who Hate Women",
+        "The Girl Who Played with Fire",
+        "The Man on the Balcony",
+        "The Hornet's Nest"
+      ],
+      "explanation": "Stieg Larsson's original title was Män som hatar kvinnor. The Girl Who Played with Fire is the second book in the series."
+    },
+    "sv": {
+      "text": "Vad heter Stieg Larssons bok The Girl with the Dragon Tattoo på svenska?",
+      "options": [
+        "Män som hatar kvinnor",
+        "Flickan som lekte med elden",
+        "Mannen på balkongen",
+        "Luftslottet som sprängdes"
+      ],
+      "explanation": "Den engelska titeln betyder 'Flickan med draktatueringen'. Flickan som lekte med elden är seriens andra bok."
+    }
+  },
+  {
+    "id": "art-031",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Karlsson-on-the-Roof",
+    "en": {
+      "text": "How does Astrid Lindgren's Karlsson-on-the-Roof fly?",
+      "options": [
+        "With wings on his arms",
+        "With a magic umbrella",
+        "With a propeller on his back",
+        "With a hot-air balloon"
+      ],
+      "explanation": "He presses a button on his stomach to start the propeller. He lives in a small house on a roof in Vasastan, Stockholm."
+    },
+    "sv": {
+      "text": "Hur flyger Astrid Lindgrens Karlsson på taket?",
+      "options": [
+        "Med vingar på armarna",
+        "Med ett trollparaply",
+        "Med en propeller på ryggen",
+        "Med en luftballong"
+      ],
+      "explanation": "Han trycker på en knapp på magen för att starta propellern. Han bor i ett litet hus på ett tak i Vasastan i Stockholm."
+    }
+  },
+  {
+    "id": "art-032",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Poetic_Edda",
+    "en": {
+      "text": "The Codex Regius, our main source for Norse myths in the Poetic Edda, was written in which country?",
+      "options": [
+        "Norway",
+        "Sweden",
+        "Denmark",
+        "Iceland"
+      ],
+      "explanation": "The manuscript was written in Iceland in the 13th century. It was later kept in Copenhagen and returned to Iceland in 1971."
+    },
+    "sv": {
+      "text": "Codex Regius, huvudkällan till de nordiska myterna i den poetiska Eddan, skrevs i vilket land?",
+      "options": [
+        "Norge",
+        "Sverige",
+        "Danmark",
+        "Island"
+      ],
+      "explanation": "Handskriften skrevs på Island på 1200-talet. Den förvarades länge i Köpenhamn men lämnades tillbaka till Island 1971."
+    }
+  },
+  {
+    "id": "art-033",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Beowulf",
+    "en": {
+      "text": "Beowulf, the hero of the Old English epic, belongs to which people?",
+      "options": [
+        "The Geats",
+        "The Danes",
+        "The Angles",
+        "The Franks"
+      ],
+      "explanation": "The Geats lived in what is now southern Sweden. The poem is set in Scandinavia, where Beowulf helps the Danish king against the monster Grendel."
+    },
+    "sv": {
+      "text": "Beowulf, hjälten i det fornengelska eposet, tillhör vilket folk?",
+      "options": [
+        "Götarna",
+        "Danerna",
+        "Anglerna",
+        "Frankerna"
+      ],
+      "explanation": "Götarna levde i dagens södra Sverige. Dikten utspelar sig i Skandinavien, där Beowulf hjälper den danske kungen mot monstret Grendel."
+    }
+  },
+  {
+    "id": "art-034",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+    "en": {
+      "text": "Pablo Neruda, Nobel laureate in Literature, came from which country?",
+      "options": [
+        "Chile",
+        "Argentina",
+        "Peru",
+        "Colombia"
+      ],
+      "explanation": "Neruda was a Chilean poet and diplomat. His pen name is thought to come from the Czech poet Jan Neruda."
+    },
+    "sv": {
+      "text": "Från vilket land kom Nobelpristagaren Pablo Neruda?",
+      "options": [
+        "Chile",
+        "Argentina",
+        "Peru",
+        "Colombia"
+      ],
+      "explanation": "Neruda var chilensk poet och diplomat. Pseudonymen tros komma från den tjeckiske poeten Jan Neruda."
+    }
+  },
+  {
+    "id": "art-035",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Robinson_Crusoe",
+    "en": {
+      "text": "What does Robinson Crusoe name the man he rescues from cannibals?",
+      "options": [
+        "Sunday",
+        "Monday",
+        "Thursday",
+        "Friday"
+      ],
+      "explanation": "He names him after the day of the week they met. Crusoe spends 28 years on the island in total."
+    },
+    "sv": {
+      "text": "Vad döper Robinson Crusoe mannen han räddar från kannibaler till?",
+      "options": [
+        "Söndag",
+        "Måndag",
+        "Torsdag",
+        "Fredag"
+      ],
+      "explanation": "Han döper honom efter veckodagen då de möttes. Sammanlagt tillbringar Crusoe 28 år på ön."
+    }
+  },
+  {
+    "id": "art-036",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Astrid_Lindgren",
+    "en": {
+      "text": "In which Swedish town was Astrid Lindgren born?",
+      "options": [
+        "Vimmerby",
+        "Västervik",
+        "Växjö",
+        "Kalmar"
+      ],
+      "explanation": "She was born on a farm at Näs outside Vimmerby in 1907. The theme park Astrid Lindgren's World is there today."
+    },
+    "sv": {
+      "text": "I vilken svensk stad föddes Astrid Lindgren?",
+      "options": [
+        "Vimmerby",
+        "Västervik",
+        "Växjö",
+        "Kalmar"
+      ],
+      "explanation": "Hon föddes på gården Näs utanför Vimmerby 1907. Där ligger i dag Astrid Lindgrens Värld."
+    }
+  },
+  {
+    "id": "art-037",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Ronia,_the_Robber's_Daughter",
+    "en": {
+      "text": "What is the name of the boy from the rival robber clan in Ronia, the Robber's Daughter?",
+      "options": [
+        "Jonatan",
+        "Birk",
+        "Mio",
+        "Rasmus"
+      ],
+      "explanation": "Birk Borkason is the son of Borka, the rival of Ronia's father Mattis. The two clans share a castle split by a chasm."
+    },
+    "sv": {
+      "text": "Vad heter pojken från det fientliga rövarbandet i Ronja Rövardotter?",
+      "options": [
+        "Jonatan",
+        "Birk",
+        "Mio",
+        "Rasmus"
+      ],
+      "explanation": "Birk Borkasson är son till Borka, fiende till Ronjas pappa Mattis. Banden delar en borg som klyvts av en avgrund."
+    }
+  },
+  {
+    "id": "art-038",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Emil_i_Lönneberga",
+    "en": {
+      "text": "Where does Emil of Lönneberga end up after his pranks?",
+      "options": [
+        "In the cellar",
+        "In the hayloft",
+        "In the pigsty",
+        "In the woodshed"
+      ],
+      "explanation": "Emil sits in the carpenter's shed and passes the time carving little wooden men. In Swedish it is called 'snickerboa'."
+    },
+    "sv": {
+      "text": "Var hamnar Emil i Lönneberga efter sina hyss?",
+      "options": [
+        "I källaren",
+        "På höskullen",
+        "I grisstian",
+        "I snickerboa"
+      ],
+      "explanation": "Emil sitter i snickerboa och fördriver tiden med att tälja små trägubbar."
+    }
+  },
+  {
+    "id": "art-039",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Les_Misérables",
+    "en": {
+      "text": "Who wrote Les Misérables?",
+      "options": [
+        "Alexandre Dumas",
+        "Émile Zola",
+        "Victor Hugo",
+        "Honoré de Balzac"
+      ],
+      "explanation": "Victor Hugo published it in 1862, during his 15 years of exile on the island of Guernsey."
+    },
+    "sv": {
+      "text": "Vem skrev Les Misérables (Samhällets olycksbarn)?",
+      "options": [
+        "Alexandre Dumas",
+        "Émile Zola",
+        "Victor Hugo",
+        "Honoré de Balzac"
+      ],
+      "explanation": "Victor Hugo gav ut den 1862, under sina 15 år i exil på ön Guernsey."
+    }
+  },
+  {
+    "id": "art-040",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Waiting_for_Godot",
+    "en": {
+      "text": "Which playwright wrote Waiting for Godot, originally in French?",
+      "options": [
+        "Eugène Ionesco",
+        "Jean-Paul Sartre",
+        "Samuel Beckett",
+        "Albert Camus"
+      ],
+      "explanation": "The Irishman Samuel Beckett wrote it in French, and it was first staged in 1953. Godot never shows up."
+    },
+    "sv": {
+      "text": "Vilken dramatiker skrev I väntan på Godot, ursprungligen på franska?",
+      "options": [
+        "Eugène Ionesco",
+        "Jean-Paul Sartre",
+        "Samuel Beckett",
+        "Albert Camus"
+      ],
+      "explanation": "Irländaren Samuel Beckett skrev den på franska, och den sattes upp första gången 1953. Godot dyker aldrig upp."
+    }
+  },
+  {
+    "id": "art-041",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Mjölnir",
+    "en": {
+      "text": "What is the name of Thor's hammer?",
+      "options": [
+        "Mjölnir",
+        "Gungnir",
+        "Gram",
+        "Draupnir"
+      ],
+      "explanation": "Mjölnir is Thor's hammer. Gungnir is Odin's spear and Draupnir his gold ring that drips eight new rings every ninth night."
+    },
+    "sv": {
+      "text": "Vad heter Tors hammare?",
+      "options": [
+        "Mjölner",
+        "Gungner",
+        "Gram",
+        "Draupner"
+      ],
+      "explanation": "Mjölner är Tors hammare. Gungner är Odens spjut och Draupner hans guldring, som droppar åtta nya ringar var nionde natt."
+    }
+  },
+  {
+    "id": "art-042",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Sleipnir",
+    "en": {
+      "text": "What is unusual about Odin's horse Sleipnir?",
+      "options": [
+        "It has wings",
+        "It has eight legs",
+        "It has two heads",
+        "It is made of gold"
+      ],
+      "explanation": "Sleipnir has eight legs. In the myths it is the offspring of Loki, who had turned himself into a mare."
+    },
+    "sv": {
+      "text": "Vad är speciellt med Odens häst Sleipner?",
+      "options": [
+        "Den har vingar",
+        "Den har åtta ben",
+        "Den har två huvuden",
+        "Den är gjord av guld"
+      ],
+      "explanation": "Sleipner har åtta ben. Enligt myterna är den avkomma till Loke, som förvandlat sig till ett sto."
+    }
+  },
+  {
+    "id": "art-043",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Odin",
+    "en": {
+      "text": "What did Odin sacrifice at Mímir's well in exchange for wisdom?",
+      "options": [
+        "A hand",
+        "His tongue",
+        "An eye",
+        "His shadow"
+      ],
+      "explanation": "Odin gave one eye, which is why he is shown one-eyed. It was the god Týr who lost a hand, to the wolf Fenrir."
+    },
+    "sv": {
+      "text": "Vad offrade Oden vid Mimers brunn i utbyte mot visdom?",
+      "options": [
+        "En hand",
+        "Sin tunga",
+        "Ett öga",
+        "Sin skugga"
+      ],
+      "explanation": "Oden gav ett öga och avbildas därför enögd. Det var guden Tyr som förlorade en hand, till Fenrisulven."
+    }
+  },
+  {
+    "id": "art-044",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Fenrir",
+    "en": {
+      "text": "Which Norse god lost his hand in the jaws of the wolf Fenrir?",
+      "options": [
+        "Thor",
+        "Balder",
+        "Heimdall",
+        "Týr"
+      ],
+      "explanation": "Týr put his hand in Fenrir's mouth as a pledge while the gods bound the wolf. When Fenrir realised he was tricked, he bit it off."
+    },
+    "sv": {
+      "text": "Vilken nordisk gud förlorade sin hand i Fenrisulvens käftar?",
+      "options": [
+        "Tor",
+        "Balder",
+        "Heimdall",
+        "Tyr"
+      ],
+      "explanation": "Tyr lade handen i ulvens mun som pant när gudarna band den. När Fenrisulven förstod att den blivit lurad bet den av handen."
+    }
+  },
+  {
+    "id": "art-045",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Medusa",
+    "en": {
+      "text": "Which Greek hero cut off the head of Medusa?",
+      "options": [
+        "Heracles",
+        "Theseus",
+        "Perseus",
+        "Jason"
+      ],
+      "explanation": "Perseus used her severed head as a weapon, since it could still turn anyone who looked at it to stone."
+    },
+    "sv": {
+      "text": "Vilken grekisk hjälte högg huvudet av Medusa?",
+      "options": [
+        "Herakles",
+        "Theseus",
+        "Perseus",
+        "Jason"
+      ],
+      "explanation": "Perseus använde sedan huvudet som vapen, eftersom det fortfarande förvandlade alla som såg på det till sten."
+    }
+  },
+  {
+    "id": "art-046",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Prometheus",
+    "en": {
+      "text": "As punishment for stealing fire, an eagle ate one of Prometheus's organs every day. Which one?",
+      "options": [
+        "The liver",
+        "The heart",
+        "The lungs",
+        "The eyes"
+      ],
+      "explanation": "His liver grew back each night, so the torment never ended. The Greeks thought the liver was the seat of emotions."
+    },
+    "sv": {
+      "text": "Som straff för att ha stulit elden åt en örn varje dag ett av Prometheus organ. Vilket?",
+      "options": [
+        "Levern",
+        "Hjärtat",
+        "Lungorna",
+        "Ögonen"
+      ],
+      "explanation": "Levern växte ut igen varje natt, så plågan tog aldrig slut. Grekerna trodde att levern var känslornas säte."
+    }
+  },
+  {
+    "id": "art-047",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Labours_of_Hercules",
+    "en": {
+      "text": "Which of Heracles' twelve labours did he have to finish in a single day?",
+      "options": [
+        "Killing the Nemean lion",
+        "Slaying the Hydra",
+        "Cleaning the Augean stables",
+        "Capturing Cerberus"
+      ],
+      "explanation": "He cleaned King Augeas's huge stables in one day by diverting two rivers through them."
+    },
+    "sv": {
+      "text": "Vilket av Herakles tolv stordåd måste han klara på en enda dag?",
+      "options": [
+        "Döda nemeiska lejonet",
+        "Döda Hydran",
+        "Rengöra Augias stall",
+        "Fånga Kerberos"
+      ],
+      "explanation": "Han rengjorde kung Augias enorma stall på en dag genom att leda två floder genom dem."
+    }
+  },
+  {
+    "id": "art-048",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Anthem_of_Europe",
+    "en": {
+      "text": "The anthem of the European Union is based on music by which composer?",
+      "options": [
+        "Mozart",
+        "Beethoven",
+        "Handel",
+        "Haydn"
+      ],
+      "explanation": "It is the Ode to Joy from Beethoven's Ninth Symphony. The Council of Europe adopted it in 1972, and the EU followed in 1985."
+    },
+    "sv": {
+      "text": "Europeiska unionens hymn bygger på musik av vilken tonsättare?",
+      "options": [
+        "Mozart",
+        "Beethoven",
+        "Händel",
+        "Haydn"
+      ],
+      "explanation": "Det är Ode till glädjen ur Beethovens nionde symfoni. Europarådet antog den 1972 och EU följde efter 1985."
+    }
+  },
+  {
+    "id": "art-049",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Antonio_Vivaldi",
+    "en": {
+      "text": "Besides being a composer, what was Antonio Vivaldi?",
+      "options": [
+        "A doctor",
+        "A lawyer",
+        "A Catholic priest",
+        "A naval officer"
+      ],
+      "explanation": "He was ordained at 25 and nicknamed 'the Red Priest' for his red hair. He wrote much of his music for the all-female orchestra of a Venetian home for abandoned children."
+    },
+    "sv": {
+      "text": "Förutom tonsättare, vad var Antonio Vivaldi?",
+      "options": [
+        "Läkare",
+        "Advokat",
+        "Katolsk präst",
+        "Sjöofficer"
+      ],
+      "explanation": "Han prästvigdes vid 25 och kallades 'den röde prästen' för sitt röda hår. Mycket av hans musik skrevs för den helt kvinnliga orkestern på ett barnhem i Venedig."
+    }
+  },
+  {
+    "id": "art-050",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Carmen",
+    "en": {
+      "text": "In which Spanish city is Bizet's opera Carmen set?",
+      "options": [
+        "Seville",
+        "Madrid",
+        "Barcelona",
+        "Granada"
+      ],
+      "explanation": "Carmen works in a cigarette factory in Seville. The 1875 premiere in Paris shocked its audience, and Bizet died suddenly soon after, never knowing it would become a world hit."
+    },
+    "sv": {
+      "text": "I vilken spansk stad utspelar sig Bizets opera Carmen?",
+      "options": [
+        "Sevilla",
+        "Madrid",
+        "Barcelona",
+        "Granada"
+      ],
+      "explanation": "Carmen arbetar på en cigarrettfabrik i Sevilla. Uruppförandet i Paris 1875 chockade publiken, och Bizet dog hastigt kort därefter, utan att veta att den skulle bli en världssuccé."
+    }
+  },
+  {
+    "id": "art-051",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/The_Magic_Flute",
+    "en": {
+      "text": "The Queen of the Night, famous for her very high aria, is a character in which opera?",
+      "options": [
+        "Don Giovanni",
+        "The Marriage of Figaro",
+        "Così fan tutte",
+        "The Magic Flute"
+      ],
+      "explanation": "She appears in Mozart's The Magic Flute, which premiered in Vienna in 1791, the year he died."
+    },
+    "sv": {
+      "text": "Nattens drottning, känd för sin extremt höga aria, är en roll i vilken opera?",
+      "options": [
+        "Don Giovanni",
+        "Figaros bröllop",
+        "Così fan tutte",
+        "Trollflöjten"
+      ],
+      "explanation": "Hon finns i Mozarts Trollflöjten, som hade premiär i Wien 1791, samma år som han dog."
+    }
+  },
+  {
+    "id": "art-052",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Aida",
+    "en": {
+      "text": "In which city did Verdi's opera Aida have its world premiere?",
+      "options": [
+        "Milan",
+        "Cairo",
+        "Venice",
+        "Paris"
+      ],
+      "explanation": "Aida, set in ancient Egypt, premiered at the Khedivial Opera House in Cairo in December 1871."
+    },
+    "sv": {
+      "text": "I vilken stad hade Verdis opera Aida sin urpremiär?",
+      "options": [
+        "Milano",
+        "Kairo",
+        "Venedig",
+        "Paris"
+      ],
+      "explanation": "Aida, som utspelar sig i det forntida Egypten, hade premiär på operahuset i Kairo i december 1871."
+    }
+  },
+  {
+    "id": "art-053",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Un_ballo_in_maschera",
+    "en": {
+      "text": "Verdi's A Masked Ball is about the murder of Sweden's Gustav III, but censors made him move the story. Where to?",
+      "options": [
+        "Boston",
+        "Naples",
+        "Vienna",
+        "Lisbon"
+      ],
+      "explanation": "Killing a European king on stage was too sensitive, so the setting became colonial Boston. Modern productions often move it back to Stockholm."
+    },
+    "sv": {
+      "text": "Verdis Maskeradbalen handlar om mordet på Gustav III, men censuren tvingade honom att flytta handlingen. Vart?",
+      "options": [
+        "Boston",
+        "Neapel",
+        "Wien",
+        "Lissabon"
+      ],
+      "explanation": "Att mörda en europeisk kung på scen var för känsligt, så handlingen hamnade i kolonialtidens Boston. Moderna uppsättningar flyttar den ofta tillbaka till Stockholm."
+    }
+  },
+  {
+    "id": "art-054",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/4′33″",
+    "en": {
+      "text": "Which composer wrote 4′33″, a piece in which the musicians play nothing at all?",
+      "options": [
+        "Philip Glass",
+        "John Cage",
+        "Steve Reich",
+        "Karlheinz Stockhausen"
+      ],
+      "explanation": "John Cage's 1952 piece is meant to make the audience listen to the sounds around them."
+    },
+    "sv": {
+      "text": "Vilken tonsättare skrev 4′33″, ett stycke där musikerna inte spelar någonting alls?",
+      "options": [
+        "Philip Glass",
+        "John Cage",
+        "Steve Reich",
+        "Karlheinz Stockhausen"
+      ],
+      "explanation": "John Cages verk från 1952 ska få publiken att lyssna på ljuden omkring sig."
+    }
+  },
+  {
+    "id": "art-055",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Messiah_(Handel)",
+    "en": {
+      "text": "In which city was Handel's Messiah first performed?",
+      "options": [
+        "London",
+        "Hamburg",
+        "Halle",
+        "Dublin"
+      ],
+      "explanation": "It premiered at a charity concert in Dublin on 13 April 1742. Handel, though German-born, lived in London."
+    },
+    "sv": {
+      "text": "I vilken stad uruppfördes Händels Messias?",
+      "options": [
+        "London",
+        "Hamburg",
+        "Halle",
+        "Dublin"
+      ],
+      "explanation": "Det uruppfördes vid en välgörenhetskonsert i Dublin den 13 april 1742. Den tyskfödde Händel bodde i London."
+    }
+  },
+  {
+    "id": "art-056",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Finlandia",
+    "en": {
+      "text": "Who composed Finlandia, a hymn-like symbol of Finnish independence?",
+      "options": [
+        "Jean Sibelius",
+        "Edvard Grieg",
+        "Carl Nielsen",
+        "Hugo Alfvén"
+      ],
+      "explanation": "Sibelius wrote it in 1899 as a protest against Russian censorship. It was sometimes performed under other names to get past the censors."
+    },
+    "sv": {
+      "text": "Vem komponerade Finlandia, en symbol för Finlands självständighet?",
+      "options": [
+        "Jean Sibelius",
+        "Edvard Grieg",
+        "Carl Nielsen",
+        "Hugo Alfvén"
+      ],
+      "explanation": "Sibelius skrev den 1899 som en protest mot rysk censur. Den spelades ibland under andra namn för att slippa förbi censorerna."
+    }
+  },
+  {
+    "id": "art-057",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Carl_Michael_Bellman",
+    "en": {
+      "text": "Which 18th-century Swedish poet wrote Fredman's Epistles?",
+      "options": [
+        "Evert Taube",
+        "Carl Michael Bellman",
+        "Esaias Tegnér",
+        "Gustaf Fröding"
+      ],
+      "explanation": "Bellman's songs about drinkers and taverns in Stockholm are still sung today. King Gustav III was one of his patrons."
+    },
+    "sv": {
+      "text": "Vilken svensk 1700-talsskald skrev Fredmans epistlar?",
+      "options": [
+        "Evert Taube",
+        "Carl Michael Bellman",
+        "Esaias Tegnér",
+        "Gustaf Fröding"
+      ],
+      "explanation": "Bellmans visor om supare och krogar i Stockholm sjungs än i dag. Gustav III var en av hans beskyddare."
+    }
+  },
+  {
+    "id": "art-058",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1986_musical)",
+    "en": {
+      "text": "Andrew Lloyd Webber's The Phantom of the Opera is based on a novel by which French author?",
+      "options": [
+        "Victor Hugo",
+        "Jules Verne",
+        "Gaston Leroux",
+        "Alexandre Dumas"
+      ],
+      "explanation": "Gaston Leroux's novel came out in 1910. The underground lake in the story exists for real: a huge water cistern beneath the Paris Opera."
+    },
+    "sv": {
+      "text": "Andrew Lloyd Webbers Fantomen på Operan bygger på en roman av vilken fransk författare?",
+      "options": [
+        "Victor Hugo",
+        "Jules Verne",
+        "Gaston Leroux",
+        "Alexandre Dumas"
+      ],
+      "explanation": "Gaston Leroux roman kom 1910. Den underjordiska sjön i berättelsen finns på riktigt: en enorm vattencistern under Parisoperan."
+    }
+  },
+  {
+    "id": "art-059",
+    "category": "arts",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Madama_Butterfly",
+    "en": {
+      "text": "In which Japanese city is Puccini's Madama Butterfly set?",
+      "options": [
+        "Nagasaki",
+        "Tokyo",
+        "Kyoto",
+        "Osaka"
+      ],
+      "explanation": "The story takes place in the port of Nagasaki, where a memorial to Puccini stands today in Glover Garden."
+    },
+    "sv": {
+      "text": "I vilken japansk stad utspelar sig Puccinis Madama Butterfly?",
+      "options": [
+        "Nagasaki",
+        "Tokyo",
+        "Kyoto",
+        "Osaka"
+      ],
+      "explanation": "Handlingen utspelar sig i hamnstaden Nagasaki, där det i dag finns ett minnesmärke över Puccini i Glover Garden."
+    }
+  },
+  {
+    "id": "art-060",
+    "category": "arts",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/The_Night_Watch",
+    "en": {
+      "text": "Rembrandt's The Night Watch shows a scene at night.",
+      "explanation": "False. It shows a militia company in daylight. Darkened varnish made it look like night, and the nickname stuck."
+    },
+    "sv": {
+      "text": "Rembrandts Nattvakten föreställer en scen på natten.",
+      "explanation": "Falskt. Den visar ett borgargarde i dagsljus. Mörknad fernissa fick den att se nattlig ut, och namnet fastnade."
+    }
+  },
+  {
+    "id": "art-062",
+    "category": "arts",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Hilma_af_Klint",
+    "en": {
+      "text": "Hilma af Klint, a pioneer of abstract art, asked that her abstract works stay unseen until 20 years after her death.",
+      "explanation": "True. She felt the world was not ready for them. Much of her abstract work predates Kandinsky's."
+    },
+    "sv": {
+      "text": "Hilma af Klint, en pionjär inom abstrakt konst, bad att hennes abstrakta verk inte skulle visas förrän 20 år efter hennes död.",
+      "explanation": "Sant. Hon ansåg att världen inte var mogen. Mycket av hennes abstrakta konst är äldre än Kandinskys."
+    }
+  },
+  {
+    "id": "art-063",
+    "category": "arts",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Big_Ben",
+    "en": {
+      "text": "Strictly speaking, Big Ben is the name of the great bell, not the clock tower in London.",
+      "explanation": "True. Big Ben is the nickname of the Great Bell. The tower was renamed Elizabeth Tower in 2012."
+    },
+    "sv": {
+      "text": "Egentligen är Big Ben namnet på den stora klockan, inte på klocktornet i London.",
+      "explanation": "Sant. Big Ben är smeknamnet på den stora klockan. Tornet döptes om till Elizabeth Tower 2012."
+    }
+  },
+  {
+    "id": "art-064",
+    "category": "arts",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Frédéric_Chopin",
+    "en": {
+      "text": "Chopin's heart is buried in a different city from the rest of his body.",
+      "explanation": "True. He is buried in Paris, but his heart was taken to Warsaw and is kept in a pillar of the Holy Cross Church."
+    },
+    "sv": {
+      "text": "Chopins hjärta ligger begravt i en annan stad än resten av hans kropp.",
+      "explanation": "Sant. Han ligger begravd i Paris, men hjärtat fördes till Warszawa och finns i en pelare i Heliga korsets kyrka."
+    }
+  },
+  {
+    "id": "art-065",
+    "category": "arts",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Neuschwanstein_Castle",
+    "en": {
+      "text": "Neuschwanstein Castle in Bavaria inspired Sleeping Beauty Castle at Disneyland.",
+      "explanation": "True. The fairy-tale castle of King Ludwig II became the model for Disney's castle."
+    },
+    "sv": {
+      "text": "Slottet Neuschwanstein i Bayern var förebild för Törnrosas slott i Disneyland.",
+      "explanation": "Sant. Kung Ludvig II:s sagoslott blev förebild för Disneys slott."
+    }
+  },
+  {
+    "id": "art-066",
+    "category": "arts",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Globe_Theatre",
+    "en": {
+      "text": "Shakespeare's original Globe Theatre burned down after a stage cannon misfired during a play.",
+      "explanation": "True. In 1613 a cannon shot during Henry VIII set the thatched roof on fire. A new Globe was built within a year."
+    },
+    "sv": {
+      "text": "Shakespeares ursprungliga Globeteatern brann ner efter att en kanon på scenen avfyrats fel under en föreställning.",
+      "explanation": "Sant. År 1613 tände ett kanonskott under Henrik VIII eld på halmtaket. En ny Globe byggdes inom ett år."
+    }
+  },
+  {
+    "id": "art-067",
+    "category": "arts",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+    "en": {
+      "text": "The Mona Lisa is painted on canvas.",
+      "explanation": "False. It is painted on a panel of poplar wood, which has warped and developed a crack over the centuries."
+    },
+    "sv": {
+      "text": "Mona Lisa är målad på duk.",
+      "explanation": "Falskt. Den är målad på en pannå av poppel, som har slagit sig och fått en spricka genom åren."
+    }
+  },
+  {
+    "id": "art-068",
+    "category": "arts",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/The_Wonderful_Adventures_of_Nils",
+    "en": {
+      "text": "Selma Lagerlöf's Nils Holgersson was commissioned as a geography reader for Swedish schools.",
+      "explanation": "True. The National Teachers Association asked her in 1902 to write a book teaching children about Sweden."
+    },
+    "sv": {
+      "text": "Selma Lagerlöfs Nils Holgersson beställdes som en läsebok i geografi för svenska skolor.",
+      "explanation": "Sant. En lärarförening bad henne 1902 skriva en läsebok i geografi för folkskolan."
+    }
+  },
+  {
+    "id": "art-069",
+    "category": "arts",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Tove_Jansson",
+    "en": {
+      "text": "Tove Jansson originally wrote the Moomin books in Finnish.",
+      "explanation": "False. Jansson belonged to Finland's Swedish-speaking minority and wrote the books in Swedish."
+    },
+    "sv": {
+      "text": "Tove Jansson skrev ursprungligen Muminböckerna på finska.",
+      "explanation": "Falskt. Jansson tillhörde den finlandssvenska minoriteten och skrev böckerna på svenska."
+    }
+  },
+  {
+    "id": "art-070",
+    "category": "arts",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Twinkle,_Twinkle,_Little_Star",
+    "en": {
+      "text": "Mozart composed the melody of Twinkle, Twinkle, Little Star.",
+      "explanation": "False. The French tune 'Ah! vous dirai-je, maman' was published in 1761, when Mozart was five. He later wrote famous variations on it."
+    },
+    "sv": {
+      "text": "Mozart komponerade melodin till Blinka lilla stjärna.",
+      "explanation": "Falskt. Den franska melodin 'Ah! vous dirai-je, maman' trycktes 1761, när Mozart var fem år. Han skrev senare berömda variationer på den."
+    }
+  },
+  {
+    "id": "art-071",
+    "category": "arts",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/The_Little_Mermaid",
+    "en": {
+      "text": "In H.C. Andersen's original tale, the little mermaid marries the prince.",
+      "explanation": "False. The prince marries someone else. The mermaid refuses to kill him to save herself."
+    },
+    "sv": {
+      "text": "I H.C. Andersens originalsaga gifter sig den lilla sjöjungfrun med prinsen.",
+      "explanation": "Falskt. Prinsen gifter sig med en annan. Sjöjungfrun vägrar döda honom för att rädda sig själv."
+    }
+  },
+  {
+    "id": "art-072",
+    "category": "arts",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Frankenstein",
+    "en": {
+      "text": "In Mary Shelley's novel, Frankenstein is the name of the monster.",
+      "explanation": "False. Victor Frankenstein is the scientist. His creature is never given a name."
+    },
+    "sv": {
+      "text": "I Mary Shelleys roman är Frankenstein namnet på monstret.",
+      "explanation": "Falskt. Victor Frankenstein är vetenskapsmannen. Varelsen han skapar får aldrig något namn."
+    }
+  },
+  {
+    "id": "art-073",
+    "category": "arts",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Drottningholm_Palace_Theatre",
+    "en": {
+      "text": "The 18th-century theatre at Drottningholm Palace still uses its original stage machinery.",
+      "explanation": "True. It opened in 1766 and is one of very few 18th-century theatres in Europe still used with its original machinery."
+    },
+    "sv": {
+      "text": "1700-talsteatern på Drottningholms slott används fortfarande med sitt ursprungliga scenmaskineri.",
+      "explanation": "Sant. Den invigdes 1766 och är en av mycket få 1700-talsteatrar i Europa som fortfarande används med originalmaskineriet."
+    }
+  },
+  {
+    "id": "art-074",
+    "category": "arts",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Franz_Kafka",
+    "en": {
+      "text": "Kafka wanted his unpublished manuscripts destroyed, but his friend refused.",
+      "explanation": "True. Max Brod ignored Kafka's wishes and published The Trial and The Castle after Kafka's death in 1924."
+    },
+    "sv": {
+      "text": "Kafka ville att hans opublicerade manus skulle förstöras, men hans vän vägrade.",
+      "explanation": "Sant. Max Brod struntade i Kafkas önskan och gav ut Processen och Slottet efter hans död 1924."
+    }
+  },
+  {
+    "id": "art-075",
+    "category": "arts",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/August_Strindberg",
+    "en": {
+      "text": "August Strindberg was also a painter.",
+      "explanation": "True. Alongside his plays, novels and poems, Strindberg painted throughout his life."
+    },
+    "sv": {
+      "text": "August Strindberg var också målare.",
+      "explanation": "Sant. Vid sidan av pjäser, romaner och dikter målade Strindberg genom hela livet."
+    }
+  },
+  {
+    "id": "art-076",
+    "category": "arts",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Pantheon,_Rome",
+    "en": {
+      "text": "The dome of the Pantheon in Rome, almost 2,000 years old, is still the largest unreinforced concrete dome in the world.",
+      "explanation": "True. It is made of Roman concrete without steel, and has an open oculus at the top."
+    },
+    "sv": {
+      "text": "Kupolen på Pantheon i Rom, nästan 2 000 år gammal, är fortfarande världens största kupol av oarmerad betong.",
+      "explanation": "Sant. Den är gjord av romersk betong utan armering och har en öppning, ett oculus, i toppen."
+    }
+  },
+  {
+    "id": "art-077",
+    "category": "arts",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Taj_Mahal",
+    "en": {
+      "text": "The emperor who built the Taj Mahal for his wife is buried there too.",
+      "explanation": "True. Shah Jahan built it for Mumtaz Mahal, and his own tomb was later placed beside hers."
+    },
+    "sv": {
+      "text": "Kejsaren som byggde Taj Mahal åt sin hustru ligger själv begravd där.",
+      "explanation": "Sant. Shah Jahan byggde det åt Mumtaz Mahal, och hans egen grav placerades senare bredvid hennes."
+    }
+  },
+  {
+    "id": "art-078",
+    "category": "arts",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/The_Thinker",
+    "en": {
+      "text": "Rodin's The Thinker was first designed as part of a large bronze doorway called The Gates of Hell.",
+      "explanation": "True. The doorway was inspired by Dante's Divine Comedy, and the figure may first have been meant to show Dante himself."
+    },
+    "sv": {
+      "text": "Rodins Tänkaren var först tänkt som en del av en stor bronsport kallad Helvetesporten.",
+      "explanation": "Sant. Porten inspirerades av Dantes Den gudomliga komedin, och figuren var kanske först tänkt att föreställa Dante själv."
+    }
+  },
+  {
+    "id": "art-079",
+    "category": "arts",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Beowulf",
+    "en": {
+      "text": "The epic poem Beowulf was written in Old Norse.",
+      "explanation": "False. It is in Old English, even though the story is set in Scandinavia."
+    },
+    "sv": {
+      "text": "Eposet Beowulf skrevs på fornnordiska.",
+      "explanation": "Falskt. Det är skrivet på fornengelska, trots att handlingen utspelar sig i Skandinavien."
+    }
+  },
+  {
+    "id": "art-080",
+    "category": "arts",
+    "type": "tf",
+    "difficulty": 3,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Jørn_Utzon",
+    "en": {
+      "text": "Jørn Utzon, the architect of the Sydney Opera House, never went back to Australia to see it finished.",
+      "explanation": "True. He resigned in 1966 after disputes and vowed never to return. He died in 2008 without seeing it completed."
+    },
+    "sv": {
+      "text": "Jørn Utzon, arkitekten bakom operahuset i Sydney, återvände aldrig till Australien för att se det färdigt.",
+      "explanation": "Sant. Han hoppade av 1966 efter konflikter och lovade att aldrig komma tillbaka. Han dog 2008 utan att ha sett det färdigt."
+    }
+  },
+  {
+    "id": "art-081",
+    "category": "arts",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 5.17,
+    "reference_num": 3,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/David_(Michelangelo)",
+    "en": {
+      "text": "How tall is Michelangelo's marble statue of David?",
+      "explanation": "David stands 5.17 metres tall. The marble block had lain unused for years after two earlier sculptors gave up on it."
+    },
+    "sv": {
+      "text": "Hur hög är Michelangelos marmorstaty David?",
+      "explanation": "David är 5,17 meter hög. Marmorblocket hade legat oanvänt i åratal efter att två tidigare skulptörer gett upp."
+    }
+  },
+  {
+    "id": "art-082",
+    "category": "arts",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 828,
+    "reference_num": 700,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+    "en": {
+      "text": "How tall is the Burj Khalifa in Dubai (to the top of its spire)?",
+      "explanation": "It is 828 metres tall. The spire alone is 242.6 metres, taller than many skyscrapers."
+    },
+    "sv": {
+      "text": "Hur hög är Burj Khalifa i Dubai (till toppen av spiran)?",
+      "explanation": "Den är 828 meter hög. Enbart spiran är 242,6 meter, högre än många skyskrapor."
+    }
+  },
+  {
+    "id": "art-083",
+    "category": "arts",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 451.9,
+    "reference_num": 500,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/Petronas_Towers",
+    "en": {
+      "text": "How tall are the Petronas Towers in Kuala Lumpur?",
+      "explanation": "They reach 451.9 metres and were the world's tallest buildings from 1998 to 2004. A skybridge links the two towers."
+    },
+    "sv": {
+      "text": "Hur höga är Petronas Towers i Kuala Lumpur?",
+      "explanation": "De når 451,9 meter och var världens högsta byggnader 1998–2004. En bro högt upp förbinder de två tornen."
+    }
+  },
+  {
+    "id": "art-084",
+    "category": "arts",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 93,
+    "reference_num": 120,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+    "en": {
+      "text": "How tall is the Statue of Liberty from the ground to the tip of the torch?",
+      "explanation": "About 93 metres including the pedestal. The copper statue itself is about 46 metres."
+    },
+    "sv": {
+      "text": "Hur hög är Frihetsgudinnan från marken till toppen av facklan?",
+      "explanation": "Ungefär 93 meter inklusive sockeln. Själva kopparstatyn är ungefär 46 meter."
+    }
+  },
+  {
+    "id": "art-085",
+    "category": "arts",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 30,
+    "reference_num": 50,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue)",
+    "en": {
+      "text": "How tall is the Christ the Redeemer statue in Rio de Janeiro, not counting its pedestal?",
+      "explanation": "The statue is 30 metres tall, 38 metres with the pedestal. It was dedicated in 1931."
+    },
+    "sv": {
+      "text": "Hur hög är Kristusstatyn i Rio de Janeiro, utan sockeln?",
+      "explanation": "Statyn är 30 meter hög, 38 meter med sockeln. Den invigdes 1931."
+    }
+  },
+  {
+    "id": "art-086",
+    "category": "arts",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 1.25,
+    "reference_num": 3,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/The_Little_Mermaid_(statue)",
+    "en": {
+      "text": "How tall is the Little Mermaid statue in Copenhagen?",
+      "explanation": "Only 1.25 metres. Many visitors are surprised by how small it is."
+    },
+    "sv": {
+      "text": "Hur hög är statyn Den lilla sjöjungfrun i Köpenhamn?",
+      "explanation": "Bara 1,25 meter. Många besökare blir förvånade över hur liten den är."
+    }
+  },
+  {
+    "id": "art-087",
+    "category": "arts",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 77,
+    "reference_num": 120,
+    "unit": "cm",
+    "source_url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+    "en": {
+      "text": "How tall is the Mona Lisa painting?",
+      "explanation": "It is just 77 by 53 centimetres, much smaller than many visitors expect."
+    },
+    "sv": {
+      "text": "Hur hög är målningen Mona Lisa?",
+      "explanation": "Den är bara 77 gånger 53 centimeter, mycket mindre än många besökare väntar sig."
+    }
+  },
+  {
+    "id": "art-088",
+    "category": "arts",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 55.86,
+    "reference_num": 80,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+    "en": {
+      "text": "How tall is the Leaning Tower of Pisa at its highest side?",
+      "explanation": "It reaches 55.86 metres on the high side. Building began in 1173 and took about two centuries."
+    },
+    "sv": {
+      "text": "Hur högt är det lutande tornet i Pisa på sin högsta sida?",
+      "explanation": "Det når 55,86 meter på den högre sidan. Bygget började 1173 och tog ungefär två sekel."
+    }
+  },
+  {
+    "id": "art-089",
+    "category": "arts",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 154,
+    "reference_num": 100,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/Shakespeare's_sonnets",
+    "en": {
+      "text": "How many sonnets are in the 1609 collection of Shakespeare's sonnets?",
+      "explanation": "The collection has 154 sonnets. Most of the first 126 are addressed to a young man."
+    },
+    "sv": {
+      "text": "Hur många sonetter finns i Shakespeares sonettsamling från 1609?",
+      "explanation": "Samlingen har 154 sonetter. De flesta av de första 126 riktar sig till en ung man."
+    }
+  },
+  {
+    "id": "art-090",
+    "category": "arts",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 20,
+    "reference_num": 12,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+    "en": {
+      "text": "How many children did Johann Sebastian Bach have?",
+      "explanation": "Bach had 20 children with two wives. Several of them became composers, including C. P. E. Bach."
+    },
+    "sv": {
+      "text": "Hur många barn fick Johann Sebastian Bach?",
+      "explanation": "Bach fick 20 barn med två fruar. Flera av dem blev tonsättare, bland dem C.P.E. Bach."
+    }
+  },
+  {
+    "id": "art-091",
+    "category": "arts",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 35,
+    "reference_num": 45,
+    "unit": "years",
+    "source_url": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+    "en": {
+      "text": "How old was Mozart when he died?",
+      "explanation": "Mozart died at 35, leaving his Requiem unfinished. In Köchel's catalogue the Requiem is number 626."
+    },
+    "sv": {
+      "text": "Hur gammal var Mozart när han dog?",
+      "explanation": "Mozart dog 35 år gammal och lämnade sitt Requiem ofullbordat. I Köchelförteckningen har Requiem nummer 626."
+    }
+  },
+  {
+    "id": "art-092",
+    "category": "arts",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 88,
+    "reference_num": 100,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/Piano",
+    "en": {
+      "text": "How many keys does a standard modern piano have?",
+      "explanation": "88 keys is the standard. A few makers, such as Bösendorfer, build pianos with extra keys."
+    },
+    "sv": {
+      "text": "Hur många tangenter har ett vanligt modernt piano?",
+      "explanation": "88 tangenter är standard. Några tillverkare, till exempel Bösendorfer, bygger pianon med extra tangenter."
+    }
+  },
+  {
+    "id": "art-093",
+    "category": "arts",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 32,
+    "reference_num": 50,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/Campbell's_Soup_Cans",
+    "en": {
+      "text": "How many canvases make up Andy Warhol's Campbell's Soup Cans (1962)?",
+      "explanation": "There are 32 canvases of the same size, each showing a different variety of Campbell's soup."
+    },
+    "sv": {
+      "text": "Hur många dukar består Andy Warhols Campbell's Soup Cans (1962) av?",
+      "explanation": "Det är 32 lika stora dukar, var och en med en annan sorts Campbell's-soppa."
+    }
+  },
+  {
+    "id": "art-094",
+    "category": "arts",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 15,
+    "reference_num": 10,
+    "unit": "hours",
+    "source_url": "https://en.wikipedia.org/wiki/Der_Ring_des_Nibelungen",
+    "en": {
+      "text": "Wagner's Ring cycle is four operas. Roughly how long does the whole cycle take to play?",
+      "explanation": "About 15 hours of music, usually spread over four evenings. The first part, Das Rheingold, has no interval."
+    },
+    "sv": {
+      "text": "Wagners Nibelungens ring består av fyra operor. Ungefär hur lång speltid har hela cykeln?",
+      "explanation": "Ungefär 15 timmars musik, oftast utspridd på fyra kvällar. Första delen, Rhenguldet, saknar paus."
+    }
+  },
+  {
+    "id": "art-095",
+    "category": "arts",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 14000,
+    "reference_num": 5000,
+    "unit": "people",
+    "source_url": "https://en.wikipedia.org/wiki/Epidaurus",
+    "en": {
+      "text": "How many spectators could the ancient theatre of Epidaurus in Greece seat?",
+      "explanation": "It seats up to about 14,000 people and is often called the most perfect ancient Greek theatre for its acoustics."
+    },
+    "sv": {
+      "text": "Hur många åskådare rymde den antika teatern i Epidauros i Grekland?",
+      "explanation": "Den rymmer upp till omkring 14 000 personer och kallas ofta den mest fulländade antika grekiska teatern när det gäller akustik."
+    }
+  },
+  {
+    "id": "art-096",
+    "category": "arts",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1911,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1850,
+    "max": 1990,
+    "source_url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+    "en": {
+      "text": "In which year was the Mona Lisa stolen from the Louvre?",
+      "explanation": "Vincenzo Peruggia stole it in 1911 and kept it for two years. The theft made it the world's most famous painting."
+    },
+    "sv": {
+      "text": "Vilket år stals Mona Lisa från Louvren?",
+      "explanation": "Vincenzo Peruggia stal den 1911 och behöll den i två år. Stölden gjorde den till världens mest kända målning."
+    }
+  },
+  {
+    "id": "art-097",
+    "category": "arts",
+    "type": "ballpark",
+    "difficulty": 1,
+    "answer_num": 1945,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1900,
+    "max": 2000,
+    "source_url": "https://en.wikipedia.org/wiki/Pippi_Longstocking",
+    "en": {
+      "text": "In which year was the first Pippi Longstocking book published?",
+      "explanation": "Pippi Longstocking came out in November 1945. Lindgren's daughter Karin invented the name when she asked for a story while home sick."
+    },
+    "sv": {
+      "text": "Vilket år kom den första boken om Pippi Långstrump ut?",
+      "explanation": "Pippi Långstrump kom ut i november 1945. Lindgrens dotter Karin hittade på namnet när hon låg sjuk och ville höra en saga."
+    }
+  },
+  {
+    "id": "art-098",
+    "category": "arts",
+    "type": "ballpark",
+    "difficulty": 1,
+    "answer_num": 1889,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1800,
+    "max": 1960,
+    "source_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+    "en": {
+      "text": "In which year was the Eiffel Tower completed?",
+      "explanation": "It was finished in March 1889 for the World's Fair, after just over two years of building. It was the world's tallest structure until 1930."
+    },
+    "sv": {
+      "text": "Vilket år stod Eiffeltornet klart?",
+      "explanation": "Det blev klart i mars 1889 till världsutställningen, efter drygt två års bygge. Det var världens högsta byggnadsverk fram till 1930."
+    }
+  },
+  {
+    "id": "art-099",
+    "category": "arts",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1882,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1800,
+    "max": 1960,
+    "source_url": "https://en.wikipedia.org/wiki/Sagrada_Família",
+    "en": {
+      "text": "In which year did construction of the Sagrada Família in Barcelona begin?",
+      "explanation": "Work started in 1882. Gaudí devoted the rest of his life to it, yet when he died in 1926 less than a quarter was complete."
+    },
+    "sv": {
+      "text": "Vilket år började bygget av Sagrada Família i Barcelona?",
+      "explanation": "Arbetet började 1882. Gaudí ägnade resten av sitt liv åt den, men när han dog 1926 var mindre än en fjärdedel klar."
+    }
+  },
+  {
+    "id": "art-100",
+    "category": "arts",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 80,
+    "unit": "year",
+    "scale": "linear",
+    "min": 0,
+    "max": 400,
+    "source_url": "https://en.wikipedia.org/wiki/Colosseum",
+    "en": {
+      "text": "In which year AD was the Colosseum in Rome completed?",
+      "explanation": "It was finished in AD 80 under Emperor Titus, only about eight years after building began."
+    },
+    "sv": {
+      "text": "Vilket år e.Kr. stod Colosseum i Rom färdigt?",
+      "explanation": "Det blev klart år 80 under kejsar Titus, bara runt åtta år efter att bygget börjat."
+    }
+  },
+  {
+    "id": "art-101",
+    "category": "arts",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 537,
+    "unit": "year",
+    "scale": "linear",
+    "min": 200,
+    "max": 1200,
+    "source_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+    "en": {
+      "text": "In which year was the current Hagia Sophia in Istanbul completed?",
+      "explanation": "It was consecrated in 537, just five years after work began, and had the largest interior space in the world."
+    },
+    "sv": {
+      "text": "Vilket år stod nuvarande Hagia Sofia i Istanbul klar?",
+      "explanation": "Den invigdes 537, bara fem år efter att bygget börjat, och hade världens största inomhusrum."
+    }
+  },
+  {
+    "id": "art-102",
+    "category": "arts",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 860,
+    "unit": "count",
+    "scale": "log",
+    "min": 50,
+    "max": 10000,
+    "source_url": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+    "en": {
+      "text": "About how many oil paintings did Vincent van Gogh make?",
+      "explanation": "Around 860, most of them in the last two years of his life. Including drawings and watercolours, he made about 2,100 works."
+    },
+    "sv": {
+      "text": "Ungefär hur många oljemålningar gjorde Vincent van Gogh?",
+      "explanation": "Runt 860, de flesta under hans två sista levnadsår. Med teckningar och akvareller blir det runt 2 100 verk."
+    }
+  },
+  {
+    "id": "art-103",
+    "category": "arts",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 8000,
+    "unit": "count",
+    "scale": "log",
+    "min": 300,
+    "max": 200000,
+    "source_url": "https://en.wikipedia.org/wiki/Terracotta_Army",
+    "en": {
+      "text": "About how many soldier figures are estimated to be in China's Terracotta Army?",
+      "explanation": "More than 8,000 soldiers, plus 130 chariots and over 600 horses. Most are still unexcavated."
+    },
+    "sv": {
+      "text": "Ungefär hur många soldatfigurer beräknas Kinas terrakottaarmé bestå av?",
+      "explanation": "Fler än 8 000 soldater, plus 130 vagnar och över 600 hästar. De flesta är fortfarande inte utgrävda."
+    }
+  },
+  {
+    "id": "art-104",
+    "category": "arts",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 8000000,
+    "unit": "count",
+    "scale": "log",
+    "min": 50000,
+    "max": 500000000,
+    "source_url": "https://en.wikipedia.org/wiki/Stockholm_City_Hall",
+    "en": {
+      "text": "About how many bricks were used to build Stockholm City Hall?",
+      "explanation": "Nearly eight million dark red bricks. Construction took twelve years, from 1911 to 1923."
+    },
+    "sv": {
+      "text": "Ungefär hur många tegelstenar gick åt till Stockholms stadshus?",
+      "explanation": "Nästan åtta miljoner mörkröda tegelstenar. Bygget tog tolv år, 1911–1923."
+    }
+  },
+  {
+    "id": "art-105",
+    "category": "arts",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1973,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1900,
+    "max": 2020,
+    "source_url": "https://en.wikipedia.org/wiki/Sydney_Opera_House",
+    "en": {
+      "text": "In which year did the Sydney Opera House open?",
+      "explanation": "It opened in October 1973, after construction began in 1959. It became a UNESCO World Heritage Site in 2007."
+    },
+    "sv": {
+      "text": "Vilket år invigdes operahuset i Sydney?",
+      "explanation": "Det invigdes i oktober 1973, efter att bygget börjat 1959. Det blev världsarv 2007."
+    }
+  },
+  {
+    "id": "art-106",
+    "category": "arts",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1937,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1880,
+    "max": 1990,
+    "source_url": "https://en.wikipedia.org/wiki/Guernica_(Picasso)",
+    "en": {
+      "text": "In which year did Picasso paint Guernica?",
+      "explanation": "He painted it in 1937, shortly after the bombing of the Basque town by German and Italian planes. The canvas is almost 8 metres wide."
+    },
+    "sv": {
+      "text": "Vilket år målade Picasso Guernica?",
+      "explanation": "Han målade den 1937, strax efter att tyska och italienska plan bombat den baskiska staden. Duken är nästan 8 meter bred."
+    }
+  },
+  {
+    "id": "art-107",
+    "category": "arts",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1605,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1400,
+    "max": 1800,
+    "source_url": "https://en.wikipedia.org/wiki/Don_Quixote",
+    "en": {
+      "text": "In which year was the first part of Don Quixote published?",
+      "explanation": "Part one came out in 1605 and part two ten years later, in 1615."
+    },
+    "sv": {
+      "text": "Vilket år kom första delen av Don Quijote ut?",
+      "explanation": "Första delen kom 1605 och andra delen tio år senare, 1615."
+    }
+  },
+  {
+    "id": "art-108",
+    "category": "arts",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1818,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1700,
+    "max": 1950,
+    "source_url": "https://en.wikipedia.org/wiki/Frankenstein",
+    "en": {
+      "text": "In which year was Mary Shelley's Frankenstein first published?",
+      "explanation": "It appeared anonymously in 1818, when Shelley was 20. The idea came from a ghost-story challenge proposed by Lord Byron in 1816."
+    },
+    "sv": {
+      "text": "Vilket år gavs Mary Shelleys Frankenstein ut första gången?",
+      "explanation": "Den kom ut anonymt 1818, när Shelley var 20 år. Idén kom ur en spökhistorietävling som Lord Byron föreslog 1816."
+    }
+  },
+  {
+    "id": "art-109",
+    "category": "arts",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 650,
+    "unit": "count",
+    "scale": "log",
+    "min": 20,
+    "max": 10000,
+    "source_url": "https://en.wikipedia.org/wiki/Antonio_Stradivari",
+    "en": {
+      "text": "About how many instruments made by Antonio Stradivari survive today?",
+      "explanation": "Around 650 survive, out of an estimated 1,116 he made. Roughly 450 to 512 of the survivors are violins."
+    },
+    "sv": {
+      "text": "Ungefär hur många instrument tillverkade av Antonio Stradivari finns kvar i dag?",
+      "explanation": "Runt 650 finns kvar av uppskattningsvis 1 116 som han byggde. Ungefär 450–512 av dem är fioler."
+    }
+  },
+  {
+    "id": "art-110",
+    "category": "arts",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 250,
+    "unit": "count",
+    "scale": "log",
+    "min": 10,
+    "max": 5000,
+    "source_url": "https://en.wikipedia.org/wiki/Water_Lilies_(Monet_series)",
+    "en": {
+      "text": "About how many paintings are in Claude Monet's Water Lilies series?",
+      "explanation": "About 250 oil paintings of his garden at Giverny. They were his main focus for the last 31 years of his life, partly while he suffered from cataracts."
+    },
+    "sv": {
+      "text": "Ungefär hur många målningar ingår i Claude Monets serie Näckrosor?",
+      "explanation": "Runt 250 oljemålningar av hans trädgård i Giverny. De var hans huvudsakliga motiv under hans sista 31 år, delvis medan han led av grå starr."
+    }
+  }
+]

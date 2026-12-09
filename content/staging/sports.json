@@ -1,0 +1,2593 @@
+[
+  {
+    "id": "spo-001",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup",
+    "en": {
+      "text": "Which two nations met in the first World Cup final ever settled by a penalty shootout?",
+      "options": [
+        "Argentina and the Netherlands",
+        "West Germany and Argentina",
+        "Spain and the Netherlands",
+        "Brazil and Italy"
+      ],
+      "explanation": "Brazil and Italy drew 0–0 after extra time at the Rose Bowl in 1994. Brazil won the shootout 3–2 for their fourth title."
+    },
+    "sv": {
+      "text": "Vilka två länder möttes i den första VM-finalen som avgjordes på straffar?",
+      "options": [
+        "Argentina och Nederländerna",
+        "Västtyskland och Argentina",
+        "Spanien och Nederländerna",
+        "Brasilien och Italien"
+      ],
+      "explanation": "Brasilien och Italien spelade 0–0 efter förlängning på Rose Bowl 1994. Brasilien vann straffläggningen med 3–2 och tog sin fjärde titel."
+    }
+  },
+  {
+    "id": "spo-002",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup",
+    "en": {
+      "text": "The Jules Rimet trophy was stolen in London before the 1966 World Cup. Who found it?",
+      "options": [
+        "A taxi driver",
+        "A police diver in the Thames",
+        "A dog called Pickles",
+        "A schoolboy walking home"
+      ],
+      "explanation": "A dog named Pickles sniffed it out four months before the tournament began. His collar is now in a football museum."
+    },
+    "sv": {
+      "text": "Jules Rimet-pokalen stals i London före VM 1966. Vem hittade den?",
+      "options": [
+        "En taxichaufför",
+        "En polisdykare i Themsen",
+        "En hund som hette Pickles",
+        "En skolpojke på väg hem"
+      ],
+      "explanation": "Hunden Pickles nosade upp den fyra månader före turneringen. Hans halsband finns i dag på ett fotbollsmuseum."
+    }
+  },
+  {
+    "id": "spo-003",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_final",
+    "en": {
+      "text": "In the 2006 World Cup final, Zinedine Zidane was sent off for headbutting which Italian defender?",
+      "options": [
+        "Fabio Cannavaro",
+        "Gianluca Zambrotta",
+        "Alessandro Nesta",
+        "Marco Materazzi"
+      ],
+      "explanation": "The headbutt to the chest came in extra time, in the last match of Zidane's career. Italy went on to win on penalties."
+    },
+    "sv": {
+      "text": "I VM-finalen 2006 blev Zinedine Zidane utvisad för att ha skallat vilken italiensk försvarare?",
+      "options": [
+        "Fabio Cannavaro",
+        "Gianluca Zambrotta",
+        "Alessandro Nesta",
+        "Marco Materazzi"
+      ],
+      "explanation": "Skallningen mot bröstet kom i förlängningen, i Zidanes sista match som proffs. Italien vann sedan på straffar."
+    }
+  },
+  {
+    "id": "spo-004",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/1991_FIFA_Women%27s_World_Cup",
+    "en": {
+      "text": "Which country hosted the first FIFA Women's World Cup in 1991?",
+      "options": [
+        "Sweden",
+        "United States",
+        "China",
+        "Norway"
+      ],
+      "explanation": "The United States beat Norway 2–1 in the final in Guangzhou. Sweden hosted the next tournament, in 1995."
+    },
+    "sv": {
+      "text": "Vilket land var värd för det första damernas fotbolls-VM 1991?",
+      "options": [
+        "Sverige",
+        "USA",
+        "Kina",
+        "Norge"
+      ],
+      "explanation": "USA slog Norge med 2–1 i finalen i Guangzhou. Sverige stod som värd för nästa turnering 1995."
+    }
+  },
+  {
+    "id": "spo-005",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup",
+    "en": {
+      "text": "Against which team did Diego Maradona score his 'Hand of God' goal in 1986?",
+      "options": [
+        "West Germany",
+        "Belgium",
+        "Italy",
+        "England"
+      ],
+      "explanation": "It came in the quarter-final in Mexico City. Argentina went on to win the tournament."
+    },
+    "sv": {
+      "text": "Mot vilket lag gjorde Diego Maradona sitt mål med ”Guds hand” 1986?",
+      "options": [
+        "Västtyskland",
+        "Belgien",
+        "Italien",
+        "England"
+      ],
+      "explanation": "Det hände i kvartsfinalen i Mexico City. Argentina vann sedan hela turneringen."
+    }
+  },
+  {
+    "id": "spo-006",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/UEFA_Euro_1992",
+    "en": {
+      "text": "Which team won Euro 1992 in Sweden after being called up only about ten days before the start, replacing a banned Yugoslavia?",
+      "options": [
+        "Norway",
+        "Republic of Ireland",
+        "Austria",
+        "Denmark"
+      ],
+      "explanation": "Denmark had finished second in its qualifying group behind Yugoslavia. They went on to win the whole tournament."
+    },
+    "sv": {
+      "text": "Vilket lag vann EM 1992 i Sverige efter att ha kallats in bara cirka tio dagar före start, som ersättare för ett avstängt Jugoslavien?",
+      "options": [
+        "Norge",
+        "Irland",
+        "Österrike",
+        "Danmark"
+      ],
+      "explanation": "Danmark hade slutat tvåa i sin kvalgrupp bakom Jugoslavien och gick sedan hela vägen."
+    }
+  },
+  {
+    "id": "spo-007",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/UEFA_Euro_2004",
+    "en": {
+      "text": "Which outsider won Euro 2004, beating the host nation in both the opening match and the final?",
+      "options": [
+        "Denmark",
+        "Czech Republic",
+        "Greece",
+        "Latvia"
+      ],
+      "explanation": "Greece beat Portugal 2–1 in the opener and 1–0 in the final in Lisbon, with Angelos Charisteas heading the winner."
+    },
+    "sv": {
+      "text": "Vilken skräll vann EM 2004 och slog värdlandet både i öppningsmatchen och i finalen?",
+      "options": [
+        "Danmark",
+        "Tjeckien",
+        "Grekland",
+        "Lettland"
+      ],
+      "explanation": "Grekland slog Portugal med 2–1 i premiären och 1–0 i finalen i Lissabon, där Angelos Charisteas nickade in segermålet."
+    }
+  },
+  {
+    "id": "spo-008",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_final",
+    "en": {
+      "text": "Who scored the extra-time goal that won Spain the 2010 World Cup final against the Netherlands?",
+      "options": [
+        "David Villa",
+        "Xavi Hernández",
+        "Andrés Iniesta",
+        "Fernando Torres"
+      ],
+      "explanation": "Iniesta struck in the 116th minute in Johannesburg. It gave Spain its first world title."
+    },
+    "sv": {
+      "text": "Vem gjorde förlängningsmålet som gav Spanien segern mot Nederländerna i VM-finalen 2010?",
+      "options": [
+        "David Villa",
+        "Xavi Hernández",
+        "Andrés Iniesta",
+        "Fernando Torres"
+      ],
+      "explanation": "Iniesta slog till i den 116:e minuten i Johannesburg. Det blev Spaniens första världsmästartitel."
+    }
+  },
+  {
+    "id": "spo-009",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Penalty_card",
+    "en": {
+      "text": "Yellow and red cards were first used at a World Cup in 1970. Where was that tournament held?",
+      "options": [
+        "Mexico",
+        "West Germany",
+        "England",
+        "Chile"
+      ],
+      "explanation": "English referee Ken Aston came up with the idea after a confusing 1966 match, inspired by a set of traffic lights."
+    },
+    "sv": {
+      "text": "Gula och röda kort användes för första gången i ett VM 1970. Var spelades turneringen?",
+      "options": [
+        "Mexiko",
+        "Västtyskland",
+        "England",
+        "Chile"
+      ],
+      "explanation": "Den engelske domaren Ken Aston fick idén efter en rörig match 1966 – inspirationen var ett trafikljus."
+    }
+  },
+  {
+    "id": "spo-010",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Ballon_d%27Or",
+    "en": {
+      "text": "Who won the very first Ballon d'Or, in 1956?",
+      "options": [
+        "Ferenc Puskás",
+        "Raymond Kopa",
+        "Stanley Matthews",
+        "Alfredo Di Stéfano"
+      ],
+      "explanation": "England's Stanley Matthews was then playing for Blackpool. The award was created by the French magazine France Football."
+    },
+    "sv": {
+      "text": "Vem vann den allra första Ballon d'Or 1956?",
+      "options": [
+        "Ferenc Puskás",
+        "Raymond Kopa",
+        "Stanley Matthews",
+        "Alfredo Di Stéfano"
+      ],
+      "explanation": "Engelsmannen Stanley Matthews spelade då i Blackpool. Priset instiftades av den franska tidningen France Football."
+    }
+  },
+  {
+    "id": "spo-011",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Gre-No-Li",
+    "en": {
+      "text": "Sweden's 'Gre-No-Li' trio of Gren, Nordahl and Liedholm became legends at which Italian club?",
+      "options": [
+        "Inter Milan",
+        "Juventus",
+        "AS Roma",
+        "AC Milan"
+      ],
+      "explanation": "Before moving to Milan, the three forwards won Olympic gold with Sweden at the 1948 London Games."
+    },
+    "sv": {
+      "text": "Sveriges trio ”Gre-No-Li” – Gren, Nordahl och Liedholm – blev legender i vilken italiensk klubb?",
+      "options": [
+        "Inter",
+        "Juventus",
+        "AS Roma",
+        "AC Milan"
+      ],
+      "explanation": "Innan flytten till Milano vann de tre anfallarna OS-guld med Sverige i London 1948."
+    }
+  },
+  {
+    "id": "spo-012",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup",
+    "en": {
+      "text": "Which country hosted and won the first World Cup in 1930?",
+      "options": [
+        "Italy",
+        "Brazil",
+        "Argentina",
+        "Uruguay"
+      ],
+      "explanation": "Uruguay beat neighbours Argentina 4–2 in the final in Montevideo. A crowd of more than 68,000 watched."
+    },
+    "sv": {
+      "text": "Vilket land var värd för och vann det första fotbolls-VM 1930?",
+      "options": [
+        "Italien",
+        "Brasilien",
+        "Argentina",
+        "Uruguay"
+      ],
+      "explanation": "Uruguay slog grannlandet Argentina med 4–2 i finalen i Montevideo inför över 68 000 åskådare."
+    }
+  },
+  {
+    "id": "spo-013",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup",
+    "en": {
+      "text": "Sweden hosted the 1958 World Cup and won it.",
+      "explanation": "False. Sweden reached the final but lost 5–2 to Brazil in Solna, where a 17-year-old Pelé scored twice."
+    },
+    "sv": {
+      "text": "Sverige var värd för VM 1958 och vann turneringen.",
+      "explanation": "Falskt. Sverige gick till final men förlorade med 5–2 mot Brasilien i Solna, där 17-årige Pelé gjorde två mål."
+    }
+  },
+  {
+    "id": "spo-014",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup",
+    "en": {
+      "text": "Geoff Hurst's hat-trick for England in 1966 was the first ever scored in a World Cup final.",
+      "explanation": "True. Two of his three goals came in extra time as England beat West Germany 4–2 at Wembley."
+    },
+    "sv": {
+      "text": "Geoff Hursts hattrick för England 1966 var det första som någonsin gjorts i en VM-final.",
+      "explanation": "Sant. Två av hans tre mål kom i förlängningen när England slog Västtyskland med 4–2 på Wembley."
+    }
+  },
+  {
+    "id": "spo-015",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup",
+    "en": {
+      "text": "Sweden finished third at the 1994 World Cup in the United States.",
+      "explanation": "True. Sweden beat Bulgaria in the match for third place, its best World Cup since the silver of 1958."
+    },
+    "sv": {
+      "text": "Sverige slutade trea i VM 1994 i USA.",
+      "explanation": "Sant. Sverige slog Bulgarien i bronsmatchen – lagets bästa VM sedan silvret 1958."
+    }
+  },
+  {
+    "id": "spo-016",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+    "en": {
+      "text": "Pelé is the only player to have won the World Cup three times.",
+      "explanation": "True. He won it in 1958, 1962 and 1970, and was only 17 at the first of them."
+    },
+    "sv": {
+      "text": "Pelé är den enda spelaren som har vunnit VM tre gånger.",
+      "explanation": "Sant. Han vann 1958, 1962 och 1970, och var bara 17 år vid den första."
+    }
+  },
+  {
+    "id": "spo-017",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_final",
+    "en": {
+      "text": "Spain had already won a World Cup before its 2010 triumph in South Africa.",
+      "explanation": "False. The 1–0 win over the Netherlands gave Spain its first world title."
+    },
+    "sv": {
+      "text": "Spanien hade redan vunnit ett VM före triumfen i Sydafrika 2010.",
+      "explanation": "Falskt. Segern med 1–0 mot Nederländerna gav Spanien dess första VM-titel."
+    }
+  },
+  {
+    "id": "spo-018",
+    "category": "sports",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 13,
+    "reference_num": 9,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup",
+    "en": {
+      "text": "How many goals did France's Just Fontaine score at the 1958 World Cup alone?",
+      "explanation": "Fontaine scored 13 goals in six matches in Sweden, the most anyone has scored at a single World Cup."
+    },
+    "sv": {
+      "text": "Hur många mål gjorde fransmannen Just Fontaine under VM 1958?",
+      "explanation": "Fontaine gjorde 13 mål på sex matcher i Sverige – flest av alla i ett enskilt VM."
+    }
+  },
+  {
+    "id": "spo-019",
+    "category": "sports",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 7.32,
+    "reference_num": 6,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/Goal_(sports)",
+    "en": {
+      "text": "How wide is a full-size football goal, measured between the posts?",
+      "explanation": "The goal is 7.32 m wide and 2.44 m high, which is 8 yards by 8 feet in old British units."
+    },
+    "sv": {
+      "text": "Hur bred är ett fullstort fotbollsmål, mätt mellan stolparna?",
+      "explanation": "Målet är 7,32 m brett och 2,44 m högt – åtta yards gånger åtta fot i gamla brittiska mått."
+    }
+  },
+  {
+    "id": "spo-020",
+    "category": "sports",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 13,
+    "unit": "count",
+    "scale": "linear",
+    "min": 2,
+    "max": 40,
+    "source_url": "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup",
+    "en": {
+      "text": "How many teams took part in the first World Cup in 1930?",
+      "explanation": "Only 13 teams entered: seven from South America, four from Europe and two from North America. There was no qualifying."
+    },
+    "sv": {
+      "text": "Hur många lag deltog i det första fotbolls-VM 1930?",
+      "explanation": "Bara 13 lag ställde upp: sju från Sydamerika, fyra från Europa och två från Nordamerika. Inget kval behövdes."
+    }
+  },
+  {
+    "id": "spo-021",
+    "category": "sports",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 199954,
+    "unit": "people",
+    "scale": "linear",
+    "min": 20000,
+    "max": 400000,
+    "source_url": "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup",
+    "en": {
+      "text": "What was the official attendance at the decisive Brazil–Uruguay match at the Maracanã in 1950?",
+      "explanation": "The official figure was 199,954, and some estimates exceed 205,000. Brazil needed only a draw but lost 2–1."
+    },
+    "sv": {
+      "text": "Hur stor var den officiella publiksiffran vid den avgörande matchen Brasilien–Uruguay på Maracanã 1950?",
+      "explanation": "Den officiella siffran var 199 954, och vissa uppskattningar landar över 205 000. Brasilien behövde bara oavgjort men förlorade med 2–1."
+    },
+    "max_width": 40000
+  },
+  {
+    "id": "spo-022",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/1896_Summer_Olympics",
+    "en": {
+      "text": "Which city hosted the first modern Olympic Games, in 1896?",
+      "options": [
+        "Rome",
+        "Paris",
+        "Athens",
+        "London"
+      ],
+      "explanation": "The Games ran for ten days in April 1896, and every competitor was male."
+    },
+    "sv": {
+      "text": "Vilken stad var värd för de första moderna olympiska spelen 1896?",
+      "options": [
+        "Rom",
+        "Paris",
+        "Aten",
+        "London"
+      ],
+      "explanation": "Spelen pågick i tio dagar i april 1896, och alla deltagare var män."
+    }
+  },
+  {
+    "id": "spo-023",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Equestrian_at_the_1956_Summer_Olympics",
+    "en": {
+      "text": "The 1956 Olympics were held in Melbourne, but the equestrian events took place in another city because of Australian quarantine rules for horses. Which?",
+      "options": [
+        "London",
+        "Rome",
+        "Helsinki",
+        "Stockholm"
+      ],
+      "explanation": "Australia required horses to spend six months in quarantine, so the riding events were held in Stockholm in June, five months before the rest of the Games."
+    },
+    "sv": {
+      "text": "OS 1956 hölls i Melbourne, men ridsporten avgjordes i en annan stad på grund av Australiens karantänregler för hästar. Vilken?",
+      "options": [
+        "London",
+        "Rom",
+        "Helsingfors",
+        "Stockholm"
+      ],
+      "explanation": "Australien krävde sex månaders karantän för hästar, så ridtävlingarna hölls i Stockholm i juni, ett halvår före resten av spelen."
+    }
+  },
+  {
+    "id": "spo-024",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/1924_Winter_Olympics",
+    "en": {
+      "text": "In which country were the first Winter Olympics held, in 1924?",
+      "options": [
+        "France",
+        "Switzerland",
+        "Austria",
+        "Norway"
+      ],
+      "explanation": "They were held in Chamonix and were only given Olympic status afterwards. Norway topped the medal table."
+    },
+    "sv": {
+      "text": "I vilket land hölls de första olympiska vinterspelen 1924?",
+      "options": [
+        "Frankrike",
+        "Schweiz",
+        "Österrike",
+        "Norge"
+      ],
+      "explanation": "De hölls i Chamonix och fick status som olympiska spel först i efterhand. Norge toppade medaljligan."
+    }
+  },
+  {
+    "id": "spo-025",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Abebe_Bikila",
+    "en": {
+      "text": "Which runner won the 1960 Olympic marathon in Rome running barefoot?",
+      "options": [
+        "Haile Gebrselassie",
+        "Abebe Bikila",
+        "Kip Keino",
+        "Emil Zátopek"
+      ],
+      "explanation": "Bikila became Ethiopia's first Olympic champion."
+    },
+    "sv": {
+      "text": "Vilken löpare vann OS-maratonloppet i Rom 1960 barfota?",
+      "options": [
+        "Haile Gebrselassie",
+        "Abebe Bikila",
+        "Kip Keino",
+        "Emil Zátopek"
+      ],
+      "explanation": "Bikila blev Etiopiens första olympiska mästare."
+    }
+  },
+  {
+    "id": "spo-026",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Olympic_flame",
+    "en": {
+      "text": "The Olympic torch relay, which carries the flame from Greece, was first held for which Games?",
+      "options": [
+        "Amsterdam 1928",
+        "London 1948",
+        "Los Angeles 1932",
+        "Berlin 1936"
+      ],
+      "explanation": "The flame itself had first burned at Amsterdam in 1928, but the relay was an invention of the Berlin organisers and had no ancient precedent."
+    },
+    "sv": {
+      "text": "Den olympiska fackelstafetten, som bär elden från Grekland, hölls första gången inför vilka spel?",
+      "options": [
+        "Amsterdam 1928",
+        "London 1948",
+        "Los Angeles 1932",
+        "Berlin 1936"
+      ],
+      "explanation": "Själva elden brann första gången i Amsterdam 1928, men stafetten var en idé från arrangörerna i Berlin och saknar antika förebilder."
+    }
+  },
+  {
+    "id": "spo-027",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Paralympic_Games",
+    "en": {
+      "text": "The Paralympic movement grew out of a 1948 sports event for injured war veterans held at a hospital in which country?",
+      "options": [
+        "Switzerland",
+        "Canada",
+        "England",
+        "Sweden"
+      ],
+      "explanation": "Doctor Ludwig Guttmann organised the games at Stoke Mandeville Hospital. The first official Paralympics followed in Rome in 1960."
+    },
+    "sv": {
+      "text": "Den paralympiska rörelsen växte fram ur en idrottstävling för skadade krigsveteraner 1948 på ett sjukhus i vilket land?",
+      "options": [
+        "Schweiz",
+        "Kanada",
+        "England",
+        "Sverige"
+      ],
+      "explanation": "Läkaren Ludwig Guttmann ordnade tävlingarna på Stoke Mandeville-sjukhuset. De första officiella Paralympiska spelen hölls i Rom 1960."
+    }
+  },
+  {
+    "id": "spo-028",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/1900_Summer_Olympics",
+    "en": {
+      "text": "At which Olympic Games did women compete for the first time?",
+      "options": [
+        "Stockholm 1912",
+        "London 1908",
+        "Athens 1896",
+        "Paris 1900"
+      ],
+      "explanation": "The first female Olympic champion was Swiss sailor Hélène de Pourtalès. Britain's Charlotte Cooper won the first individual women's title, in tennis."
+    },
+    "sv": {
+      "text": "Vid vilka olympiska spel tävlade kvinnor för första gången?",
+      "options": [
+        "Stockholm 1912",
+        "London 1908",
+        "Aten 1896",
+        "Paris 1900"
+      ],
+      "explanation": "Den första kvinnliga olympiska mästaren var den schweiziska seglaren Hélène de Pourtalès. Britten Charlotte Cooper vann den första individuella damtiteln, i tennis."
+    }
+  },
+  {
+    "id": "spo-029",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Ice_hockey_at_the_1994_Winter_Olympics",
+    "en": {
+      "text": "Sweden won its first Olympic ice hockey gold in 1994 after a famous Peter Forsberg shootout goal. Who did Sweden beat in that final?",
+      "options": [
+        "Canada",
+        "Finland",
+        "Russia",
+        "Czech Republic"
+      ],
+      "explanation": "Sweden won 3–2 after a shootout that went to a seventh round. Tommy Salo then saved Paul Kariya's attempt to seal the gold."
+    },
+    "sv": {
+      "text": "Sverige tog sitt första olympiska hockeyguld 1994 efter Peter Forsbergs berömda straffmål. Vilket lag slog Sverige i finalen?",
+      "options": [
+        "Kanada",
+        "Finland",
+        "Ryssland",
+        "Tjeckien"
+      ],
+      "explanation": "Sverige vann med 3–2 efter en straffläggning som gick till sjunde omgången. Tommy Salo räddade sedan Paul Kariyas straff och säkrade guldet."
+    }
+  },
+  {
+    "id": "spo-030",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Dick_Fosbury",
+    "en": {
+      "text": "The 'Fosbury Flop', unveiled at the 1968 Olympics, changed technique in which event for good?",
+      "options": [
+        "High jump",
+        "Long jump",
+        "Diving",
+        "Pole vault"
+      ],
+      "explanation": "Dick Fosbury went over the bar backwards, head first, and won gold in Mexico City with an Olympic record of 2.24 m."
+    },
+    "sv": {
+      "text": "”Fosbury-floppen”, som visades upp vid OS 1968, förändrade tekniken för alltid i vilken gren?",
+      "options": [
+        "Höjdhopp",
+        "Längdhopp",
+        "Simhopp",
+        "Stavhopp"
+      ],
+      "explanation": "Dick Fosbury tog sig över ribban baklänges med huvudet först och vann guld i Mexico City med olympiskt rekord på 2,24 m."
+    }
+  },
+  {
+    "id": "spo-031",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Roger_Bannister",
+    "en": {
+      "text": "Roger Bannister ran the first sub-four-minute mile in 1954. What was his day job?",
+      "options": [
+        "Doctor",
+        "Journalist",
+        "Schoolteacher",
+        "Lawyer"
+      ],
+      "explanation": "He was a junior doctor when he ran 3:59.4 in Oxford and later spent about forty years working as a neurologist."
+    },
+    "sv": {
+      "text": "Roger Bannister sprang den första engelska milen under fyra minuter 1954. Vad arbetade han med?",
+      "options": [
+        "Läkare",
+        "Journalist",
+        "Lärare",
+        "Advokat"
+      ],
+      "explanation": "Han var underläkare när han sprang på 3.59,4 i Oxford och arbetade sedan i omkring fyrtio år som neurolog."
+    }
+  },
+  {
+    "id": "spo-032",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/1980_Summer_Olympics_boycott",
+    "en": {
+      "text": "Why did the United States lead a boycott of the 1980 Moscow Olympics?",
+      "options": [
+        "The Cuban Missile Crisis",
+        "The Chernobyl disaster",
+        "The building of the Berlin Wall",
+        "The Soviet invasion of Afghanistan"
+      ],
+      "explanation": "More than 60 countries joined in some form. The Soviet Union and its allies answered by boycotting Los Angeles in 1984."
+    },
+    "sv": {
+      "text": "Varför ledde USA en bojkott av OS i Moskva 1980?",
+      "options": [
+        "Kubakrisen",
+        "Tjernobylolyckan",
+        "Byggandet av Berlinmuren",
+        "Sovjetunionens invasion av Afghanistan"
+      ],
+      "explanation": "Mer än 60 länder anslöt sig på något sätt. Sovjetunionen och dess allierade svarade med att bojkotta Los Angeles 1984."
+    }
+  },
+  {
+    "id": "spo-033",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Eric_Heiden",
+    "en": {
+      "text": "Speed skater Eric Heiden won five golds at the 1980 Winter Olympics. What did he later become?",
+      "options": [
+        "A Hollywood actor",
+        "An astronaut",
+        "An orthopaedic surgeon",
+        "A US senator"
+      ],
+      "explanation": "He also raced as a professional road cyclist before earning his medical degree from Stanford in 1991."
+    },
+    "sv": {
+      "text": "Skridskoåkaren Eric Heiden vann fem guld vid vinter-OS 1980. Vad blev han senare?",
+      "options": [
+        "Skådespelare i Hollywood",
+        "Astronaut",
+        "Ortopedkirurg",
+        "Senator i USA"
+      ],
+      "explanation": "Han hann också vara proffs i landsvägscykling innan han tog läkarexamen vid Stanford 1991."
+    }
+  },
+  {
+    "id": "spo-034",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Art_competitions_at_the_Summer_Olympics",
+    "en": {
+      "text": "Pierre de Coubertin, founder of the modern Olympics, won a gold medal himself in 1912. In what?",
+      "options": [
+        "Shooting",
+        "Literature",
+        "Fencing",
+        "Painting"
+      ],
+      "explanation": "Art contests were part of the Games from 1912 to 1948. Coubertin entered his 'Ode to Sport' under a pseudonym, and the medal is still credited to Germany."
+    },
+    "sv": {
+      "text": "Pierre de Coubertin, de moderna olympiska spelens grundare, vann själv ett guld 1912. I vad?",
+      "options": [
+        "Skytte",
+        "Litteratur",
+        "Fäktning",
+        "Måleri"
+      ],
+      "explanation": "Konsttävlingar ingick i spelen 1912–1948. Coubertin skickade in sin ”Ode till idrotten” under pseudonym, och medaljen räknas fortfarande till Tyskland."
+    }
+  },
+  {
+    "id": "spo-035",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Judo",
+    "en": {
+      "text": "Judo made its Olympic debut at the 1964 Games, held in the sport's home country. Which city hosted them?",
+      "options": [
+        "Seoul",
+        "Munich",
+        "Tokyo",
+        "Mexico City"
+      ],
+      "explanation": "Judo was founded in 1882 by Kanō Jigorō, and the name means 'gentle way'."
+    },
+    "sv": {
+      "text": "Judo debuterade i OS 1964, i sportens hemland. Vilken stad var värd?",
+      "options": [
+        "Seoul",
+        "München",
+        "Tokyo",
+        "Mexico City"
+      ],
+      "explanation": "Judon grundades 1882 av Kanō Jigorō, och namnet betyder ungefär ”den mjuka vägen”."
+    }
+  },
+  {
+    "id": "spo-036",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 3,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/George_S._Patton",
+    "en": {
+      "text": "The future US general George S. Patton competed at the 1912 Stockholm Olympics.",
+      "explanation": "True. He finished fifth in the modern pentathlon, right behind four Swedes."
+    },
+    "sv": {
+      "text": "Den blivande amerikanske generalen George S. Patton tävlade vid OS i Stockholm 1912.",
+      "explanation": "Sant. Han slutade femma i modern femkamp, direkt efter fyra svenskar."
+    }
+  },
+  {
+    "id": "spo-037",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Tug_of_war_at_the_Summer_Olympics",
+    "en": {
+      "text": "Tug of war was once an Olympic sport.",
+      "explanation": "True. It was on the programme from 1900 to 1920. Great Britain won the most medals, and Sweden also won a gold."
+    },
+    "sv": {
+      "text": "Dragkamp har varit en olympisk gren.",
+      "explanation": "Sant. Den fanns med 1900–1920. Storbritannien tog flest medaljer, och även Sverige vann ett guld."
+    }
+  },
+  {
+    "id": "spo-038",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci",
+    "en": {
+      "text": "When Nadia Comăneci scored the first perfect 10 in Olympic gymnastics, the scoreboard showed 1.00.",
+      "explanation": "True. The scoreboard maker had not expected a 10 to be possible, so it could not display one. She was 14 years old."
+    },
+    "sv": {
+      "text": "När Nadia Comăneci fick den första perfekta 10:an i olympisk gymnastik visade resultattavlan 1,00.",
+      "explanation": "Sant. Tillverkaren hade inte trott att en 10:a var möjlig, så tavlan kunde inte visa det. Hon var 14 år."
+    }
+  },
+  {
+    "id": "spo-039",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/1994_Winter_Olympics",
+    "en": {
+      "text": "The 1994 Winter Olympics in Lillehammer were held just two years after the previous Winter Games.",
+      "explanation": "True. A calendar change moved the Winter Games out of step with the Summer Games, and this is the only time the gap has been two years."
+    },
+    "sv": {
+      "text": "Vinter-OS i Lillehammer 1994 hölls bara två år efter de föregående vinterspelen.",
+      "explanation": "Sant. En kalenderändring flyttade vinterspelen så att de inte längre hölls samma år som sommarspelen. Det är enda gången mellanrummet varit två år."
+    }
+  },
+  {
+    "id": "spo-040",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Olympic_medal",
+    "en": {
+      "text": "Olympic gold medals have not been made of solid gold since 1912.",
+      "explanation": "True. Today a 'gold' medal is mostly silver, with at least 6 grams of gold plating."
+    },
+    "sv": {
+      "text": "Olympiska guldmedaljer har inte tillverkats av massivt guld sedan 1912.",
+      "explanation": "Sant. I dag består en ”guldmedalj” mest av silver, med minst 6 gram guldplätering."
+    }
+  },
+  {
+    "id": "spo-041",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 3,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/1900_Summer_Olympics",
+    "en": {
+      "text": "The 1900 Paris Olympics stretched over more than five months.",
+      "explanation": "True. They ran from May to October 1900, spread out alongside the World's Fair in Paris."
+    },
+    "sv": {
+      "text": "OS i Paris 1900 pågick i mer än fem månader.",
+      "explanation": "Sant. Spelen pågick från maj till oktober 1900, utspridda kring världsutställningen i Paris."
+    }
+  },
+  {
+    "id": "spo-042",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Marathon",
+    "en": {
+      "text": "The marathon's official distance was fixed at the first modern Olympics in 1896.",
+      "explanation": "False. The 1896 race was about 40 km. Today's distance comes from the 1908 London course, which started at Windsor Castle."
+    },
+    "sv": {
+      "text": "Maratonloppets officiella distans bestämdes vid de första moderna olympiska spelen 1896.",
+      "explanation": "Falskt. Loppet 1896 var cirka 40 km. Dagens distans kommer från banan i London 1908, som startade vid Windsor Castle."
+    }
+  },
+  {
+    "id": "spo-043",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Michael_Phelps",
+    "en": {
+      "text": "Michael Phelps's eight golds at the 2008 Beijing Olympics broke a record that Mark Spitz had held since 1972.",
+      "explanation": "True. Spitz had won seven golds at Munich in 1972. Phelps ended his career with 23 Olympic golds."
+    },
+    "sv": {
+      "text": "Michael Phelps åtta guld vid OS i Peking 2008 slog ett rekord som Mark Spitz hade haft sedan 1972.",
+      "explanation": "Sant. Spitz vann sju guld i München 1972. Phelps avslutade karriären med 23 olympiska guld."
+    }
+  },
+  {
+    "id": "spo-044",
+    "category": "sports",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 72,
+    "reference_num": 60,
+    "unit": "years",
+    "source_url": "https://en.wikipedia.org/wiki/Oscar_Swahn",
+    "en": {
+      "text": "How old was Swedish shooter Oscar Swahn when he won an Olympic medal in 1920?",
+      "explanation": "Swahn was 72 and won silver. He is the oldest Olympic medallist ever, and in 1912 he became the oldest gold medallist at 64."
+    },
+    "sv": {
+      "text": "Hur gammal var den svenske skytten Oscar Swahn när han tog en OS-medalj 1920?",
+      "explanation": "Swahn var 72 år och tog silver. Han är den äldsta olympiska medaljören någonsin och blev 1912 den äldsta guldmedaljören, 64 år gammal."
+    }
+  },
+  {
+    "id": "spo-045",
+    "category": "sports",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 15,
+    "reference_num": 11,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/Marit_Bj%C3%B8rgen",
+    "en": {
+      "text": "How many Olympic medals did Norwegian cross-country skier Marit Bjørgen win in her career?",
+      "explanation": "Bjørgen won 15 medals, eight of them gold, making her the most decorated Winter Olympian of all time."
+    },
+    "sv": {
+      "text": "Hur många OS-medaljer tog den norska längdskidåkaren Marit Bjørgen under sin karriär?",
+      "explanation": "Bjørgen tog 15 medaljer, varav åtta guld, vilket gör henne till den mest framgångsrika vinterolympiern genom tiderna."
+    }
+  },
+  {
+    "id": "spo-046",
+    "category": "sports",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 9,
+    "reference_num": 6,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/Paavo_Nurmi",
+    "en": {
+      "text": "How many Olympic gold medals did Finnish runner Paavo Nurmi win?",
+      "explanation": "The 'Flying Finn' won nine golds in the 1920s. He rarely raced without a stopwatch in his hand."
+    },
+    "sv": {
+      "text": "Hur många olympiska guld vann den finländske löparen Paavo Nurmi?",
+      "explanation": "”Den flygande finnen” vann nio guld under 1920-talet. Han sprang nästan alltid med ett stoppur i handen."
+    }
+  },
+  {
+    "id": "spo-047",
+    "category": "sports",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 8.9,
+    "unit": "m",
+    "scale": "linear",
+    "min": 5,
+    "max": 12,
+    "source_url": "https://en.wikipedia.org/wiki/Bob_Beamon",
+    "en": {
+      "text": "How long was Bob Beamon's famous long jump at the 1968 Mexico City Olympics?",
+      "explanation": "Beamon jumped 8.90 m in the thin air of Mexico City. His record stood for almost 23 years."
+    },
+    "sv": {
+      "text": "Hur långt var Bob Beamons berömda längdhopp vid OS i Mexico City 1968?",
+      "explanation": "Beamon hoppade 8,90 m i Mexico Citys tunna luft. Rekordet stod sig i nästan 23 år."
+    }
+  },
+  {
+    "id": "spo-048",
+    "category": "sports",
+    "type": "ballpark",
+    "difficulty": 1,
+    "answer_num": 42.195,
+    "unit": "km",
+    "scale": "linear",
+    "min": 20,
+    "max": 80,
+    "source_url": "https://en.wikipedia.org/wiki/Marathon",
+    "en": {
+      "text": "How long is a marathon?",
+      "explanation": "The standard is 42.195 km, adopted in 1921 from the course used at the 1908 London Olympics."
+    },
+    "sv": {
+      "text": "Hur långt är ett maratonlopp?",
+      "explanation": "Standarddistansen är 42,195 km och fastställdes 1921 efter banan vid OS i London 1908."
+    }
+  },
+  {
+    "id": "spo-049",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg",
+    "en": {
+      "text": "Which Swede won five Wimbledon men's singles titles in a row, from 1976 to 1980?",
+      "options": [
+        "Robin Söderling",
+        "Mats Wilander",
+        "Stefan Edberg",
+        "Björn Borg"
+      ],
+      "explanation": "Borg also won the French Open six times, and he retired surprisingly young, in his mid-twenties."
+    },
+    "sv": {
+      "text": "Vilken svensk vann Wimbledons herrsingel fem år i rad, 1976–1980?",
+      "options": [
+        "Robin Söderling",
+        "Mats Wilander",
+        "Stefan Edberg",
+        "Björn Borg"
+      ],
+      "explanation": "Borg vann också Franska öppna sex gånger och slutade överraskande ung, i mitten av 20-årsåldern."
+    }
+  },
+  {
+    "id": "spo-050",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Steffi_Graf",
+    "en": {
+      "text": "In 1988, who became the first tennis player to win all four Grand Slam titles and Olympic gold in the same year?",
+      "options": [
+        "Martina Navratilova",
+        "Chris Evert",
+        "Steffi Graf",
+        "Monica Seles"
+      ],
+      "explanation": "The feat is known as the 'Golden Slam'. Her Olympic gold came in Seoul."
+    },
+    "sv": {
+      "text": "Vem blev 1988 den första tennisspelaren att vinna alla fyra Grand Slam-titlarna och OS-guld samma år?",
+      "options": [
+        "Martina Navratilova",
+        "Chris Evert",
+        "Steffi Graf",
+        "Monica Seles"
+      ],
+      "explanation": "Bedriften kallas ”Golden Slam”. Graf tog OS-guldet i Seoul."
+    }
+  },
+  {
+    "id": "spo-051",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Tour_de_France",
+    "en": {
+      "text": "In the Tour de France, what does the white jersey with red polka dots mark?",
+      "options": [
+        "The most aggressive rider",
+        "The best young rider",
+        "The best climber",
+        "The best sprinter"
+      ],
+      "explanation": "It goes to the leader of the mountains classification. Green is for points and yellow for the overall leader."
+    },
+    "sv": {
+      "text": "Vad markerar den vita tröjan med röda prickar i Tour de France?",
+      "options": [
+        "Mest offensive cyklist",
+        "Bäste unge cyklist",
+        "Bäste klättrare",
+        "Bäste spurtare"
+      ],
+      "explanation": "Den bärs av ledaren i bergspristävlingen. Grönt är poängtröjan och gult är ledartröjan."
+    }
+  },
+  {
+    "id": "spo-052",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Giro_d%27Italia",
+    "en": {
+      "text": "Why is the leader's jersey in the Giro d'Italia pink?",
+      "options": [
+        "It matches the paper of the newspaper that founded the race",
+        "Pink was the colour of the Italian royal family",
+        "The first sponsor made pink wine",
+        "It was the only dye available after the war"
+      ],
+      "explanation": "La Gazzetta dello Sport, which started the Giro in 1909, is printed on pink paper. The maglia rosa was introduced in 1931."
+    },
+    "sv": {
+      "text": "Varför är ledartröjan i Giro d'Italia rosa?",
+      "options": [
+        "Den matchar papperet i tidningen som grundade loppet",
+        "Rosa var det italienska kungahusets färg",
+        "Den första sponsorn tillverkade rosévin",
+        "Det var det enda färgämne som fanns efter kriget"
+      ],
+      "explanation": "La Gazzetta dello Sport, som startade Giron 1909, trycks på rosa papper. Den rosa tröjan infördes 1931."
+    }
+  },
+  {
+    "id": "spo-053",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Eddy_Merckx",
+    "en": {
+      "text": "Which cyclist was nicknamed 'The Cannibal' because he hardly ever let anyone else win?",
+      "options": [
+        "Miguel Induráin",
+        "Eddy Merckx",
+        "Fausto Coppi",
+        "Bernard Hinault"
+      ],
+      "explanation": "The Belgian won both the Tour de France and the Giro d'Italia five times each. A teammate's daughter is said to have coined the nickname."
+    },
+    "sv": {
+      "text": "Vilken cyklist kallades ”Kannibalen” eftersom han nästan aldrig lät någon annan vinna?",
+      "options": [
+        "Miguel Induráin",
+        "Eddy Merckx",
+        "Fausto Coppi",
+        "Bernard Hinault"
+      ],
+      "explanation": "Belgaren vann både Tour de France och Giro d'Italia fem gånger var. Smeknamnet ska ha myntats av en lagkamrats dotter."
+    }
+  },
+  {
+    "id": "spo-054",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Four_Hills_Tournament",
+    "en": {
+      "text": "Ski jumping's Four Hills Tournament around New Year is split between which two countries?",
+      "options": [
+        "Germany and Austria",
+        "Germany and Switzerland",
+        "Switzerland and Austria",
+        "Norway and Finland"
+      ],
+      "explanation": "It visits Oberstdorf and Garmisch-Partenkirchen, then Innsbruck and Bischofshofen. Sven Hannawald was the first to win all four in one season, in 2001–02."
+    },
+    "sv": {
+      "text": "Backhopparveckan kring nyår avgörs i vilka två länder?",
+      "options": [
+        "Tyskland och Österrike",
+        "Tyskland och Schweiz",
+        "Schweiz och Österrike",
+        "Norge och Finland"
+      ],
+      "explanation": "Den går i Oberstdorf och Garmisch-Partenkirchen, sedan Innsbruck och Bischofshofen. Sven Hannawald var först med att vinna alla fyra tävlingarna samma säsong, 2001–02."
+    }
+  },
+  {
+    "id": "spo-055",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Curling",
+    "en": {
+      "text": "Many top-level curling stones are made from granite quarried on which island?",
+      "options": [
+        "Ailsa Craig, Scotland",
+        "Gotland, Sweden",
+        "Iceland",
+        "Isle of Man"
+      ],
+      "explanation": "Ailsa Craig lies in the Firth of Clyde. The other main source of curling granite is a quarry in Wales."
+    },
+    "sv": {
+      "text": "Många curlingstenar på elitnivå är gjorda av granit från vilken ö?",
+      "options": [
+        "Ailsa Craig, Skottland",
+        "Gotland, Sverige",
+        "Island",
+        "Isle of Man"
+      ],
+      "explanation": "Ailsa Craig ligger i Firth of Clyde. Den andra stora källan till curlinggranit är ett stenbrott i Wales."
+    }
+  },
+  {
+    "id": "spo-056",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Biathlon",
+    "en": {
+      "text": "In a biathlon sprint, what is the usual penalty for each missed target?",
+      "options": [
+        "One minute added to your time",
+        "Starting the next lap last",
+        "Skiing an extra penalty loop",
+        "Reloading the rifle by hand"
+      ],
+      "explanation": "The standard penalty loop is 150 m, so every miss costs valuable seconds."
+    },
+    "sv": {
+      "text": "Vad är det vanliga straffet för varje bom i en sprint i skidskytte?",
+      "options": [
+        "En minut läggs till tiden",
+        "Att starta nästa varv sist",
+        "Att åka en extra straffrunda",
+        "Att ladda geväret för hand"
+      ],
+      "explanation": "Straffrundan är normalt 150 m, så varje bom kostar dyrbara sekunder."
+    }
+  },
+  {
+    "id": "spo-057",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Kubb",
+    "en": {
+      "text": "The Kubb World Championship, a lawn game where you knock down wooden blocks and finally the 'king', is held every year on which island?",
+      "options": [
+        "Öland",
+        "Bornholm",
+        "Gotland",
+        "Åland"
+      ],
+      "explanation": "It is played during Medieval Week in Visby. Despite marketing as a 'Viking game', the oldest recorded use of the name is from 1931."
+    },
+    "sv": {
+      "text": "VM i kubb, spelet där man fäller träklossar och till sist kungen, avgörs varje år på vilken ö?",
+      "options": [
+        "Öland",
+        "Bornholm",
+        "Gotland",
+        "Åland"
+      ],
+      "explanation": "Det spelas under Medeltidsveckan i Visby. Trots att spelet marknadsförs som vikingaspel är namnet belagt först 1931."
+    }
+  },
+  {
+    "id": "spo-058",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Isner%E2%80%93Mahut_match_at_the_2010_Wimbledon_Championships",
+    "en": {
+      "text": "The longest match in tennis history, at Wimbledon in 2010, was spread over three days.",
+      "explanation": "True. John Isner beat Nicolas Mahut after 11 hours and 5 minutes of play, from 22 to 24 June."
+    },
+    "sv": {
+      "text": "Den längsta matchen i tennishistorien, i Wimbledon 2010, pågick under tre dagar.",
+      "explanation": "Sant. John Isner slog Nicolas Mahut efter 11 timmar och 5 minuters spel, 22–24 juni."
+    }
+  },
+  {
+    "id": "spo-059",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Tour_de_France",
+    "en": {
+      "text": "The yellow jersey has been worn by the Tour de France leader since the very first race in 1903.",
+      "explanation": "False. It was introduced in 1919. Yellow was chosen because the organising newspaper, L'Auto, was printed on yellow paper."
+    },
+    "sv": {
+      "text": "Den gula ledartröjan har burits av ledaren i Tour de France ända sedan det första loppet 1903.",
+      "explanation": "Falskt. Den infördes 1919. Gult valdes eftersom arrangörstidningen L'Auto trycktes på gult papper."
+    }
+  },
+  {
+    "id": "spo-060",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Hockey_puck",
+    "en": {
+      "text": "Ice hockey pucks are warmed up before a game so that they glide better.",
+      "explanation": "False. They are frozen beforehand, which stops the hard rubber from bouncing so much."
+    },
+    "sv": {
+      "text": "Ishockeypuckar värms upp före match så att de glider bättre.",
+      "explanation": "Falskt. De fryses i stället, så att den hårda gummipucken inte studsar lika mycket."
+    }
+  },
+  {
+    "id": "spo-061",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Bandy",
+    "en": {
+      "text": "Bandy is played on an ice surface smaller than an ice hockey rink.",
+      "explanation": "False. A bandy field is roughly the size of a football pitch, and each team has 11 players."
+    },
+    "sv": {
+      "text": "Bandy spelas på en isyta som är mindre än en ishockeyrink.",
+      "explanation": "Falskt. En bandyplan är ungefär lika stor som en fotbollsplan, och varje lag har 11 spelare."
+    }
+  },
+  {
+    "id": "spo-062",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Handball",
+    "en": {
+      "text": "A handball team has six players on the court, including the goalkeeper.",
+      "explanation": "False. There are seven: six outfield players and a goalkeeper. Matches are two halves of 30 minutes."
+    },
+    "sv": {
+      "text": "Ett handbollslag har sex spelare på planen, målvakten inräknad.",
+      "explanation": "Falskt. Det är sju: sex utespelare och en målvakt. Matcherna är två halvlekar på 30 minuter."
+    }
+  },
+  {
+    "id": "spo-063",
+    "category": "sports",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 23.77,
+    "reference_num": 30,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/Tennis_court",
+    "en": {
+      "text": "How long is a tennis court, from baseline to baseline?",
+      "explanation": "It is 23.77 m, which is 78 feet. The net is 0.914 m high at the centre and a little higher at the posts."
+    },
+    "sv": {
+      "text": "Hur lång är en tennisbana, från baslinje till baslinje?",
+      "explanation": "Den är 23,77 m, alltså 78 fot. Nätet är 0,914 m högt på mitten och lite högre vid stolparna."
+    }
+  },
+  {
+    "id": "spo-064",
+    "category": "sports",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 21,
+    "reference_num": 30,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/Alpe_d%27Huez",
+    "en": {
+      "text": "How many hairpin bends are there on the famous Tour de France climb to Alpe d'Huez?",
+      "explanation": "There are 21 hairpins on the 13.8 km climb, which averages 8.1%. The climb rises 1,120 m from Le Bourg-d'Oisans."
+    },
+    "sv": {
+      "text": "Hur många hårnålskurvor finns på den berömda Tour de France-klättringen upp till Alpe d'Huez?",
+      "explanation": "Det finns 21 hårnålskurvor på den 13,8 km långa stigningen, som i snitt lutar 8,1 %."
+    }
+  },
+  {
+    "id": "spo-065",
+    "category": "sports",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 90,
+    "reference_num": 70,
+    "unit": "km",
+    "source_url": "https://en.wikipedia.org/wiki/Vasaloppet",
+    "en": {
+      "text": "How long is the Vasaloppet ski race from Berga near Sälen to Mora?",
+      "explanation": "It is 90 km. The race follows, in reverse, the route Gustav Vasa is said to have fled on skis in 1520–21."
+    },
+    "sv": {
+      "text": "Hur långt är Vasaloppet från Berga by vid Sälen till Mora?",
+      "explanation": "Det är 90 km. Loppet följer, i omvänd riktning, vägen som Gustav Vasa enligt sägnen flydde på skidor 1520–21."
+    }
+  },
+  {
+    "id": "spo-066",
+    "category": "sports",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 50,
+    "reference_num": 100,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/Biathlon",
+    "en": {
+      "text": "From what distance do biathletes shoot at their targets?",
+      "explanation": "The targets are 50 m away. Prone targets are only 45 mm across, while standing targets are 115 mm."
+    },
+    "sv": {
+      "text": "På vilket avstånd skjuter skidskyttar mot sina mål?",
+      "explanation": "Tavlorna står 50 m bort. Liggande mål är bara 45 mm i diameter, stående 115 mm."
+    }
+  },
+  {
+    "id": "spo-067",
+    "category": "sports",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 19.96,
+    "reference_num": 12,
+    "unit": "kg",
+    "source_url": "https://en.wikipedia.org/wiki/Curling",
+    "en": {
+      "text": "What is the maximum weight allowed for a curling stone?",
+      "explanation": "A stone must weigh between 17.24 and 19.96 kg. Each team throws eight stones per end."
+    },
+    "sv": {
+      "text": "Hur mycket får en curlingsten väga som mest?",
+      "explanation": "En sten ska väga mellan 17,24 och 19,96 kg. Varje lag spelar åtta stenar per omgång."
+    }
+  },
+  {
+    "id": "spo-068",
+    "category": "sports",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 40,
+    "reference_num": 50,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/Handball",
+    "en": {
+      "text": "How long is a handball court?",
+      "explanation": "A court is 40 by 20 m. The goals are 3 m wide and 2 m high."
+    },
+    "sv": {
+      "text": "Hur lång är en handbollsplan?",
+      "explanation": "Planen är 40 gånger 20 m. Målen är 3 m breda och 2 m höga."
+    }
+  },
+  {
+    "id": "spo-069",
+    "category": "sports",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 138,
+    "unit": "count",
+    "scale": "linear",
+    "min": 10,
+    "max": 300,
+    "source_url": "https://en.wikipedia.org/wiki/Isner%E2%80%93Mahut_match_at_the_2010_Wimbledon_Championships",
+    "en": {
+      "text": "How many games were played in the deciding fifth set of the Isner–Mahut match at Wimbledon in 2010?",
+      "explanation": "Isner won the fifth set 70–68, which is 138 games. The whole match had 183 games."
+    },
+    "sv": {
+      "text": "Hur många game spelades i det avgörande femte setet i matchen mellan Isner och Mahut i Wimbledon 2010?",
+      "explanation": "Isner vann femte setet med 70–68, alltså 138 game. Hela matchen innehöll 183 game."
+    },
+    "max_width": 30
+  },
+  {
+    "id": "spo-070",
+    "category": "sports",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1877,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1800,
+    "max": 1960,
+    "source_url": "https://en.wikipedia.org/wiki/The_Championships,_Wimbledon",
+    "en": {
+      "text": "In what year was the first Wimbledon Championship played?",
+      "explanation": "It was first played in 1877, with men's singles as the only event. The club had started out as a croquet club."
+    },
+    "sv": {
+      "text": "Vilket år spelades det första Wimbledonmästerskapet?",
+      "explanation": "Det spelades första gången 1877, med herrsingel som enda gren. Klubben hade börjat som en krocketklubb."
+    },
+    "max_width": 16
+  },
+  {
+    "id": "spo-071",
+    "category": "sports",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1903,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1850,
+    "max": 1960,
+    "source_url": "https://en.wikipedia.org/wiki/Tour_de_France",
+    "en": {
+      "text": "In what year was the first Tour de France held?",
+      "explanation": "The first Tour was in 1903, organised by the Paris sports newspaper L'Auto, a forerunner of L'Équipe."
+    },
+    "sv": {
+      "text": "Vilket år hölls det första Tour de France?",
+      "explanation": "Det första loppet kördes 1903 och arrangerades av den parisiska sporttidningen L'Auto, föregångaren till L'Équipe."
+    }
+  },
+  {
+    "id": "spo-072",
+    "category": "sports",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 86,
+    "unit": "count",
+    "scale": "linear",
+    "min": 10,
+    "max": 200,
+    "source_url": "https://en.wikipedia.org/wiki/Ingemar_Stenmark",
+    "en": {
+      "text": "How many World Cup races did Ingemar Stenmark win during his career?",
+      "explanation": "Stenmark won 86 World Cup races, all of them in slalom or giant slalom. He never won a downhill."
+    },
+    "sv": {
+      "text": "Hur många världscuptävlingar vann Ingemar Stenmark under sin karriär?",
+      "explanation": "Stenmark vann 86 världscuplopp, samtliga i slalom eller storslalom."
+    },
+    "max_width": 19
+  },
+  {
+    "id": "spo-073",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Decathlon",
+    "en": {
+      "text": "What is the final event of the men's decathlon?",
+      "options": [
+        "400 metres",
+        "Pole vault",
+        "Javelin throw",
+        "1500 metres"
+      ],
+      "explanation": "The ten events are spread over two days, and the exhausted athletes finish with the longest race of the competition."
+    },
+    "sv": {
+      "text": "Vilken är den sista grenen i herrarnas tiokamp?",
+      "options": [
+        "400 meter",
+        "Stavhopp",
+        "Spjutkastning",
+        "1 500 meter"
+      ],
+      "explanation": "De tio grenarna fördelas på två dagar, och de utmattade deltagarna avslutar med tävlingens längsta lopp."
+    }
+  },
+  {
+    "id": "spo-074",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Basketball",
+    "en": {
+      "text": "What did James Naismith use as the very first basketball goals in 1891?",
+      "options": [
+        "Bicycle wheels",
+        "Peach baskets",
+        "Fishing nets",
+        "Wooden buckets"
+      ],
+      "explanation": "The baskets still had bottoms, so someone had to fetch the ball after every score. Metal hoops with backboards came in 1906."
+    },
+    "sv": {
+      "text": "Vad använde James Naismith som de allra första basketkorgarna 1891?",
+      "options": [
+        "Cykelhjul",
+        "Persikokorgar",
+        "Fiskenät",
+        "Träämbar"
+      ],
+      "explanation": "Korgarna hade kvar sina bottnar, så någon fick hämta bollen efter varje poäng. Metallringar med plankor kom 1906."
+    }
+  },
+  {
+    "id": "spo-075",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Volleyball",
+    "en": {
+      "text": "What was volleyball originally called when William G. Morgan invented it in 1895?",
+      "options": [
+        "Mintonette",
+        "Pushball",
+        "Netball",
+        "Handnet"
+      ],
+      "explanation": "Morgan, a YMCA instructor in Massachusetts, took the name from badminton, which partly inspired the game."
+    },
+    "sv": {
+      "text": "Vad kallades volleyboll från början när William G. Morgan uppfann sporten 1895?",
+      "options": [
+        "Mintonette",
+        "Pushball",
+        "Netball",
+        "Handnet"
+      ],
+      "explanation": "Morgan, idrottsledare på KFUM i Massachusetts, lånade namnet från badminton, som delvis inspirerat spelet."
+    }
+  },
+  {
+    "id": "spo-076",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Badminton",
+    "en": {
+      "text": "Where does the name 'badminton' come from?",
+      "options": [
+        "A town in India",
+        "An English duke's country house",
+        "A Welsh word for feather",
+        "The inventor's surname"
+      ],
+      "explanation": "It is named after Badminton House, the Duke of Beaufort's home in Gloucestershire. A traditional shuttlecock has 16 feathers."
+    },
+    "sv": {
+      "text": "Var kommer namnet ”badminton” ifrån?",
+      "options": [
+        "En stad i Indien",
+        "En engelsk hertigs lantgods",
+        "Ett walesiskt ord för fjäder",
+        "Uppfinnarens efternamn"
+      ],
+      "explanation": "Det kommer från Badminton House, hertigen av Beauforts gods i Gloucestershire. En traditionell fjäderboll har 16 fjädrar."
+    }
+  },
+  {
+    "id": "spo-077",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Alan_Shepard",
+    "en": {
+      "text": "Which astronaut hit golf balls on the Moon in 1971?",
+      "options": [
+        "John Glenn",
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Alan Shepard"
+      ],
+      "explanation": "On Apollo 14 he fixed a six-iron head to a tool handle and swung one-handed because of his bulky suit."
+    },
+    "sv": {
+      "text": "Vilken astronaut slog golfbollar på månen 1971?",
+      "options": [
+        "John Glenn",
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Alan Shepard"
+      ],
+      "explanation": "Under Apollo 14 fäste han ett järn 6-huvud på ett verktygsskaft och svingade med en hand på grund av den klumpiga dräkten."
+    }
+  },
+  {
+    "id": "spo-078",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/William_Webb_Ellis",
+    "en": {
+      "text": "The Rugby World Cup trophy is named after a schoolboy who, legend says, first ran with the ball in his arms. What was his name?",
+      "options": [
+        "Henry Delaunay",
+        "Jules Rimet",
+        "William Webb Ellis",
+        "Thomas Arnold"
+      ],
+      "explanation": "The story is set at Rugby School in 1823, but many historians now regard it as a myth."
+    },
+    "sv": {
+      "text": "Rugby-VM:s pokal är uppkallad efter en skolpojke som enligt legenden var först med att springa med bollen i famnen. Vad hette han?",
+      "options": [
+        "Henry Delaunay",
+        "Jules Rimet",
+        "William Webb Ellis",
+        "Thomas Arnold"
+      ],
+      "explanation": "Historien utspelar sig på Rugby School 1823, men många historiker ser den i dag som en myt."
+    }
+  },
+  {
+    "id": "spo-079",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Fencing",
+    "en": {
+      "text": "Which of these is one of the three weapons used in Olympic fencing?",
+      "options": [
+        "Cutlass",
+        "Rapier",
+        "Épée",
+        "Katana"
+      ],
+      "explanation": "The three are foil, épée and sabre. Fencing has been part of every modern Summer Olympics."
+    },
+    "sv": {
+      "text": "Vilket av dessa är ett av de tre vapnen i olympisk fäktning?",
+      "options": [
+        "Huggare",
+        "Rapir",
+        "Värja",
+        "Katana"
+      ],
+      "explanation": "De tre vapnen är florett, värja och sabel. Fäktning har funnits med vid alla moderna sommarspel."
+    }
+  },
+  {
+    "id": "spo-080",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Ayrton_Senna",
+    "en": {
+      "text": "Three-time Formula One champion Ayrton Senna died after a crash at the 1994 San Marino Grand Prix. At which circuit?",
+      "options": [
+        "Spa-Francorchamps",
+        "Monza",
+        "Monaco",
+        "Imola"
+      ],
+      "explanation": "The Brazilian won his three titles with McLaren, in 1988, 1990 and 1991."
+    },
+    "sv": {
+      "text": "Den trefaldige formel 1-mästaren Ayrton Senna omkom efter en krasch i San Marinos Grand Prix 1994. På vilken bana?",
+      "options": [
+        "Spa-Francorchamps",
+        "Monza",
+        "Monaco",
+        "Imola"
+      ],
+      "explanation": "Brasilianaren vann sina tre titlar med McLaren, 1988, 1990 och 1991."
+    }
+  },
+  {
+    "id": "spo-081",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/America%27s_Cup",
+    "en": {
+      "text": "What is sailing's America's Cup named after?",
+      "options": [
+        "A shipping company called America",
+        "The yacht that first won it",
+        "The continent where it was founded",
+        "The United States, its permanent host"
+      ],
+      "explanation": "The schooner America won a race around the Isle of Wight, and the trophy took the boat's name. US yachts then held it for 132 years."
+    },
+    "sv": {
+      "text": "Vad är seglingens America's Cup uppkallad efter?",
+      "options": [
+        "Ett rederi som hette America",
+        "Båten som vann den första gången",
+        "Kontinenten där tävlingen grundades",
+        "USA, dess permanenta värdland"
+      ],
+      "explanation": "Skonaren America vann en kappsegling runt Isle of Wight, och pokalen fick båtens namn. Amerikanska båtar höll den sedan i 132 år."
+    }
+  },
+  {
+    "id": "spo-082",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Formula_One",
+    "en": {
+      "text": "The first ever Formula One World Championship race, in 1950, was held at which circuit?",
+      "options": [
+        "Monza",
+        "Silverstone",
+        "Nürburgring",
+        "Monaco"
+      ],
+      "explanation": "It was the 1950 British Grand Prix, the first round of the new championship."
+    },
+    "sv": {
+      "text": "Det allra första loppet i formel 1-VM 1950 kördes på vilken bana?",
+      "options": [
+        "Monza",
+        "Silverstone",
+        "Nürburgring",
+        "Monaco"
+      ],
+      "explanation": "Det var Storbritanniens Grand Prix 1950, första deltävlingen i det nya mästerskapet."
+    }
+  },
+  {
+    "id": "spo-083",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Ironman_Triathlon",
+    "en": {
+      "text": "Where was the first Ironman triathlon held, in 1978?",
+      "options": [
+        "New Zealand",
+        "Hawaii",
+        "The French Riviera",
+        "California"
+      ],
+      "explanation": "It was held on Oʻahu and moved to Kailua-Kona on the Big Island in 1981."
+    },
+    "sv": {
+      "text": "Var hölls den första Ironman-triathlonen 1978?",
+      "options": [
+        "Nya Zeeland",
+        "Hawaii",
+        "Franska rivieran",
+        "Kalifornien"
+      ],
+      "explanation": "Den hölls på Oʻahu och flyttade 1981 till Kailua-Kona på Big Island."
+    }
+  },
+  {
+    "id": "spo-084",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Table_tennis",
+    "en": {
+      "text": "'Ping-Pong' was once a registered trademark.",
+      "explanation": "True. A British maker trademarked it in 1901, which is one reason the sport's official name became table tennis."
+    },
+    "sv": {
+      "text": "”Pingpong” var en gång ett registrerat varumärke.",
+      "explanation": "Sant. En brittisk tillverkare registrerade namnet 1901, vilket är en anledning till att sporten officiellt heter bordtennis."
+    }
+  },
+  {
+    "id": "spo-085",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 3,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Darts",
+    "en": {
+      "text": "On a standard dartboard, the 20 at the top sits between the 1 and the 5.",
+      "explanation": "True. Three darts in the treble 20 make the maximum 180."
+    },
+    "sv": {
+      "text": "På en vanlig darttavla sitter 20 högst upp, mellan 1 och 5.",
+      "explanation": "Sant. Tre pilar i trippel 20 ger maxpoängen 180."
+    }
+  },
+  {
+    "id": "spo-086",
+    "category": "sports",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 7.26,
+    "reference_num": 5,
+    "unit": "kg",
+    "source_url": "https://en.wikipedia.org/wiki/Hammer_throw",
+    "en": {
+      "text": "How much does the hammer weigh in men's hammer throwing?",
+      "explanation": "It weighs 7.26 kg, on a wire of at most 122 cm. The women's hammer weighs 4 kg."
+    },
+    "sv": {
+      "text": "Hur mycket väger släggan i herrarnas släggkastning?",
+      "explanation": "Den väger 7,26 kg, och vajern får vara högst 122 cm. Damernas slägga väger 4 kg."
+    }
+  },
+  {
+    "id": "spo-087",
+    "category": "sports",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 11,
+    "reference_num": 21,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/Table_tennis",
+    "en": {
+      "text": "How many points does it take to win a game of table tennis under today's rules?",
+      "explanation": "Games go to 11 points with a two-point lead. Until 2001 they went to 21."
+    },
+    "sv": {
+      "text": "Hur många poäng krävs för att vinna ett set i bordtennis enligt dagens regler?",
+      "explanation": "Ett set spelas till 11 poäng med två poängs marginal. Fram till 2001 spelades det till 21."
+    }
+  },
+  {
+    "id": "spo-088",
+    "category": "sports",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 147,
+    "reference_num": 155,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/Maximum_break",
+    "en": {
+      "text": "How many points is a maximum break in snooker worth?",
+      "explanation": "A 147 means potting all 15 reds, each followed by the black, and then all six colours."
+    },
+    "sv": {
+      "text": "Hur många poäng är ett maximumbreak i snooker värt?",
+      "explanation": "147 innebär att alla 15 röda sänks, var och en följd av den svarta, och sedan alla sex färgade bollar."
+    }
+  },
+  {
+    "id": "spo-089",
+    "category": "sports",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 3.05,
+    "reference_num": 2.6,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/Basketball",
+    "en": {
+      "text": "How high above the floor is a basketball rim?",
+      "explanation": "It is 3.05 m, exactly 10 feet, at almost every level of play."
+    },
+    "sv": {
+      "text": "Hur högt över golvet sitter en basketkorg?",
+      "explanation": "Den sitter på 3,05 m, exakt tio fot, på nästan alla nivåer."
+    }
+  },
+  {
+    "id": "spo-090",
+    "category": "sports",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 35,
+    "unit": "count",
+    "scale": "linear",
+    "min": 5,
+    "max": 80,
+    "source_url": "https://en.wikipedia.org/wiki/Steeplechase_(athletics)",
+    "en": {
+      "text": "In a 3000 m steeplechase, how many barriers do runners clear in total, counting water jumps?",
+      "explanation": "There are 28 barrier jumps and 7 water jumps. The event borrowed its name from horse racing towards church steeples."
+    },
+    "sv": {
+      "text": "Hur många hinder passerar löparna sammanlagt på 3 000 meter hinder, vattengravarna inräknade?",
+      "explanation": "Det är 28 vanliga hinder och 7 vattengravar. Namnet steeplechase kommer från hästkapplöpningar mot kyrktorn."
+    }
+  },
+  {
+    "id": "spo-091",
+    "category": "sports",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 180.2,
+    "unit": "km",
+    "scale": "linear",
+    "min": 50,
+    "max": 400,
+    "source_url": "https://en.wikipedia.org/wiki/Ironman_Triathlon",
+    "en": {
+      "text": "How long is the cycling leg of a full Ironman triathlon?",
+      "explanation": "The bike leg is 180.2 km, between a 3.9 km swim and a full 42.2 km marathon."
+    },
+    "sv": {
+      "text": "Hur lång är cykeldelen i en hel Ironman-triathlon?",
+      "explanation": "Cykeldelen är 180,2 km, mellan 3,9 km simning och ett helt maraton på 42,2 km."
+    },
+    "max_width": 40
+  },
+  {
+    "id": "spo-092",
+    "category": "sports",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 1851,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1750,
+    "max": 1950,
+    "source_url": "https://en.wikipedia.org/wiki/America%27s_Cup",
+    "en": {
+      "text": "In what year was the first America's Cup race sailed?",
+      "explanation": "The first race was in 1851 around the Isle of Wight, making it the oldest competition in international sport."
+    },
+    "sv": {
+      "text": "Vilket år seglades den första kappseglingen om America's Cup?",
+      "explanation": "Den första seglingen gick 1851 runt Isle of Wight, vilket gör den till den äldsta tävlingen inom internationell idrott."
+    }
+  },
+  {
+    "id": "spo-093",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Deep_Blue_versus_Garry_Kasparov",
+    "en": {
+      "text": "Which company built Deep Blue, the computer that beat world chess champion Garry Kasparov in 1997?",
+      "options": [
+        "Apple",
+        "Microsoft",
+        "Intel",
+        "IBM"
+      ],
+      "explanation": "Deep Blue won the New York rematch 3½–2½. Kasparov had beaten an earlier version 4–2 a year before."
+    },
+    "sv": {
+      "text": "Vilket företag byggde Deep Blue, datorn som besegrade schackvärldsmästaren Garry Kasparov 1997?",
+      "options": [
+        "Apple",
+        "Microsoft",
+        "Intel",
+        "IBM"
+      ],
+      "explanation": "Deep Blue vann returmatchen i New York med 3½–2½. Kasparov hade slagit en tidigare version med 4–2 året innan."
+    }
+  },
+  {
+    "id": "spo-094",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1972",
+    "en": {
+      "text": "In which city did Bobby Fischer take the world chess title from Boris Spassky in 1972?",
+      "options": [
+        "Helsinki",
+        "Stockholm",
+        "Reykjavík",
+        "Copenhagen"
+      ],
+      "explanation": "Fischer became the first US-born world champion and briefly broke 24 years of Soviet control of the title."
+    },
+    "sv": {
+      "text": "I vilken stad tog Bobby Fischer schackvärldsmästartiteln från Boris Spasskij 1972?",
+      "options": [
+        "Helsingfors",
+        "Stockholm",
+        "Reykjavik",
+        "Köpenhamn"
+      ],
+      "explanation": "Fischer blev den förste USA-födde världsmästaren och bröt för en tid 24 år av sovjetisk dominans."
+    }
+  },
+  {
+    "id": "spo-095",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Chess",
+    "en": {
+      "text": "Which is the only chess piece that can jump over other pieces?",
+      "options": [
+        "Queen",
+        "Knight",
+        "Bishop",
+        "Rook"
+      ],
+      "explanation": "Each player starts with two knights among 16 pieces. Castling looks like a jump, but it is a special king-and-rook move."
+    },
+    "sv": {
+      "text": "Vilken är den enda schackpjäs som kan hoppa över andra pjäser?",
+      "options": [
+        "Damen",
+        "Springaren",
+        "Löparen",
+        "Tornet"
+      ],
+      "explanation": "Varje spelare börjar med två springare bland sina 16 pjäser. Rockaden ser ut som ett hopp men är ett specialdrag för kung och torn."
+    }
+  },
+  {
+    "id": "spo-096",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Chess",
+    "en": {
+      "text": "Which chess piece can capture 'en passant'?",
+      "options": [
+        "A knight",
+        "The king",
+        "A bishop",
+        "A pawn"
+      ],
+      "explanation": "A pawn may capture an enemy pawn that has just advanced two squares past it, but only on the very next move."
+    },
+    "sv": {
+      "text": "Vilken schackpjäs kan slå ”en passant”?",
+      "options": [
+        "En springare",
+        "Kungen",
+        "En löpare",
+        "En bonde"
+      ],
+      "explanation": "En bonde får slå en motståndarbonde som just gått två steg förbi den, men bara i draget direkt efter."
+    }
+  },
+  {
+    "id": "spo-097",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/The_Landlord%27s_Game",
+    "en": {
+      "text": "Monopoly grew out of 'The Landlord's Game', patented in 1904 by Lizzie Magie. What was her game meant to do?",
+      "options": [
+        "Train estate agents",
+        "Teach children to save money",
+        "Promote investment in railways",
+        "Show how land monopoly enriches owners and impoverishes tenants"
+      ],
+      "explanation": "Magie followed the ideas of economist Henry George. Parker Brothers later bought her patent for just $500."
+    },
+    "sv": {
+      "text": "Monopol växte fram ur ”The Landlord's Game”, patenterat 1904 av Lizzie Magie. Vad var syftet med hennes spel?",
+      "options": [
+        "Utbilda fastighetsmäklare",
+        "Lära barn att spara pengar",
+        "Främja investeringar i järnvägar",
+        "Visa hur markmonopol gör ägare rika och hyresgäster fattiga"
+      ],
+      "explanation": "Magie byggde på ekonomen Henry Georges idéer. Parker Brothers köpte senare hennes patent för bara 500 dollar."
+    }
+  },
+  {
+    "id": "spo-098",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Scrabble_letter_distributions",
+    "en": {
+      "text": "Which two letters are worth the most points in English-language Scrabble?",
+      "options": [
+        "X and Z",
+        "K and X",
+        "J and Q",
+        "Q and Z"
+      ],
+      "explanation": "Q and Z are worth 10 points each, and there is only one of each in the English set."
+    },
+    "sv": {
+      "text": "Vilka två bokstäver ger flest poäng i engelskspråkigt Scrabble?",
+      "options": [
+        "X och Z",
+        "K och X",
+        "J och Q",
+        "Q och Z"
+      ],
+      "explanation": "Q och Z är värda 10 poäng var, och det finns bara en av varje i den engelska utgåvan."
+    }
+  },
+  {
+    "id": "spo-099",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Catan",
+    "en": {
+      "text": "In which country was the board game Catan first published, in 1995?",
+      "options": [
+        "Germany",
+        "Netherlands",
+        "United States",
+        "Sweden"
+      ],
+      "explanation": "Klaus Teuber's game was first called Die Siedler von Catan, 'The Settlers of Catan'."
+    },
+    "sv": {
+      "text": "I vilket land gavs brädspelet Catan ut första gången 1995?",
+      "options": [
+        "Tyskland",
+        "Nederländerna",
+        "USA",
+        "Sverige"
+      ],
+      "explanation": "Klaus Teubers spel hette först Die Siedler von Catan."
+    }
+  },
+  {
+    "id": "spo-100",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Rubik%27s_Cube",
+    "en": {
+      "text": "Ernő Rubik, inventor of the Rubik's Cube, came from which country?",
+      "options": [
+        "Hungary",
+        "Poland",
+        "Austria",
+        "Czechoslovakia"
+      ],
+      "explanation": "Rubik was an architecture professor and first called it the 'Magic Cube'. Any scrambled cube can be solved in 20 moves or fewer."
+    },
+    "sv": {
+      "text": "Från vilket land kom Ernő Rubik, uppfinnaren av Rubiks kub?",
+      "options": [
+        "Ungern",
+        "Polen",
+        "Österrike",
+        "Tjeckoslovakien"
+      ],
+      "explanation": "Rubik var professor i arkitektur och kallade först sin uppfinning ”den magiska kuben”. Varje blandad kub kan lösas på högst 20 drag."
+    }
+  },
+  {
+    "id": "spo-101",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Go_(game)",
+    "en": {
+      "text": "The strategy board game Go, probably the oldest board game still played, originated in which country?",
+      "options": [
+        "India",
+        "China",
+        "Korea",
+        "Japan"
+      ],
+      "explanation": "Go was devised in China more than 2,500 years ago and later became hugely popular in Japan and Korea."
+    },
+    "sv": {
+      "text": "Brädspelet go, troligen det äldsta brädspel som fortfarande spelas, uppstod i vilket land?",
+      "options": [
+        "Indien",
+        "Kina",
+        "Korea",
+        "Japan"
+      ],
+      "explanation": "Go uppfanns i Kina för mer än 2 500 år sedan och blev senare mycket populärt i Japan och Korea."
+    }
+  },
+  {
+    "id": "spo-102",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Lego",
+    "en": {
+      "text": "The name Lego comes from the Danish phrase 'leg godt'. What does it mean?",
+      "options": [
+        "Play well",
+        "Good toys",
+        "Build together",
+        "Little bricks"
+      ],
+      "explanation": "The company in Billund took the name in 1934 and started making interlocking plastic bricks in 1949."
+    },
+    "sv": {
+      "text": "Namnet Lego kommer från danskans ”leg godt”. Vad betyder det?",
+      "options": [
+        "Lek bra",
+        "Goda leksaker",
+        "Bygg tillsammans",
+        "Små klossar"
+      ],
+      "explanation": "Företaget i Billund tog namnet 1934 och började tillverka plastklossar som går att koppla ihop 1949."
+    }
+  },
+  {
+    "id": "spo-103",
+    "category": "sports",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Crossword",
+    "en": {
+      "text": "What did journalist Arthur Wynne call the first modern crossword puzzle?",
+      "options": [
+        "Word-cross",
+        "Word square",
+        "Letter grid",
+        "Puzzle cross"
+      ],
+      "explanation": "It appeared in the New York World, and the name was soon flipped around to 'cross-word'."
+    },
+    "sv": {
+      "text": "Vad kallade journalisten Arthur Wynne det första moderna korsordet?",
+      "options": [
+        "Word-cross",
+        "Word square",
+        "Letter grid",
+        "Puzzle cross"
+      ],
+      "explanation": "Det publicerades i New York World, och namnet vändes snart till ”cross-word”."
+    }
+  },
+  {
+    "id": "spo-104",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Sudoku",
+    "en": {
+      "text": "Sudoku was invented in Japan.",
+      "explanation": "False. The modern puzzle first appeared in a US puzzle magazine in 1979 as 'Number Place'. A Japanese publisher gave it the name sudoku in 1984."
+    },
+    "sv": {
+      "text": "Sudoku uppfanns i Japan.",
+      "explanation": "Falskt. Det moderna pusslet dök upp i en amerikansk pysseltidning 1979 under namnet ”Number Place”. Ett japanskt förlag gav det namnet sudoku 1984."
+    }
+  },
+  {
+    "id": "spo-105",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Checkmate",
+    "en": {
+      "text": "The word 'checkmate' comes from a Persian phrase meaning roughly 'the king is helpless'.",
+      "explanation": "True. It comes from the Persian 'shāh māt'. Some sources instead translate it as 'the king is dead', via Arabic."
+    },
+    "sv": {
+      "text": "Ordet ”schackmatt” kommer från ett persiskt uttryck som ungefär betyder ”kungen är hjälplös”.",
+      "explanation": "Sant. Det kommer från persiskans ”shāh māt”. En del källor översätter det i stället med ”kungen är död”, via arabiskan."
+    }
+  },
+  {
+    "id": "spo-106",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Dice",
+    "en": {
+      "text": "On a standard six-sided die, the numbers on opposite faces always add up to six.",
+      "explanation": "False. They always add up to seven. Even a die found at Mohenjo-daro, more than 3,900 years old, follows that rule."
+    },
+    "sv": {
+      "text": "På en vanlig sexsidig tärning blir summan av två motstående sidor alltid sex.",
+      "explanation": "Falskt. Summan är alltid sju. Till och med en tärning från Mohenjo-daro, mer än 3 900 år gammal, följer den regeln."
+    }
+  },
+  {
+    "id": "spo-107",
+    "category": "sports",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Chess",
+    "en": {
+      "text": "At the start of a chess game, the white queen stands on a dark square.",
+      "explanation": "False. She starts on a light square. Each queen starts on a square of her own colour, which helps players set up the board correctly."
+    },
+    "sv": {
+      "text": "När ett schackparti börjar står den vita damen på en mörk ruta.",
+      "explanation": "Falskt. Hon står på en ljus ruta. Damen står alltid på en ruta i sin egen färg, en bra minnesregel när man ställer upp brädet."
+    }
+  },
+  {
+    "id": "spo-108",
+    "category": "sports",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 100,
+    "reference_num": 120,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/Scrabble_letter_distributions",
+    "en": {
+      "text": "How many letter tiles are in a standard English-language Scrabble set?",
+      "explanation": "There are 100 tiles, including two blanks. Sets in other languages have their own letter mixes."
+    },
+    "sv": {
+      "text": "Hur många brickor finns i ett vanligt engelskspråkigt Scrabble?",
+      "explanation": "Det finns 100 brickor, inklusive två blanka. Utgåvor på andra språk har egna bokstavsfördelningar."
+    }
+  },
+  {
+    "id": "spo-109",
+    "category": "sports",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 361,
+    "reference_num": 400,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/Go_(game)",
+    "en": {
+      "text": "How many intersection points are there on a standard Go board?",
+      "explanation": "The board has 19 by 19 lines, which gives 361 points where stones can be placed."
+    },
+    "sv": {
+      "text": "Hur många skärningspunkter finns på en vanlig gobräda?",
+      "explanation": "Brädan har 19 gånger 19 linjer, vilket ger 361 punkter där stenar kan placeras."
+    }
+  },
+  {
+    "id": "spo-110",
+    "category": "sports",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1974,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1900,
+    "max": 2010,
+    "source_url": "https://en.wikipedia.org/wiki/Rubik%27s_Cube",
+    "en": {
+      "text": "In what year was the Rubik's Cube invented?",
+      "explanation": "It was invented in 1974. A standard cube has about 43 quintillion possible positions."
+    },
+    "sv": {
+      "text": "Vilket år uppfanns Rubiks kub?",
+      "explanation": "Den uppfanns 1974. En vanlig kub kan hamna i omkring 43 triljoner olika lägen."
+    }
+  },
+  {
+    "id": "spo-111",
+    "category": "sports",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 1913,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1800,
+    "max": 1980,
+    "source_url": "https://en.wikipedia.org/wiki/Crossword",
+    "en": {
+      "text": "In what year was the first modern crossword published?",
+      "explanation": "Arthur Wynne's puzzle appeared in a New York newspaper on 21 December 1913."
+    },
+    "sv": {
+      "text": "Vilket år publicerades det första moderna korsordet?",
+      "explanation": "Arthur Wynnes korsord publicerades i en New York-tidning den 21 december 1913."
+    }
+  },
+  {
+    "id": "spo-112",
+    "category": "sports",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 28,
+    "unit": "count",
+    "scale": "linear",
+    "min": 5,
+    "max": 80,
+    "source_url": "https://en.wikipedia.org/wiki/Dominoes",
+    "en": {
+      "text": "How many tiles are in a standard double-six domino set?",
+      "explanation": "There are 28: every pair of numbers from 0 to 6 appears exactly once, doubles included. A double-nine set has 55."
+    },
+    "sv": {
+      "text": "Hur många brickor finns i ett vanligt dominospel med dubbelsexa som högsta bricka?",
+      "explanation": "Det är 28: varje kombination av talen 0–6 finns exakt en gång, dubbletter inräknade. Ett spel med dubbelnia har 55."
+    }
+  },
+  {
+    "id": "spo-113",
+    "category": "sports",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 20,
+    "unit": "count",
+    "scale": "linear",
+    "min": 2,
+    "max": 60,
+    "source_url": "https://en.wikipedia.org/wiki/Chess_opening",
+    "en": {
+      "text": "How many different legal first moves does White have at the start of a chess game?",
+      "explanation": "White has 20: each of the eight pawns can move one or two squares, and each knight has two options."
+    },
+    "sv": {
+      "text": "Hur många olika tillåtna första drag har vit i början av ett schackparti?",
+      "explanation": "Vit har 20: var och en av de åtta bönderna kan gå ett eller två steg, och varje springare har två alternativ."
+    }
+  }
+]

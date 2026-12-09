@@ -1,0 +1,2658 @@
+[
+  {
+    "id": "geo-001",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Lesotho",
+    "en": {
+      "text": "Which country is completely surrounded by South Africa?",
+      "options": [
+        "Eswatini",
+        "Lesotho",
+        "Botswana",
+        "Namibia"
+      ],
+      "explanation": "Lesotho is the largest of only three independent states entirely surrounded by another country. The other two, San Marino and Vatican City, both sit inside Italy."
+    },
+    "sv": {
+      "text": "Vilket land är helt omringat av Sydafrika?",
+      "options": [
+        "Eswatini",
+        "Lesotho",
+        "Botswana",
+        "Namibia"
+      ],
+      "explanation": "Lesotho är det största av bara tre självständiga länder som helt omges av ett annat land. De två andra, San Marino och Vatikanstaten, ligger båda inne i Italien."
+    }
+  },
+  {
+    "id": "geo-002",
+    "category": "geography",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 80,
+    "reference_num": 60,
+    "unit": "percent",
+    "source_url": "https://en.wikipedia.org/wiki/Greenland_ice_sheet",
+    "en": {
+      "text": "Roughly what percentage of Greenland's surface is covered by its ice sheet?",
+      "explanation": "About 80%. If all of it melted, global sea levels would rise by about 7.4 m."
+    },
+    "sv": {
+      "text": "Ungefär hur många procent av Grönlands yta täcks av inlandsisen?",
+      "explanation": "Ungefär 80 procent. Om all is smälte skulle världshaven stiga med omkring 7,4 meter."
+    }
+  },
+  {
+    "id": "geo-003",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Landlocked_country",
+    "en": {
+      "text": "Only two countries are 'doubly landlocked', meaning every neighbour is landlocked too. One is Liechtenstein. Which is the other?",
+      "options": [
+        "Mongolia",
+        "Kazakhstan",
+        "Uzbekistan",
+        "Afghanistan"
+      ],
+      "explanation": "From Uzbekistan you must cross at least two borders to reach the open sea. Its neighbours, such as Kazakhstan and Afghanistan, are all landlocked themselves."
+    },
+    "sv": {
+      "text": "Bara två länder är ”dubbelt inlandsstater”, alltså omgivna enbart av andra länder utan kust. Det ena är Liechtenstein. Vilket är det andra?",
+      "options": [
+        "Mongoliet",
+        "Kazakstan",
+        "Uzbekistan",
+        "Afghanistan"
+      ],
+      "explanation": "Från Uzbekistan måste man passera minst två gränser för att nå öppet hav. Alla grannländer, till exempel Kazakstan och Afghanistan, saknar själva kust."
+    }
+  },
+  {
+    "id": "geo-004",
+    "category": "geography",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 979,
+    "reference_num": 1500,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/Angel_Falls",
+    "en": {
+      "text": "How tall is Angel Falls in Venezuela in total?",
+      "explanation": "Angel Falls drops 979 m in total, including a single uninterrupted plunge of 807 m."
+    },
+    "sv": {
+      "text": "Hur hög är Angelfallen i Venezuela totalt?",
+      "explanation": "Angelfallen faller totalt 979 meter, varav 807 meter i ett enda obrutet fall."
+    }
+  },
+  {
+    "id": "geo-005",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Landlocked_country",
+    "en": {
+      "text": "Which is the largest country in the world with no coastline on the open ocean?",
+      "options": [
+        "Kazakhstan",
+        "Mongolia",
+        "Chad",
+        "Bolivia"
+      ],
+      "explanation": "Kazakhstan is the ninth-largest country on Earth. It borders the Caspian Sea, but that is an inland body of water with no outlet to the ocean."
+    },
+    "sv": {
+      "text": "Vilket är världens största land utan kust mot världshaven?",
+      "options": [
+        "Kazakstan",
+        "Mongoliet",
+        "Tchad",
+        "Bolivia"
+      ],
+      "explanation": "Kazakstan är jordens nionde största land. Det gränsar till Kaspiska havet, men det är ett inlandshav utan förbindelse med världshaven."
+    }
+  },
+  {
+    "id": "geo-006",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 3,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Flag_of_Paraguay",
+    "en": {
+      "text": "Paraguay's flag has a different emblem on the front and the back.",
+      "explanation": "True. The front shows the national seal and the back shows the treasury seal, a lion with a liberty cap."
+    },
+    "sv": {
+      "text": "Paraguays flagga har olika emblem på fram- och baksidan.",
+      "explanation": "Sant. Framsidan visar statens sigill och baksidan finansministeriets sigill, ett lejon med frihetsmössa."
+    }
+  },
+  {
+    "id": "geo-007",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Atacama_Desert",
+    "en": {
+      "text": "Which is the driest non-polar desert in the world?",
+      "options": [
+        "Sahara",
+        "Gobi",
+        "Kalahari",
+        "Atacama"
+      ],
+      "explanation": "The Atacama in northern Chile is so Mars-like that it is used to simulate Mars expeditions. Only a few valleys in Antarctica are drier."
+    },
+    "sv": {
+      "text": "Vilken är världens torraste öken utanför polarområdena?",
+      "options": [
+        "Sahara",
+        "Gobiöknen",
+        "Kalahari",
+        "Atacamaöknen"
+      ],
+      "explanation": "Atacamaöknen i norra Chile liknar Mars så mycket att den används för att öva inför marsexpeditioner. Bara några dalar i Antarktis är torrare."
+    }
+  },
+  {
+    "id": "geo-008",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/North_Cape_(Norway)",
+    "en": {
+      "text": "The North Cape (Nordkapp) is the northernmost point of mainland Europe.",
+      "explanation": "False. The North Cape sits on the island of Magerøya. The mainland's northernmost point is the nearby Kinnarodden cliff on the Nordkinn peninsula."
+    },
+    "sv": {
+      "text": "Nordkap är det europeiska fastlandets nordligaste punkt.",
+      "explanation": "Falskt. Nordkap ligger på ön Magerøya. Fastlandets nordligaste punkt är klippan Kinnarodden på Nordkinnhalvön en bit därifrån."
+    }
+  },
+  {
+    "id": "geo-009",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Dead_Sea",
+    "en": {
+      "text": "Where is the lowest point on dry land on Earth?",
+      "options": [
+        "The shore of the Dead Sea",
+        "Death Valley",
+        "The Caspian Sea coast",
+        "The Danakil Depression"
+      ],
+      "explanation": "The Dead Sea's shores lie roughly 440 metres below sea level, and the level keeps dropping as the lake shrinks."
+    },
+    "sv": {
+      "text": "Var ligger jordens lägsta punkt på torra land?",
+      "options": [
+        "Vid Döda havets strand",
+        "I Death Valley",
+        "Vid Kaspiska havets kust",
+        "I Danakilsänkan"
+      ],
+      "explanation": "Döda havets stränder ligger ungefär 440 meter under havsytan, och nivån fortsätter att sjunka i takt med att sjön krymper."
+    }
+  },
+  {
+    "id": "geo-010",
+    "category": "geography",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 1963,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1800,
+    "max": 2020,
+    "source_url": "https://en.wikipedia.org/wiki/Surtsey",
+    "en": {
+      "text": "In what year did the volcanic island of Surtsey, off southern Iceland, rise from the sea?",
+      "explanation": "Surtsey broke the surface on 14 November 1963 and kept erupting until 1967. Scientists use it to study how life colonises new land."
+    },
+    "sv": {
+      "text": "Vilket år steg vulkanön Surtsey upp ur havet söder om Island?",
+      "explanation": "Surtsey bröt ytan den 14 november 1963, och utbrotten pågick till 1967. Forskare använder ön för att studera hur liv tar ny mark i besittning."
+    }
+  },
+  {
+    "id": "geo-011",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Chimborazo",
+    "en": {
+      "text": "Because Earth bulges at the equator, which mountain's summit is the point on the surface farthest from Earth's centre?",
+      "options": [
+        "Mount Everest",
+        "Kilimanjaro",
+        "Chimborazo",
+        "Aconcagua"
+      ],
+      "explanation": "Chimborazo in Ecuador is only about 6,263 m above sea level, but its spot near the equator, where Earth bulges most, puts the summit farther from the centre than Everest's."
+    },
+    "sv": {
+      "text": "Jorden buktar ut vid ekvatorn. Vilket bergs topp är därför den punkt på jordytan som ligger längst från jordens medelpunkt?",
+      "options": [
+        "Mount Everest",
+        "Kilimanjaro",
+        "Chimborazo",
+        "Aconcagua"
+      ],
+      "explanation": "Chimborazo i Ecuador är bara cirka 6 263 meter högt, men läget nära ekvatorn, där jorden buktar ut mest, gör att toppen ligger längre från jordens medelpunkt än Everests."
+    }
+  },
+  {
+    "id": "geo-012",
+    "category": "geography",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 14,
+    "reference_num": 40,
+    "unit": "km",
+    "source_url": "https://en.wikipedia.org/wiki/Strait_of_Gibraltar",
+    "en": {
+      "text": "How wide is the Strait of Gibraltar, between Europe and Africa, at its narrowest?",
+      "explanation": "Only about 14 km separate Spain from Morocco. The strait is the gateway between the Mediterranean and the Atlantic."
+    },
+    "sv": {
+      "text": "Hur brett är Gibraltar sund, mellan Europa och Afrika, där det är som smalast?",
+      "explanation": "Bara cirka 14 km skiljer Spanien från Marocko. Sundet är porten mellan Medelhavet och Atlanten."
+    }
+  },
+  {
+    "id": "geo-013",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Caspian_Sea",
+    "en": {
+      "text": "Which is the world's largest lake by surface area?",
+      "options": [
+        "Lake Superior",
+        "Caspian Sea",
+        "Lake Victoria",
+        "Lake Baikal"
+      ],
+      "explanation": "Despite its name, the Caspian Sea is an enclosed lake, though its water is slightly salty."
+    },
+    "sv": {
+      "text": "Vilken är världens till ytan största sjö?",
+      "options": [
+        "Övre sjön",
+        "Kaspiska havet",
+        "Victoriasjön",
+        "Bajkalsjön"
+      ],
+      "explanation": "Trots namnet är Kaspiska havet en instängd sjö, även om vattnet är svagt salt."
+    }
+  },
+  {
+    "id": "geo-014",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Kiribati",
+    "en": {
+      "text": "The Pacific nation of Kiribati has territory in all four hemispheres: north, south, east and west.",
+      "explanation": "True. Kiribati's 33 islands straddle both the equator and the 180th meridian."
+    },
+    "sv": {
+      "text": "Stillahavsnationen Kiribati har territorium på alla fyra halvkloten: norra, södra, östra och västra.",
+      "explanation": "Sant. Kiribatis 33 öar ligger på båda sidor om både ekvatorn och 180:e meridianen."
+    }
+  },
+  {
+    "id": "geo-015",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Flag_of_Nepal",
+    "en": {
+      "text": "Which country has the only national flag that is not rectangular?",
+      "options": [
+        "Bhutan",
+        "Switzerland",
+        "Nepal",
+        "Qatar"
+      ],
+      "explanation": "Nepal's flag is made of two stacked pennants. It is also the only national flag taller than it is wide."
+    },
+    "sv": {
+      "text": "Vilket land har den enda nationsflaggan som inte är rektangulär?",
+      "options": [
+        "Bhutan",
+        "Schweiz",
+        "Nepal",
+        "Qatar"
+      ],
+      "explanation": "Nepals flagga består av två vimplar staplade på varandra. Den är också den enda nationsflaggan som är högre än den är bred."
+    }
+  },
+  {
+    "id": "geo-016",
+    "category": "geography",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 18,
+    "reference_num": 25,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/Geography_of_the_Faroe_Islands",
+    "en": {
+      "text": "How many islands make up the Faroe Islands?",
+      "explanation": "There are 18 islands, and the only significant uninhabited one is Lítla Dímun. The main islands are linked by bridges and tunnels."
+    },
+    "sv": {
+      "text": "Hur många öar består Färöarna av?",
+      "explanation": "Färöarna består av 18 öar, och den enda större obebodda är Lítla Dímun. De största öarna är förbundna med broar och tunnlar."
+    }
+  },
+  {
+    "id": "geo-017",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Flag_of_Switzerland",
+    "en": {
+      "text": "Switzerland's flag is square. Which is the only other country with a square national flag?",
+      "options": [
+        "Denmark",
+        "Malta",
+        "Monaco",
+        "Vatican City"
+      ],
+      "explanation": "The square shape comes from the banners carried by Swiss infantry in the late Middle Ages. Vatican City's yellow-and-white flag is the only other square one."
+    },
+    "sv": {
+      "text": "Schweiz har en kvadratisk flagga. Vilket är det enda andra land som har en kvadratisk nationsflagga?",
+      "options": [
+        "Danmark",
+        "Malta",
+        "Monaco",
+        "Vatikanstaten"
+      ],
+      "explanation": "Den kvadratiska formen kommer från de fanor som schweiziskt fotfolk bar under senmedeltiden. Vatikanstatens gul-vita flagga är den enda andra kvadratiska."
+    }
+  },
+  {
+    "id": "geo-018",
+    "category": "geography",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 11,
+    "reference_num": 8,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/Time_in_Russia",
+    "en": {
+      "text": "How many time zones does Russia use today?",
+      "explanation": "Russia spans 11 time zones. When it is evening in Kaliningrad, it is already the next morning in Kamchatka."
+    },
+    "sv": {
+      "text": "Hur många tidszoner använder Ryssland i dag?",
+      "explanation": "Ryssland sträcker sig över 11 tidszoner. När det är kväll i Kaliningrad är det redan nästa morgon på Kamtjatka."
+    }
+  },
+  {
+    "id": "geo-019",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Flag_of_Bhutan",
+    "en": {
+      "text": "Which country's flag features a white dragon?",
+      "options": [
+        "Bhutan",
+        "Wales",
+        "Mongolia",
+        "Laos"
+      ],
+      "explanation": "The dragon is the Druk, the Thunder Dragon. Bhutan's own name for itself, Druk Yul, means 'Land of the Thunder Dragon'."
+    },
+    "sv": {
+      "text": "Vilket lands flagga pryds av en vit drake?",
+      "options": [
+        "Bhutan",
+        "Wales",
+        "Mongoliet",
+        "Laos"
+      ],
+      "explanation": "Draken är Druk, åskdraken. Bhutans eget namn på landet, Druk Yul, betyder ”åskdrakens land”."
+    }
+  },
+  {
+    "id": "geo-020",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Reykjavík",
+    "en": {
+      "text": "The name Reykjavík means 'cold bay'.",
+      "explanation": "False. It means 'smoky bay'. Early settlers probably mistook steam rising from hot springs for smoke."
+    },
+    "sv": {
+      "text": "Namnet Reykjavik betyder ”den kalla viken”.",
+      "explanation": "Falskt. Det betyder ”rökviken”. De första nybyggarna tog troligen ångan från varma källor för rök."
+    }
+  },
+  {
+    "id": "geo-021",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Flag_of_Mozambique",
+    "en": {
+      "text": "Which country's national flag shows an AK-47 rifle?",
+      "options": [
+        "Angola",
+        "Mozambique",
+        "Zimbabwe",
+        "Eritrea"
+      ],
+      "explanation": "The rifle with a bayonet is crossed with a hoe on top of an open book. Since the 1990s there have been calls to remove the weapon from the flag."
+    },
+    "sv": {
+      "text": "Vilket lands flagga visar ett AK-47-gevär?",
+      "options": [
+        "Angola",
+        "Moçambique",
+        "Zimbabwe",
+        "Eritrea"
+      ],
+      "explanation": "Geväret med bajonett korsas av en hacka ovanpå en uppslagen bok. Sedan 1990-talet har det funnits krav på att ta bort vapnet från flaggan."
+    }
+  },
+  {
+    "id": "geo-022",
+    "category": "geography",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 14,
+    "unit": "count",
+    "scale": "linear",
+    "min": 3,
+    "max": 25,
+    "source_url": "https://en.wikipedia.org/wiki/Borders_of_China",
+    "en": {
+      "text": "How many countries share a land border with China?",
+      "explanation": "14, from North Korea to Afghanistan. Only Russia ties that number."
+    },
+    "sv": {
+      "text": "Hur många länder har landgräns mot Kina?",
+      "explanation": "14, från Nordkorea till Afghanistan. Bara Ryssland har lika många."
+    }
+  },
+  {
+    "id": "geo-023",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Flag_of_Cyprus",
+    "en": {
+      "text": "Which country's flag shows an outline map of the country itself?",
+      "options": [
+        "Cyprus",
+        "Malta",
+        "Lebanon",
+        "Israel"
+      ],
+      "explanation": "The island is drawn in a copper colour, a nod to the copper deposits that may have given Cyprus its name. The two olive branches below stand for peace."
+    },
+    "sv": {
+      "text": "Vilket lands flagga visar en karta över landet självt?",
+      "options": [
+        "Cypern",
+        "Malta",
+        "Libanon",
+        "Israel"
+      ],
+      "explanation": "Ön är tecknad i kopparfärg, en blinkning till de kopparfyndigheter som kanske gett Cypern dess namn. De två olivkvistarna under står för fred."
+    }
+  },
+  {
+    "id": "geo-024",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Flag_of_Denmark",
+    "en": {
+      "text": "Denmark's flag holds the record as the oldest continuously used national flag.",
+      "explanation": "True. Guinness recognises the Dannebrog as in continuous use since 1625. Legend says it fell from the sky during a battle in 1219."
+    },
+    "sv": {
+      "text": "Danmarks flagga har rekordet som den äldsta nationsflagga som använts utan avbrott.",
+      "explanation": "Sant. Guinness räknar med att Dannebrog använts oavbrutet sedan 1625. Enligt legenden föll den från himlen under ett slag 1219."
+    }
+  },
+  {
+    "id": "geo-025",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Sucre",
+    "en": {
+      "text": "La Paz is the seat of Bolivia's government, but which city is its constitutional capital?",
+      "options": [
+        "Santa Cruz",
+        "Sucre",
+        "Cochabamba",
+        "Potosí"
+      ],
+      "explanation": "Bolivia splits its capital functions: the supreme court sits in Sucre, while the president and parliament work in La Paz."
+    },
+    "sv": {
+      "text": "La Paz är säte för Bolivias regering, men vilken stad är landets huvudstad enligt grundlagen?",
+      "options": [
+        "Santa Cruz",
+        "Sucre",
+        "Cochabamba",
+        "Potosí"
+      ],
+      "explanation": "Bolivia har delat upp huvudstadens roller: högsta domstolen finns i Sucre, medan president och parlament arbetar i La Paz."
+    }
+  },
+  {
+    "id": "geo-026",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Desert",
+    "en": {
+      "text": "The Sahara is the largest desert on Earth.",
+      "explanation": "False. A desert is defined by low precipitation, not heat. Antarctica and the Arctic are both bigger deserts; the Sahara is the largest hot desert."
+    },
+    "sv": {
+      "text": "Sahara är jordens största öken.",
+      "explanation": "Falskt. En öken definieras av liten nederbörd, inte av värme. Antarktis och Arktis är båda större öknar; Sahara är den största varma öknen."
+    }
+  },
+  {
+    "id": "geo-027",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Naypyidaw",
+    "en": {
+      "text": "In the 2000s, which country moved its capital to a brand-new city called Naypyidaw?",
+      "options": [
+        "Thailand",
+        "Laos",
+        "Cambodia",
+        "Myanmar"
+      ],
+      "explanation": "Myanmar's government began moving from Yangon in 2005. Naypyidaw covers an enormous area but is very sparsely populated."
+    },
+    "sv": {
+      "text": "Vilket land flyttade på 2000-talet sin huvudstad till den nybyggda staden Naypyidaw?",
+      "options": [
+        "Thailand",
+        "Laos",
+        "Kambodja",
+        "Myanmar"
+      ],
+      "explanation": "Myanmars regering började flytta från Yangon 2005. Naypyidaw breder ut sig över en enorm yta men är mycket glest befolkat."
+    }
+  },
+  {
+    "id": "geo-028",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Cape_Agulhas",
+    "en": {
+      "text": "The Cape of Good Hope is the southernmost point of Africa.",
+      "explanation": "False. Africa's southern tip is Cape Agulhas, further south-east, where a marker shows the official dividing line between the Atlantic and Indian Oceans."
+    },
+    "sv": {
+      "text": "Godahoppsudden är Afrikas sydligaste punkt.",
+      "explanation": "Falskt. Afrikas sydspets är Kap Agulhas, längre åt sydost, där en markering visar den officiella gränsen mellan Atlanten och Indiska oceanen."
+    }
+  },
+  {
+    "id": "geo-029",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Abuja",
+    "en": {
+      "text": "In 1991, which city replaced Lagos as the capital of Nigeria?",
+      "options": [
+        "Kano",
+        "Ibadan",
+        "Abuja",
+        "Port Harcourt"
+      ],
+      "explanation": "Abuja was planned in the centre of the country, partly to sit on neutral ground between Nigeria's major ethnic and religious groups."
+    },
+    "sv": {
+      "text": "Vilken stad ersatte 1991 Lagos som Nigerias huvudstad?",
+      "options": [
+        "Kano",
+        "Ibadan",
+        "Abuja",
+        "Port Harcourt"
+      ],
+      "explanation": "Abuja planerades mitt i landet, delvis för att ligga på neutral mark mellan Nigerias stora folkgrupper och religioner."
+    }
+  },
+  {
+    "id": "geo-030",
+    "category": "geography",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1960,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1850,
+    "max": 2010,
+    "source_url": "https://en.wikipedia.org/wiki/Brasília",
+    "en": {
+      "text": "In what year was Brasília inaugurated as Brazil's new capital?",
+      "explanation": "Brasília was founded on 21 April 1960 to replace Rio de Janeiro. Its city plan is often likened to an aeroplane or a bird."
+    },
+    "sv": {
+      "text": "Vilket år invigdes Brasília som Brasiliens nya huvudstad?",
+      "explanation": "Brasília grundades den 21 april 1960 och ersatte Rio de Janeiro. Stadsplanen liknas ofta vid ett flygplan eller en fågel."
+    }
+  },
+  {
+    "id": "geo-031",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Reykjavík",
+    "en": {
+      "text": "Which is the northernmost capital of a sovereign country?",
+      "options": [
+        "Reykjavík",
+        "Helsinki",
+        "Oslo",
+        "Tallinn"
+      ],
+      "explanation": "Reykjavík lies at about 64° N. Nuuk in Greenland is farther north, but Greenland is not a sovereign state."
+    },
+    "sv": {
+      "text": "Vilken är den nordligaste huvudstaden i en självständig stat?",
+      "options": [
+        "Reykjavik",
+        "Helsingfors",
+        "Oslo",
+        "Tallinn"
+      ],
+      "explanation": "Reykjavik ligger på cirka 64° nordlig bredd. Nuuk på Grönland ligger längre norrut, men Grönland är ingen självständig stat."
+    }
+  },
+  {
+    "id": "geo-032",
+    "category": "geography",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 5895,
+    "reference_num": 6500,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+    "en": {
+      "text": "How high is Kilimanjaro, Africa's highest mountain?",
+      "explanation": "Kilimanjaro reaches 5,895 m. The first recorded ascent to the summit was in 1889."
+    },
+    "sv": {
+      "text": "Hur högt är Kilimanjaro, Afrikas högsta berg?",
+      "explanation": "Kilimanjaro når 5 895 meter. Den första kända bestigningen till toppen gjordes 1889."
+    }
+  },
+  {
+    "id": "geo-033",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/List_of_capital_cities_by_elevation",
+    "en": {
+      "text": "Which seat of national government lies at the highest altitude, about 3,640 m above sea level?",
+      "options": [
+        "Quito",
+        "La Paz",
+        "Bogotá",
+        "Addis Ababa"
+      ],
+      "explanation": "La Paz sits so high that visitors often get altitude sickness on arrival. Quito, the runner-up, is roughly 800 m lower."
+    },
+    "sv": {
+      "text": "Vilken regeringsstad ligger högst, ungefär 3 640 meter över havet?",
+      "options": [
+        "Quito",
+        "La Paz",
+        "Bogotá",
+        "Addis Abeba"
+      ],
+      "explanation": "La Paz ligger så högt att besökare ofta får höjdsjuka när de anländer. Tvåan Quito ligger ungefär 800 meter lägre."
+    }
+  },
+  {
+    "id": "geo-034",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Iceland",
+    "en": {
+      "text": "Iceland sits on top of the Mid-Atlantic Ridge, where the North American and Eurasian plates pull apart.",
+      "explanation": "True. That is why Iceland has so many volcanoes and hot springs. At Þingvellir you can walk in the rift valley between the plates."
+    },
+    "sv": {
+      "text": "Island ligger ovanpå den mittatlantiska ryggen, där den nordamerikanska och den eurasiska plattan glider isär.",
+      "explanation": "Sant. Det är därför Island har så många vulkaner och varma källor. Vid Þingvellir kan man gå i sprickdalen mellan plattorna."
+    }
+  },
+  {
+    "id": "geo-035",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Algeria",
+    "en": {
+      "text": "Which is the largest country in Africa by area?",
+      "options": [
+        "Sudan",
+        "DR Congo",
+        "Algeria",
+        "Libya"
+      ],
+      "explanation": "Algeria took the title when South Sudan split from Sudan in 2011. Most of its territory is part of the Sahara."
+    },
+    "sv": {
+      "text": "Vilket är Afrikas till ytan största land?",
+      "options": [
+        "Sudan",
+        "Kongo-Kinshasa",
+        "Algeriet",
+        "Libyen"
+      ],
+      "explanation": "Algeriet tog över titeln när Sydsudan bröt sig loss från Sudan 2011. Större delen av landet ligger i Sahara."
+    }
+  },
+  {
+    "id": "geo-036",
+    "category": "geography",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 9200000,
+    "unit": "km2",
+    "scale": "log",
+    "min": 500000,
+    "max": 50000000,
+    "source_url": "https://en.wikipedia.org/wiki/Sahara",
+    "en": {
+      "text": "What is the area of the Sahara?",
+      "explanation": "About 9.2 million km², stretching from the Atlantic Ocean in the west to the Red Sea in the east."
+    },
+    "sv": {
+      "text": "Hur stor yta täcker Sahara?",
+      "explanation": "Omkring 9,2 miljoner km², från Atlanten i väster till Röda havet i öster."
+    }
+  },
+  {
+    "id": "geo-037",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Longyearbyen",
+    "en": {
+      "text": "Longyearbyen, one of the world's northernmost towns, is the main settlement of which archipelago?",
+      "options": [
+        "Franz Josef Land",
+        "The Faroe Islands",
+        "Novaya Zemlya",
+        "Svalbard"
+      ],
+      "explanation": "Svalbard belongs to Norway. Longyearbyen is named after John Munro Longyear, an American who ran a coal mine there."
+    },
+    "sv": {
+      "text": "Longyearbyen, en av världens nordligaste orter, är huvudort i vilken ögrupp?",
+      "options": [
+        "Frans Josefs land",
+        "Färöarna",
+        "Novaja Zemlja",
+        "Svalbard"
+      ],
+      "explanation": "Svalbard tillhör Norge. Longyearbyen är uppkallat efter amerikanen John Munro Longyear, som drev en kolgruva där."
+    }
+  },
+  {
+    "id": "geo-038",
+    "category": "geography",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 1187,
+    "unit": "cm",
+    "scale": "log",
+    "min": 50,
+    "max": 10000,
+    "source_url": "https://en.wikipedia.org/wiki/Mawsynram",
+    "en": {
+      "text": "What is the average annual rainfall in Mawsynram, India, one of the wettest places on Earth?",
+      "explanation": "About 11,872 mm, close to 12 metres of rain a year."
+    },
+    "sv": {
+      "text": "Hur mycket regn faller i genomsnitt per år i Mawsynram i Indien, en av jordens blötaste platser?",
+      "explanation": "Omkring 11 872 mm, nästan 12 meter regn per år."
+    }
+  },
+  {
+    "id": "geo-039",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Galdhøpiggen",
+    "en": {
+      "text": "What is the highest mountain in Norway?",
+      "options": [
+        "Snøhetta",
+        "Galdhøpiggen",
+        "Kebnekaise",
+        "Store Skagastølstind"
+      ],
+      "explanation": "Galdhøpiggen in the Jotunheimen range rises about 2,469 m, the highest point in all of Northern Europe."
+    },
+    "sv": {
+      "text": "Vilket är Norges högsta berg?",
+      "options": [
+        "Snøhetta",
+        "Galdhøpiggen",
+        "Kebnekaise",
+        "Store Skagastølstind"
+      ],
+      "explanation": "Galdhøpiggen i Jotunheimen når cirka 2 469 meter och är Nordeuropas högsta punkt."
+    }
+  },
+  {
+    "id": "geo-040",
+    "category": "geography",
+    "type": "ballpark",
+    "difficulty": 1,
+    "answer_num": 54,
+    "unit": "count",
+    "scale": "linear",
+    "min": 20,
+    "max": 90,
+    "source_url": "https://en.wikipedia.org/wiki/List_of_sovereign_states_and_dependent_territories_in_Africa",
+    "en": {
+      "text": "How many African countries were members of the United Nations in 2024?",
+      "explanation": "54. The newest African country is South Sudan, independent since 2011."
+    },
+    "sv": {
+      "text": "Hur många afrikanska länder var medlemmar i FN år 2024?",
+      "explanation": "54. Afrikas yngsta land är Sydsudan, självständigt sedan 2011."
+    }
+  },
+  {
+    "id": "geo-041",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Åland",
+    "en": {
+      "text": "The Åland Islands are autonomous, demilitarised and Swedish-speaking. Which country do they belong to?",
+      "options": [
+        "Finland",
+        "Sweden",
+        "Estonia",
+        "Denmark"
+      ],
+      "explanation": "Åland has been part of Finland since 1921, when the League of Nations settled the dispute. Swedish is its only official language."
+    },
+    "sv": {
+      "text": "Åland är självstyrt, demilitariserat och svenskspråkigt. Vilket land tillhör ögruppen?",
+      "options": [
+        "Finland",
+        "Sverige",
+        "Estland",
+        "Danmark"
+      ],
+      "explanation": "Åland har tillhört Finland sedan 1921, då Nationernas förbund avgjorde tvisten. Svenska är det enda officiella språket."
+    }
+  },
+  {
+    "id": "geo-042",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Mount_Everest",
+    "en": {
+      "text": "The rock at the summit of Mount Everest formed on the floor of a shallow sea.",
+      "explanation": "True. The top of Everest is marine limestone with fossils, laid down before India collided with Asia and pushed it up."
+    },
+    "sv": {
+      "text": "Berget på Mount Everests topp bildades på botten av ett grunt hav.",
+      "explanation": "Sant. Everests topp består av marin kalksten med fossil, som avsattes innan Indien kolliderade med Asien och pressade upp den."
+    }
+  },
+  {
+    "id": "geo-043",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Baarle-Hertog",
+    "en": {
+      "text": "The town of Baarle is famous for a patchwork of enclaves, with the border even running through houses. Which two countries share it?",
+      "options": [
+        "Germany and Denmark",
+        "France and Switzerland",
+        "Belgium and the Netherlands",
+        "Austria and Germany"
+      ],
+      "explanation": "Belgian Baarle-Hertog includes 22 exclaves inside the Netherlands, and seven of those contain Dutch enclaves of their own."
+    },
+    "sv": {
+      "text": "Orten Baarle är känd för ett lapptäcke av enklaver där gränsen till och med går genom hus. Vilka två länder delar på den?",
+      "options": [
+        "Tyskland och Danmark",
+        "Frankrike och Schweiz",
+        "Belgien och Nederländerna",
+        "Österrike och Tyskland"
+      ],
+      "explanation": "Belgiska Baarle-Hertog omfattar 22 exklaver inne i Nederländerna, och sju av dem rymmer i sin tur nederländska enklaver."
+    }
+  },
+  {
+    "id": "geo-044",
+    "category": "geography",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 10,
+    "unit": "count",
+    "scale": "linear",
+    "min": 2,
+    "max": 20,
+    "source_url": "https://en.wikipedia.org/wiki/Danube",
+    "en": {
+      "text": "How many countries does the Danube flow through or form a border of?",
+      "explanation": "Ten: Germany, Austria, Slovakia, Hungary, Croatia, Serbia, Romania, Bulgaria, Moldova and Ukraine."
+    },
+    "sv": {
+      "text": "Hur många länder rinner Donau genom eller bildar gräns för?",
+      "explanation": "Tio: Tyskland, Österrike, Slovakien, Ungern, Kroatien, Serbien, Rumänien, Bulgarien, Moldavien och Ukraina."
+    }
+  },
+  {
+    "id": "geo-045",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Llívia",
+    "en": {
+      "text": "The town of Llívia is completely surrounded by France. Which country does it belong to?",
+      "options": [
+        "Andorra",
+        "Italy",
+        "Spain",
+        "Monaco"
+      ],
+      "explanation": "A 1659 treaty handed Pyrenean 'villages' to France, but Llívia counted as a town, so it stayed Spanish."
+    },
+    "sv": {
+      "text": "Staden Llívia är helt omringad av Frankrike. Vilket land tillhör den?",
+      "options": [
+        "Andorra",
+        "Italien",
+        "Spanien",
+        "Monaco"
+      ],
+      "explanation": "Ett fredsfördrag från 1659 gav Frankrike pyrenéernas ”byar”, men Llívia räknades som stad och förblev därför spanskt."
+    }
+  },
+  {
+    "id": "geo-046",
+    "category": "geography",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 267570,
+    "unit": "count",
+    "scale": "log",
+    "min": 1000,
+    "max": 10000000,
+    "source_url": "https://en.wikipedia.org/wiki/List_of_islands_of_Sweden",
+    "en": {
+      "text": "A 2013 count by Statistics Sweden found how many islands in Sweden?",
+      "explanation": "267,570 islands, though fewer than 1,000 are inhabited. Most are small skerries in the archipelagos and lakes."
+    },
+    "sv": {
+      "text": "Hur många öar fanns i Sverige enligt en räkning från SCB 2013?",
+      "explanation": "267 570 öar, men färre än 1 000 är bebodda. De flesta är små skär i skärgårdar och sjöar."
+    }
+  },
+  {
+    "id": "geo-047",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Bir_Tawil",
+    "en": {
+      "text": "Bir Tawil is a stretch of desert that no country claims. Which two countries does it lie between?",
+      "options": [
+        "Chad and Libya",
+        "Mali and Algeria",
+        "Kenya and Ethiopia",
+        "Egypt and Sudan"
+      ],
+      "explanation": "Two different border lines from 1899 and 1902 leave each country claiming a different area, so neither claims Bir Tawil."
+    },
+    "sv": {
+      "text": "Bir Tawil är ett ökenområde som inget land gör anspråk på. Mellan vilka två länder ligger det?",
+      "options": [
+        "Tchad och Libyen",
+        "Mali och Algeriet",
+        "Kenya och Etiopien",
+        "Egypten och Sudan"
+      ],
+      "explanation": "Två olika gränsdragningar från 1899 och 1902 gör att länderna gör anspråk på var sitt annat område, så ingen av dem vill ha Bir Tawil."
+    }
+  },
+  {
+    "id": "geo-048",
+    "category": "geography",
+    "type": "ballpark",
+    "difficulty": 1,
+    "answer_num": 0.49,
+    "unit": "km2",
+    "scale": "log",
+    "min": 0.01,
+    "max": 100,
+    "source_url": "https://en.wikipedia.org/wiki/Vatican_City",
+    "en": {
+      "text": "What is the area of Vatican City, the world's smallest country?",
+      "explanation": "Under half a square kilometre, about 0.49 km². It is also the least populous country, with fewer than 1,000 inhabitants."
+    },
+    "sv": {
+      "text": "Hur stor är Vatikanstaten, världens minsta land?",
+      "explanation": "Under en halv kvadratkilometer, omkring 0,49 km². Det är också det land som har minst befolkning, med färre än 1 000 invånare."
+    }
+  },
+  {
+    "id": "geo-049",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Angel_Falls",
+    "en": {
+      "text": "In which country is Angel Falls, the world's tallest uninterrupted waterfall?",
+      "options": [
+        "Venezuela",
+        "Brazil",
+        "Guyana",
+        "Colombia"
+      ],
+      "explanation": "The falls are named after US pilot Jimmie Angel, who flew over them in 1933. The local Pemon name is Kerepakupai Merú."
+    },
+    "sv": {
+      "text": "I vilket land ligger Angelfallen, världens högsta vattenfall med obrutet fall?",
+      "options": [
+        "Venezuela",
+        "Brasilien",
+        "Guyana",
+        "Colombia"
+      ],
+      "explanation": "Fallen är uppkallade efter piloten Jimmie Angel, som flög över dem 1933. På det lokala språket pemón heter de Kerepakupai Merú."
+    }
+  },
+  {
+    "id": "geo-050",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Lake_Superior",
+    "en": {
+      "text": "Lake Superior holds more fresh water than any other lake.",
+      "explanation": "False. Superior has the largest surface of any freshwater lake, but Lake Baikal is so deep that it holds far more water."
+    },
+    "sv": {
+      "text": "Övre sjön rymmer mer sötvatten än någon annan sjö.",
+      "explanation": "Falskt. Övre sjön har störst yta av alla sötvattensjöar, men Bajkalsjön är så djup att den rymmer mycket mer vatten."
+    }
+  },
+  {
+    "id": "geo-051",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Victoria_Falls",
+    "en": {
+      "text": "Victoria Falls lies on which river, on the border between Zambia and Zimbabwe?",
+      "options": [
+        "Limpopo",
+        "Zambezi",
+        "Congo",
+        "Okavango"
+      ],
+      "explanation": "Its local name, Mosi-oa-Tunya, means 'the smoke that thunders', after the spray cloud visible from far away."
+    },
+    "sv": {
+      "text": "Victoriafallen ligger vid gränsen mellan Zambia och Zimbabwe. I vilken flod?",
+      "options": [
+        "Limpopo",
+        "Zambezi",
+        "Kongofloden",
+        "Okavango"
+      ],
+      "explanation": "Det lokala namnet Mosi-oa-Tunya betyder ”röken som dånar”, efter vattendimman som syns på långt håll."
+    }
+  },
+  {
+    "id": "geo-052",
+    "category": "geography",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 304,
+    "reference_num": 150,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/Dead_Sea",
+    "en": {
+      "text": "How deep is the Dead Sea?",
+      "explanation": "It is about 304 m deep, the deepest hypersaline lake in the world. Its water is so salty that people float without effort."
+    },
+    "sv": {
+      "text": "Hur djupt är Döda havet?",
+      "explanation": "Det är cirka 304 meter djupt, världens djupaste hypersalina sjö. Vattnet är så salt att man flyter utan ansträngning."
+    }
+  },
+  {
+    "id": "geo-053",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+    "en": {
+      "text": "Africa's highest mountain, Kilimanjaro, lies in which country?",
+      "options": [
+        "Kenya",
+        "Uganda",
+        "Tanzania",
+        "Ethiopia"
+      ],
+      "explanation": "Kilimanjaro is a dormant volcano and the highest free-standing mountain on Earth, rising about 4,900 m above its base."
+    },
+    "sv": {
+      "text": "I vilket land ligger Kilimanjaro, Afrikas högsta berg?",
+      "options": [
+        "Kenya",
+        "Uganda",
+        "Tanzania",
+        "Etiopien"
+      ],
+      "explanation": "Kilimanjaro är en vilande vulkan och jordens högsta fristående berg, som reser sig cirka 4 900 meter över sin bas."
+    }
+  },
+  {
+    "id": "geo-054",
+    "category": "geography",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 171,
+    "reference_num": 300,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/Møllehøj",
+    "en": {
+      "text": "How high is Møllehøj, the highest natural point in Denmark?",
+      "explanation": "Møllehøj is just under 171 m. For decades nearby Ejer Bavnehøj was thought to be the highest because of its tower."
+    },
+    "sv": {
+      "text": "Hur hög är Møllehøj, Danmarks högsta naturliga punkt?",
+      "explanation": "Møllehøj är knappt 171 meter hög. Länge trodde man att grannkullen Ejer Bavnehøj var högst, eftersom den har ett torn."
+    }
+  },
+  {
+    "id": "geo-055",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Aconcagua",
+    "en": {
+      "text": "Aconcagua, the highest mountain outside Asia, is in which country?",
+      "options": [
+        "Argentina",
+        "Chile",
+        "Peru",
+        "Bolivia"
+      ],
+      "explanation": "Aconcagua stands in the Argentine Andes just east of the Chilean border, close to 7,000 m high."
+    },
+    "sv": {
+      "text": "Aconcagua, det högsta berget utanför Asien, ligger i vilket land?",
+      "options": [
+        "Argentina",
+        "Chile",
+        "Peru",
+        "Bolivia"
+      ],
+      "explanation": "Aconcagua står i de argentinska Anderna strax öster om gränsen mot Chile och är nästan 7 000 meter högt."
+    }
+  },
+  {
+    "id": "geo-056",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 3,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Halti",
+    "en": {
+      "text": "The highest point in Finland is not a mountain top but a spot on a slope, because the summit itself lies in Norway.",
+      "explanation": "True. Halti's peak is in Norway, so Finland's high point is about 1,324 m on its flank. A 2015 campaign to have Norway give Finland the summit came to nothing."
+    },
+    "sv": {
+      "text": "Finlands högsta punkt är ingen bergstopp utan en plats på en sluttning, eftersom själva toppen ligger i Norge.",
+      "explanation": "Sant. Haltis topp ligger i Norge, så Finlands högsta punkt ligger på cirka 1 324 meter på bergets sida. En kampanj för att Norge skulle skänka toppen till Finland blev aldrig av."
+    }
+  },
+  {
+    "id": "geo-057",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Sargasso_Sea",
+    "en": {
+      "text": "The Sargasso Sea is the only named sea with no land boundaries. In which ocean is it?",
+      "options": [
+        "Pacific",
+        "Atlantic",
+        "Indian",
+        "Southern"
+      ],
+      "explanation": "It is bounded only by ocean currents. European and American eels travel thousands of kilometres to spawn there."
+    },
+    "sv": {
+      "text": "Sargassohavet är det enda namngivna hav som saknar landgränser. I vilket ocean ligger det?",
+      "options": [
+        "Stilla havet",
+        "Atlanten",
+        "Indiska oceanen",
+        "Södra ishavet"
+      ],
+      "explanation": "Det avgränsas enbart av havsströmmar. Europeiska och amerikanska ålar vandrar tusentals kilometer dit för att leka."
+    }
+  },
+  {
+    "id": "geo-058",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 3,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Tonle_Sap",
+    "en": {
+      "text": "In Cambodia, the Tonle Sap river reverses its direction of flow twice a year.",
+      "explanation": "True. In the rainy season the swollen Mekong pushes water up the Tonle Sap into a huge lake; in the dry season the flow turns back towards the Mekong."
+    },
+    "sv": {
+      "text": "I Kambodja byter floden Tonle Sap riktning två gånger om året.",
+      "explanation": "Sant. Under regnperioden pressar den svällda Mekong upp vatten genom Tonle Sap till en stor sjö; under torrperioden vänder flödet tillbaka mot Mekong."
+    }
+  },
+  {
+    "id": "geo-059",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Pole_of_inaccessibility",
+    "en": {
+      "text": "Point Nemo, the spot in the ocean farthest from any land, lies in which ocean?",
+      "options": [
+        "Indian",
+        "Pacific",
+        "Atlantic",
+        "Southern"
+      ],
+      "explanation": "Point Nemo lies in the South Pacific, about 2,688 km from the nearest islands. Astronauts passing overhead are often the closest humans."
+    },
+    "sv": {
+      "text": "Point Nemo, den plats i havet som ligger längst från land, finns i vilken ocean?",
+      "options": [
+        "Indiska oceanen",
+        "Stilla havet",
+        "Atlanten",
+        "Södra ishavet"
+      ],
+      "explanation": "Point Nemo ligger i södra Stilla havet, cirka 2 688 km från närmaste ö. Astronauter som passerar ovanför är ofta de människor som är närmast."
+    }
+  },
+  {
+    "id": "geo-060",
+    "category": "geography",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 82,
+    "reference_num": 50,
+    "unit": "km",
+    "source_url": "https://en.wikipedia.org/wiki/Bering_Strait",
+    "en": {
+      "text": "How wide is the Bering Strait between Asia and North America at its narrowest?",
+      "explanation": "The strait is about 82 km wide. During ice ages it was dry land, a bridge that the first people in the Americas probably crossed."
+    },
+    "sv": {
+      "text": "Hur brett är Berings sund mellan Asien och Nordamerika där det är som smalast?",
+      "explanation": "Sundet är cirka 82 km brett. Under istiderna var det torrt land, en bro som de första människorna i Amerika troligen gick över."
+    }
+  },
+  {
+    "id": "geo-061",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Mawsynram",
+    "en": {
+      "text": "Mawsynram, often described as the wettest place on Earth, is in which country?",
+      "options": [
+        "Indonesia",
+        "Colombia",
+        "India",
+        "Myanmar"
+      ],
+      "explanation": "This village in the Indian state of Meghalaya gets close to 12 metres of rain a year on average, most of it during the monsoon."
+    },
+    "sv": {
+      "text": "Mawsynram, som ofta kallas jordens blötaste plats, ligger i vilket land?",
+      "options": [
+        "Indonesien",
+        "Colombia",
+        "Indien",
+        "Myanmar"
+      ],
+      "explanation": "Byn i den indiska delstaten Meghalaya får i genomsnitt nära 12 meter regn per år, det mesta under monsunen."
+    }
+  },
+  {
+    "id": "geo-062",
+    "category": "geography",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 1630,
+    "unit": "km",
+    "scale": "linear",
+    "min": 300,
+    "max": 3000,
+    "source_url": "https://en.wikipedia.org/wiki/Norway–Sweden_border",
+    "en": {
+      "text": "How long is the land border between Norway and Sweden?",
+      "explanation": "1,630 km, the longest border for both countries. It is also an external border of the EU, since Norway is not a member."
+    },
+    "sv": {
+      "text": "Hur lång är landgränsen mellan Norge och Sverige?",
+      "explanation": "1 630 km, den längsta gränsen för båda länderna. Den är också en yttre EU-gräns, eftersom Norge inte är medlem."
+    }
+  },
+  {
+    "id": "geo-063",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Bangkok",
+    "en": {
+      "text": "Which capital city's full ceremonial name is listed by Guinness as the world's longest place name, at 168 letters?",
+      "options": [
+        "Bangkok",
+        "Kathmandu",
+        "Colombo",
+        "Kuala Lumpur"
+      ],
+      "explanation": "Thais usually shorten it to Krung Thep, 'city of angels'. The name 'Bangkok' is mostly used by foreigners."
+    },
+    "sv": {
+      "text": "Vilken huvudstads fullständiga ceremoniella namn listas av Guinness som världens längsta ortnamn, med 168 bokstäver?",
+      "options": [
+        "Bangkok",
+        "Katmandu",
+        "Colombo",
+        "Kuala Lumpur"
+      ],
+      "explanation": "Thailändare förkortar det oftast till Krung Thep, ”änglarnas stad”. Namnet Bangkok används främst av utlänningar."
+    }
+  },
+  {
+    "id": "geo-064",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Time_in_China",
+    "en": {
+      "text": "China uses five official time zones.",
+      "explanation": "False. All of China runs on Beijing Time, UTC+8, even though the country spans five geographical time zones. In Xinjiang in the far west, shops often open at 10:00 Beijing Time to match local daylight."
+    },
+    "sv": {
+      "text": "Kina använder fem officiella tidszoner.",
+      "explanation": "Falskt. Hela Kina följer Pekingtid, UTC+8, trots att landet spänner över fem geografiska tidszoner. I Xinjiang långt västerut öppnar butiker ofta först klockan 10 Pekingtid."
+    }
+  },
+  {
+    "id": "geo-066",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+    "en": {
+      "text": "All of Earth's land area combined is larger than the Pacific Ocean.",
+      "explanation": "False. The Pacific alone is larger than all the land put together. It covers about a third of the planet's surface."
+    },
+    "sv": {
+      "text": "Jordens samlade landyta är större än Stilla havet.",
+      "explanation": "Falskt. Stilla havet ensamt är större än all landyta tillsammans. Det täcker ungefär en tredjedel av jordens yta."
+    }
+  },
+  {
+    "id": "geo-067",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Argentina",
+    "en": {
+      "text": "Which country's name comes from the Latin word for silver?",
+      "options": [
+        "Uruguay",
+        "Peru",
+        "Argentina",
+        "Bolivia"
+      ],
+      "explanation": "Early Spanish explorers heard of silver in the Río de la Plata region. 'Plata' is also Spanish for silver."
+    },
+    "sv": {
+      "text": "Vilket lands namn kommer från det latinska ordet för silver?",
+      "options": [
+        "Uruguay",
+        "Peru",
+        "Argentina",
+        "Bolivia"
+      ],
+      "explanation": "Tidiga spanska upptäcktsresande hörde talas om silver kring Río de la Plata. ”Plata” betyder också silver på spanska."
+    }
+  },
+  {
+    "id": "geo-068",
+    "category": "geography",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 187888,
+    "unit": "count",
+    "scale": "log",
+    "min": 1000,
+    "max": 5000000,
+    "source_url": "https://en.wikipedia.org/wiki/List_of_lakes_of_Finland",
+    "en": {
+      "text": "How many lakes larger than 500 m² does Finland have?",
+      "explanation": "187,888. About 5,600 of them are larger than 10 hectares."
+    },
+    "sv": {
+      "text": "Hur många sjöar större än 500 m² har Finland?",
+      "explanation": "187 888. Ungefär 5 600 av dem är större än 10 hektar."
+    }
+  },
+  {
+    "id": "geo-069",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Venezuela",
+    "en": {
+      "text": "Which country's name means 'little Venice'?",
+      "options": [
+        "Venezuela",
+        "Slovenia",
+        "Honduras",
+        "Ecuador"
+      ],
+      "explanation": "Houses on stilts in Lake Maracaibo reminded Amerigo Vespucci of Venice, so he called the area Veneziola."
+    },
+    "sv": {
+      "text": "Vilket lands namn betyder ”lilla Venedig”?",
+      "options": [
+        "Venezuela",
+        "Slovenien",
+        "Honduras",
+        "Ecuador"
+      ],
+      "explanation": "Hus på pålar i Maracaibosjön påminde Amerigo Vespucci om Venedig, så han kallade området Veneziola."
+    }
+  },
+  {
+    "id": "geo-070",
+    "category": "geography",
+    "type": "ballpark",
+    "difficulty": 1,
+    "answer_num": 8849,
+    "unit": "m",
+    "scale": "linear",
+    "min": 6000,
+    "max": 11000,
+    "source_url": "https://en.wikipedia.org/wiki/Mount_Everest",
+    "en": {
+      "text": "How high is Mount Everest, according to the joint Chinese–Nepalese survey of 2020?",
+      "explanation": "The 2020 survey gave 8,848.86 m. Everest is named after Sir George Everest, a British Surveyor General of India."
+    },
+    "sv": {
+      "text": "Hur högt är Mount Everest enligt den gemensamma kinesisk-nepalesiska mätningen 2020?",
+      "explanation": "Mätningen 2020 gav 8 848,86 meter. Berget är uppkallat efter Sir George Everest, en brittisk chef för lantmäteriet i Indien."
+    }
+  },
+  {
+    "id": "geo-071",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Øresund",
+    "en": {
+      "text": "The Øresund strait is at its narrowest, about 4 km, between which two cities?",
+      "options": [
+        "Malmö and Copenhagen",
+        "Helsingborg and Helsingør",
+        "Landskrona and Copenhagen",
+        "Trelleborg and Rødby"
+      ],
+      "explanation": "The famous bridge crosses farther south between Malmö and Copenhagen. Up north, Hamlet's castle Kronborg in Helsingør faces Sweden across the narrows."
+    },
+    "sv": {
+      "text": "Var är Öresund smalast, ungefär 4 km?",
+      "options": [
+        "Mellan Malmö och Köpenhamn",
+        "Mellan Helsingborg och Helsingör",
+        "Mellan Landskrona och Köpenhamn",
+        "Mellan Trelleborg och Rødby"
+      ],
+      "explanation": "Den kända bron går längre söderut mellan Malmö och Köpenhamn. I norr blickar Kronborgs slott i Helsingör ut över sundet mot Sverige."
+    }
+  },
+  {
+    "id": "geo-072",
+    "category": "geography",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 10935,
+    "unit": "m",
+    "scale": "linear",
+    "min": 5000,
+    "max": 16000,
+    "source_url": "https://en.wikipedia.org/wiki/Challenger_Deep",
+    "en": {
+      "text": "How deep is the Challenger Deep in the Mariana Trench, the deepest known point in the ocean?",
+      "explanation": "Estimates cluster around 10,935 m. Mount Everest placed there would still have more than 2 km of water above it."
+    },
+    "sv": {
+      "text": "Hur djupt är Challengerdjupet i Marianergraven, den djupaste kända punkten i havet?",
+      "explanation": "Uppskattningarna landar kring 10 935 meter. Om Mount Everest placerades där skulle det fortfarande finnas mer än 2 km vatten ovanför toppen."
+    }
+  },
+  {
+    "id": "geo-073",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Canada",
+    "en": {
+      "text": "Which country has the longest coastline in the world?",
+      "options": [
+        "Russia",
+        "Indonesia",
+        "Canada",
+        "Norway"
+      ],
+      "explanation": "Canada faces three oceans, the Atlantic, the Pacific and the Arctic, and its vast Arctic Archipelago adds a huge amount of shoreline."
+    },
+    "sv": {
+      "text": "Vilket land har världens längsta kustlinje?",
+      "options": [
+        "Ryssland",
+        "Indonesien",
+        "Kanada",
+        "Norge"
+      ],
+      "explanation": "Kanada har kust mot tre oceaner, Atlanten, Stilla havet och Norra ishavet, och den arktiska övärlden lägger till väldiga sträckor strand."
+    }
+  },
+  {
+    "id": "geo-074",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 3,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Brazil–France_border",
+    "en": {
+      "text": "France's longest land border is with Brazil.",
+      "explanation": "True. The border between French Guiana and Brazil is about 730 km, longer than France's border with Spain."
+    },
+    "sv": {
+      "text": "Frankrikes längsta landgräns är den mot Brasilien.",
+      "explanation": "Sant. Gränsen mellan Franska Guyana och Brasilien är cirka 730 km lång, längre än Frankrikes gräns mot Spanien."
+    }
+  },
+  {
+    "id": "geo-075",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Mongolia",
+    "en": {
+      "text": "Which sovereign country is the most sparsely populated in the world?",
+      "options": [
+        "Mongolia",
+        "Australia",
+        "Canada",
+        "Iceland"
+      ],
+      "explanation": "Mongolia has about 3.5 million people, and roughly half of them live in the capital, Ulaanbaatar."
+    },
+    "sv": {
+      "text": "Vilket självständigt land är världens mest glesbefolkade?",
+      "options": [
+        "Mongoliet",
+        "Australien",
+        "Kanada",
+        "Island"
+      ],
+      "explanation": "Mongoliet har cirka 3,5 miljoner invånare, och ungefär hälften av dem bor i huvudstaden Ulan Bator."
+    }
+  },
+  {
+    "id": "geo-076",
+    "category": "geography",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 2166086,
+    "unit": "km2",
+    "scale": "log",
+    "min": 100000,
+    "max": 20000000,
+    "source_url": "https://en.wikipedia.org/wiki/Greenland",
+    "en": {
+      "text": "What is the area of Greenland, the world's largest island?",
+      "explanation": "About 2.17 million km², roughly five times the size of Sweden. Most of it is covered by ice."
+    },
+    "sv": {
+      "text": "Hur stor är Grönland, världens största ö?",
+      "explanation": "Omkring 2,17 miljoner km², ungefär fem gånger så stort som Sverige. Det mesta täcks av is."
+    }
+  },
+  {
+    "id": "geo-077",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Lake_Victoria",
+    "en": {
+      "text": "Which river flows out of Lake Victoria, Africa's largest lake?",
+      "options": [
+        "Congo",
+        "Zambezi",
+        "Niger",
+        "White Nile"
+      ],
+      "explanation": "The White Nile leaves the lake in Uganda and later meets the Blue Nile at Khartoum in Sudan."
+    },
+    "sv": {
+      "text": "Vilken flod rinner ut ur Victoriasjön, Afrikas största sjö?",
+      "options": [
+        "Kongofloden",
+        "Zambezi",
+        "Niger",
+        "Vita Nilen"
+      ],
+      "explanation": "Vita Nilen lämnar sjön i Uganda och möter senare Blå Nilen i Khartoum i Sudan."
+    }
+  },
+  {
+    "id": "geo-078",
+    "category": "geography",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 3776,
+    "reference_num": 3000,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/Mount_Fuji",
+    "en": {
+      "text": "How high is Mount Fuji, Japan's highest mountain?",
+      "explanation": "Fuji reaches 3,776 m. It is an active volcano that last erupted in 1707."
+    },
+    "sv": {
+      "text": "Hur högt är Fuji, Japans högsta berg?",
+      "explanation": "Fuji når 3 776 meter. Det är en aktiv vulkan som senast hade utbrott 1707."
+    }
+  },
+  {
+    "id": "geo-079",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/K2",
+    "en": {
+      "text": "K2, the world's second-highest mountain, belongs to which mountain range?",
+      "options": [
+        "Himalayas",
+        "Karakoram",
+        "Hindu Kush",
+        "Pamir"
+      ],
+      "explanation": "K2 sits on the border between Pakistan and China. Its name comes from a survey label: peak 2 in the Karakoram."
+    },
+    "sv": {
+      "text": "Till vilken bergskedja hör K2, världens näst högsta berg?",
+      "options": [
+        "Himalaya",
+        "Karakorum",
+        "Hindukush",
+        "Pamir"
+      ],
+      "explanation": "K2 ligger på gränsen mellan Pakistan och Kina. Namnet kommer från en lantmäteribeteckning: topp nummer 2 i Karakorum."
+    }
+  },
+  {
+    "id": "geo-080",
+    "category": "geography",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 205,
+    "reference_num": 120,
+    "unit": "km",
+    "source_url": "https://en.wikipedia.org/wiki/Sognefjord",
+    "en": {
+      "text": "How long is the Sognefjord, Norway's longest fjord?",
+      "explanation": "The 'King of the Fjords' reaches 205 km inland and is about 1,300 m deep at its deepest."
+    },
+    "sv": {
+      "text": "Hur lång är Sognefjorden, Norges längsta fjord?",
+      "explanation": "”Fjordarnas kung” sträcker sig 205 km inåt land och är som djupast cirka 1 300 meter."
+    }
+  },
+  {
+    "id": "geo-081",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/New_Guinea",
+    "en": {
+      "text": "Greenland is the world's largest island. Which is the second largest?",
+      "options": [
+        "Borneo",
+        "New Guinea",
+        "Madagascar",
+        "Baffin Island"
+      ],
+      "explanation": "New Guinea covers about 786,000 km² and is split between Indonesia and Papua New Guinea. Borneo comes third."
+    },
+    "sv": {
+      "text": "Grönland är världens största ö. Vilken är näst störst?",
+      "options": [
+        "Borneo",
+        "Nya Guinea",
+        "Madagaskar",
+        "Baffinön"
+      ],
+      "explanation": "Nya Guinea är cirka 786 000 km² och delas mellan Indonesien och Papua Nya Guinea. Borneo kommer på tredje plats."
+    }
+  },
+  {
+    "id": "geo-082",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Vänern",
+    "en": {
+      "text": "Sweden's Vänern is the largest lake in Europe.",
+      "explanation": "False. Vänern is the largest lake in the EU, but Russia's Ladoga and Onega are bigger, making Vänern third in Europe."
+    },
+    "sv": {
+      "text": "Vänern är Europas största sjö.",
+      "explanation": "Falskt. Vänern är EU:s största sjö, men ryska Ladoga och Onega är större, så Vänern kommer trea i Europa."
+    }
+  },
+  {
+    "id": "geo-083",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Volga",
+    "en": {
+      "text": "Europe's longest river, the Volga, ends in which body of water?",
+      "options": [
+        "Black Sea",
+        "Baltic Sea",
+        "Caspian Sea",
+        "White Sea"
+      ],
+      "explanation": "The Volga flows entirely within Russia and empties into the Caspian Sea near Astrakhan, so its water never reaches the ocean."
+    },
+    "sv": {
+      "text": "Volga är Europas längsta flod. Var mynnar den?",
+      "options": [
+        "Svarta havet",
+        "Östersjön",
+        "Kaspiska havet",
+        "Vita havet"
+      ],
+      "explanation": "Volga rinner helt inom Ryssland och mynnar i Kaspiska havet vid Astrachan, så vattnet når aldrig världshaven."
+    }
+  },
+  {
+    "id": "geo-084",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 3,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Pheasant_Island",
+    "en": {
+      "text": "There is a river island whose control switches between France and Spain every six months.",
+      "explanation": "True. Pheasant Island in the Bidasoa river is a condominium set up by the 1659 Treaty of the Pyrenees. Nobody lives there."
+    },
+    "sv": {
+      "text": "Det finns en flodö som växlar mellan att styras av Frankrike och Spanien var sjätte månad.",
+      "explanation": "Sant. Fasanön i floden Bidasoa är ett kondominat som inrättades genom Pyreneiska freden 1659. Ingen bor där."
+    }
+  },
+  {
+    "id": "geo-085",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Bouvet_Island",
+    "en": {
+      "text": "Bouvet Island in the South Atlantic is often called the most remote island on Earth. Which country owns it?",
+      "options": [
+        "United Kingdom",
+        "Argentina",
+        "South Africa",
+        "Norway"
+      ],
+      "explanation": "The uninhabited volcanic island is about 93% covered by glacier and has been a Norwegian dependency since 1930."
+    },
+    "sv": {
+      "text": "Bouvetön i södra Atlanten kallas ofta jordens mest avlägsna ö. Vilket land äger den?",
+      "options": [
+        "Storbritannien",
+        "Argentina",
+        "Sydafrika",
+        "Norge"
+      ],
+      "explanation": "Den obebodda vulkanön är till cirka 93 procent täckt av glaciär och har varit norskt biland sedan 1930."
+    }
+  },
+  {
+    "id": "geo-086",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Congo_River",
+    "en": {
+      "text": "The Congo is the deepest river in the world, with measured depths of around 220 m.",
+      "explanation": "True. It is also huge by volume: only the Amazon and the Ganges–Brahmaputra carry more water."
+    },
+    "sv": {
+      "text": "Kongofloden är världens djupaste flod, med uppmätta djup på omkring 220 meter.",
+      "explanation": "Sant. Den är också enorm till vattenmängden: bara Amazonfloden och Ganges–Brahmaputra för mer vatten."
+    }
+  },
+  {
+    "id": "geo-087",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Ceuta",
+    "en": {
+      "text": "Ceuta and Melilla are two cities on the North African coast. Which European country do they belong to?",
+      "options": [
+        "Portugal",
+        "Spain",
+        "France",
+        "Italy"
+      ],
+      "explanation": "Both are Spanish autonomous cities with fortified land borders against Morocco."
+    },
+    "sv": {
+      "text": "Ceuta och Melilla är två städer på Nordafrikas kust. Vilket europeiskt land tillhör de?",
+      "options": [
+        "Portugal",
+        "Spanien",
+        "Frankrike",
+        "Italien"
+      ],
+      "explanation": "Båda är spanska autonoma städer med befästa landgränser mot Marocko."
+    }
+  },
+  {
+    "id": "geo-088",
+    "category": "geography",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 3812,
+    "reference_num": 3000,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/Lake_Titicaca",
+    "en": {
+      "text": "At what altitude does the surface of Lake Titicaca, on the border of Peru and Bolivia, lie?",
+      "explanation": "Titicaca lies at 3,812 m and is often called the highest navigable lake in the world."
+    },
+    "sv": {
+      "text": "På vilken höjd ligger Titicacasjöns yta, på gränsen mellan Peru och Bolivia?",
+      "explanation": "Titicacasjön ligger på 3 812 meter och kallas ofta världens högst belägna farbara sjö."
+    }
+  },
+  {
+    "id": "geo-089",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Mount_Ararat",
+    "en": {
+      "text": "Mount Ararat is the national symbol of Armenia, but which country is it in?",
+      "options": [
+        "Armenia",
+        "Iran",
+        "Turkey",
+        "Azerbaijan"
+      ],
+      "explanation": "Ararat is Turkey's highest mountain, yet it towers over the Armenian capital Yerevan and appears on Armenia's coat of arms."
+    },
+    "sv": {
+      "text": "Berget Ararat är Armeniens nationalsymbol, men i vilket land ligger det?",
+      "options": [
+        "Armenien",
+        "Iran",
+        "Turkiet",
+        "Azerbajdzjan"
+      ],
+      "explanation": "Ararat är Turkiets högsta berg, men det tornar upp sig över Armeniens huvudstad Jerevan och finns med i Armeniens statsvapen."
+    }
+  },
+  {
+    "id": "geo-090",
+    "category": "geography",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 17098246,
+    "unit": "km2",
+    "scale": "log",
+    "min": 1000000,
+    "max": 100000000,
+    "source_url": "https://en.wikipedia.org/wiki/Russia",
+    "en": {
+      "text": "What is the area of Russia, the largest country in the world?",
+      "explanation": "About 17.1 million km², more than one-ninth of all land on Earth."
+    },
+    "sv": {
+      "text": "Hur stor yta har Ryssland, världens största land?",
+      "explanation": "Omkring 17,1 miljoner km², mer än en niondel av all landyta på jorden."
+    }
+  },
+  {
+    "id": "geo-091",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Stockholm",
+    "en": {
+      "text": "Stockholm is spread over 14 islands where the Baltic Sea meets which lake?",
+      "options": [
+        "Mälaren",
+        "Vänern",
+        "Vättern",
+        "Hjälmaren"
+      ],
+      "explanation": "The old town, Gamla stan, sits on one of those islands right at the outflow from Mälaren."
+    },
+    "sv": {
+      "text": "Stockholm breder ut sig över 14 öar där Östersjön möter vilken sjö?",
+      "options": [
+        "Mälaren",
+        "Vänern",
+        "Vättern",
+        "Hjälmaren"
+      ],
+      "explanation": "Gamla stan ligger på en av öarna, precis där Mälaren rinner ut."
+    }
+  },
+  {
+    "id": "geo-092",
+    "category": "geography",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 1400,
+    "reference_num": 800,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/Lesotho",
+    "en": {
+      "text": "Lesotho has the highest lowest point of any country. How high above sea level is that lowest point?",
+      "explanation": "Lesotho's lowest point is about 1,400 m, and it is the only country lying entirely above 1,000 m."
+    },
+    "sv": {
+      "text": "Lesotho har den högst belägna lägsta punkten av alla länder. Hur högt över havet ligger den?",
+      "explanation": "Lesothos lägsta punkt ligger cirka 1 400 meter över havet, och det är det enda land som helt ligger över 1 000 meter."
+    }
+  },
+  {
+    "id": "geo-093",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Okavango_Delta",
+    "en": {
+      "text": "Where does the water of the Okavango River end up?",
+      "options": [
+        "It spreads out and evaporates in the Kalahari",
+        "In the Atlantic Ocean",
+        "In the Indian Ocean",
+        "In Lake Malawi"
+      ],
+      "explanation": "The Okavango Delta in Botswana is one of the few large inland deltas that never reaches a sea. Its floodwater soaks away or evaporates."
+    },
+    "sv": {
+      "text": "Var tar vattnet i floden Okavango vägen?",
+      "options": [
+        "Det breder ut sig och avdunstar i Kalahari",
+        "I Atlanten",
+        "I Indiska oceanen",
+        "I Malawisjön"
+      ],
+      "explanation": "Okavangodeltat i Botswana är ett av få stora inlandsdeltan som aldrig når havet. Vattnet sjunker undan eller avdunstar."
+    }
+  },
+  {
+    "id": "geo-094",
+    "category": "geography",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 1642,
+    "reference_num": 1200,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/Lake_Baikal",
+    "en": {
+      "text": "How deep is Lake Baikal at its deepest point?",
+      "explanation": "Baikal reaches 1,642 m, making it the deepest lake on Earth. Its bottom lies more than 1,100 m below sea level."
+    },
+    "sv": {
+      "text": "Hur djup är Bajkalsjön där den är som djupast?",
+      "explanation": "Bajkalsjön når 1 642 meter och är jordens djupaste sjö. Botten ligger mer än 1 100 meter under havsytan."
+    }
+  },
+  {
+    "id": "geo-095",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Lake_Tanganyika",
+    "en": {
+      "text": "Which is the longest freshwater lake in the world?",
+      "options": [
+        "Lake Baikal",
+        "Lake Tanganyika",
+        "Lake Malawi",
+        "Lake Superior"
+      ],
+      "explanation": "Lake Tanganyika stretches about 670 km through four countries. It is also the second deepest lake, after Baikal."
+    },
+    "sv": {
+      "text": "Vilken är världens längsta sötvattensjö?",
+      "options": [
+        "Bajkalsjön",
+        "Tanganyikasjön",
+        "Malawisjön",
+        "Övre sjön"
+      ],
+      "explanation": "Tanganyikasjön sträcker sig cirka 670 km genom fyra länder. Den är också världens näst djupaste sjö, efter Bajkal."
+    }
+  },
+  {
+    "id": "geo-096",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Diomede_Islands",
+    "en": {
+      "text": "At their closest points, Russia and the United States are less than 5 km apart.",
+      "explanation": "True. Russia's Big Diomede and the US's Little Diomede in the Bering Strait are about 3.8 km apart, but the date line between them puts them almost a day apart."
+    },
+    "sv": {
+      "text": "Där de är som närmast skiljer mindre än 5 km Ryssland och USA åt.",
+      "explanation": "Sant. Ryska Stora Diomede och amerikanska Lilla Diomede i Berings sund ligger cirka 3,8 km från varandra, men datumgränsen mellan dem gör att de skiljer nästan ett dygn."
+    }
+  },
+  {
+    "id": "geo-097",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Borneo",
+    "en": {
+      "text": "Which island is divided between three countries?",
+      "options": [
+        "Timor",
+        "New Guinea",
+        "Sumatra",
+        "Borneo"
+      ],
+      "explanation": "Borneo is shared by Indonesia, Malaysia and the small sultanate of Brunei."
+    },
+    "sv": {
+      "text": "Vilken ö är uppdelad mellan tre länder?",
+      "options": [
+        "Timor",
+        "Nya Guinea",
+        "Sumatra",
+        "Borneo"
+      ],
+      "explanation": "Borneo delas av Indonesien, Malaysia och det lilla sultanatet Brunei."
+    }
+  },
+  {
+    "id": "geo-098",
+    "category": "geography",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": -52.6,
+    "reference_num": -45,
+    "unit": "celsius",
+    "source_url": "https://en.wikipedia.org/wiki/Vuoggatjålme",
+    "en": {
+      "text": "What is Sweden's lowest officially recorded temperature, measured at Vuoggatjålme on 2 February 1966?",
+      "explanation": "−52.6 °C, measured by SMHI in Lapland. It is also the record for Europe outside Russia."
+    },
+    "sv": {
+      "text": "Vilket är Sveriges lägsta officiellt uppmätta temperatur, från Vuoggatjålme den 2 februari 1966?",
+      "explanation": "−52,6 °C, uppmätt av SMHI i Lappland. Det är också rekord för Europa utanför Ryssland."
+    }
+  },
+  {
+    "id": "geo-099",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/The_Gambia",
+    "en": {
+      "text": "The Gambia is surrounded on all sides but its coast by which country?",
+      "options": [
+        "Senegal",
+        "Guinea",
+        "Mali",
+        "Mauritania"
+      ],
+      "explanation": "The Gambia is a thin strip of land along the Gambia River and is mainland Africa's smallest country."
+    },
+    "sv": {
+      "text": "Gambia omges på alla sidor utom kusten av vilket land?",
+      "options": [
+        "Senegal",
+        "Guinea",
+        "Mali",
+        "Mauretanien"
+      ],
+      "explanation": "Gambia är en smal remsa land längs Gambiafloden och det minsta landet på Afrikas fastland."
+    }
+  },
+  {
+    "id": "geo-100",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Three-Country_Cairn",
+    "en": {
+      "text": "The point where Sweden, Norway and Finland meet is marked by a concrete cairn standing in a lake.",
+      "explanation": "True. The cairn stands about 10 m from the shore of a small lake called Koltajaure in Swedish. In winter you can walk around three countries on the ice in seconds."
+    },
+    "sv": {
+      "text": "Punkten där Sverige, Norge och Finland möts markeras av ett betongröse som står ute i en sjö.",
+      "explanation": "Sant. Treriksröset står ungefär 10 meter ut i sjön Koltajaure. På vintern kan man gå runt tre länder på isen på några sekunder."
+    }
+  },
+  {
+    "id": "geo-101",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Wellington",
+    "en": {
+      "text": "Which is the southernmost capital of a sovereign country?",
+      "options": [
+        "Canberra",
+        "Wellington",
+        "Buenos Aires",
+        "Montevideo"
+      ],
+      "explanation": "Wellington lies at about 41° S on the southern tip of New Zealand's North Island and is famous for its strong winds."
+    },
+    "sv": {
+      "text": "Vilken är den sydligaste huvudstaden i en självständig stat?",
+      "options": [
+        "Canberra",
+        "Wellington",
+        "Buenos Aires",
+        "Montevideo"
+      ],
+      "explanation": "Wellington ligger på cirka 41° sydlig bredd längst söderut på Nya Zeelands nordö och är känt för sina hårda vindar."
+    }
+  },
+  {
+    "id": "geo-102",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 3,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Märket",
+    "en": {
+      "text": "The border between Sweden and Finland crosses a tiny Baltic islet in a twisting S shape, drawn so that a lighthouse ended up in Finland without either country losing land.",
+      "explanation": "True. Märket was split down the middle in 1809, but in 1885 Finland built a lighthouse on the Swedish half. The 1985 redrawing moved the lighthouse into Finland with no net transfer of land."
+    },
+    "sv": {
+      "text": "Gränsen mellan Sverige och Finland går i en slingrande S-form över ett litet skär i Östersjön, dragen så att en fyr hamnade i Finland utan att något land förlorade mark.",
+      "explanation": "Sant. Märket delades mitt itu 1809, men 1885 byggde Finland en fyr på den svenska halvan. När gränsen drogs om 1985 hamnade fyren i Finland utan att någon mark bytte ägare netto."
+    }
+  },
+  {
+    "id": "geo-103",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Ulaanbaatar",
+    "en": {
+      "text": "Which is the coldest capital city in the world, measured by yearly average temperature?",
+      "options": [
+        "Moscow",
+        "Reykjavík",
+        "Ulaanbaatar",
+        "Astana"
+      ],
+      "explanation": "Ulaanbaatar sits about 1,350 m above sea level on the Mongolian Plateau, far from any ocean that could soften its winters."
+    },
+    "sv": {
+      "text": "Vilken är världens kallaste huvudstad mätt i årsmedeltemperatur?",
+      "options": [
+        "Moskva",
+        "Reykjavik",
+        "Ulan Bator",
+        "Astana"
+      ],
+      "explanation": "Ulan Bator ligger cirka 1 350 meter över havet på Mongoliska platån, långt från något hav som kunde mildra vintrarna."
+    }
+  },
+  {
+    "id": "geo-104",
+    "category": "geography",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": -89.2,
+    "unit": "celsius",
+    "scale": "linear",
+    "min": -120,
+    "max": -40,
+    "source_url": "https://en.wikipedia.org/wiki/Vostok_Station",
+    "en": {
+      "text": "What temperature was measured at Russia's Vostok Station in Antarctica on 21 July 1983, the lowest reliably recorded on Earth?",
+      "explanation": "−89.2 °C. Vostok lies about 3,500 m up on the Antarctic ice sheet, which adds to the cold."
+    },
+    "sv": {
+      "text": "Vilken temperatur uppmättes vid den ryska stationen Vostok i Antarktis den 21 juli 1983, den lägsta som säkert uppmätts på jorden?",
+      "explanation": "−89,2 °C. Vostok ligger cirka 3 500 meter upp på Antarktis inlandsis, vilket bidrar till kylan."
+    }
+  },
+  {
+    "id": "geo-105",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Tokyo",
+    "en": {
+      "text": "Which capital city's name means 'Eastern Capital'?",
+      "options": [
+        "Beijing",
+        "Tokyo",
+        "Nanjing",
+        "Seoul"
+      ],
+      "explanation": "Edo was renamed Tokyo when the imperial capital moved there from Kyoto. Beijing, by contrast, means 'Northern Capital'."
+    },
+    "sv": {
+      "text": "Vilken huvudstads namn betyder ”östra huvudstaden”?",
+      "options": [
+        "Peking",
+        "Tokyo",
+        "Nanjing",
+        "Seoul"
+      ],
+      "explanation": "Edo fick namnet Tokyo när kejsarens huvudstad flyttades dit från Kyoto. Peking betyder i stället ”norra huvudstaden”."
+    }
+  },
+  {
+    "id": "geo-106",
+    "category": "geography",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 56.7,
+    "reference_num": 60,
+    "unit": "celsius",
+    "source_url": "https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth",
+    "en": {
+      "text": "What temperature was recorded in Death Valley on 10 July 1913, still the official world record for heat?",
+      "explanation": "The reading of 56.7 °C at Furnace Creek has been questioned by some experts, but it remains the official record."
+    },
+    "sv": {
+      "text": "Vilken temperatur uppmättes i Death Valley den 10 juli 1913, fortfarande det officiella världsrekordet för värme?",
+      "explanation": "Mätningen på 56,7 °C vid Furnace Creek har ifrågasatts av vissa experter, men den gäller fortfarande som officiellt rekord."
+    }
+  },
+  {
+    "id": "geo-107",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Danube",
+    "en": {
+      "text": "Which of these capital cities lies on the Danube?",
+      "options": [
+        "Prague",
+        "Warsaw",
+        "Bratislava",
+        "Ljubljana"
+      ],
+      "explanation": "The Danube passes four capitals: Vienna, Bratislava, Budapest and Belgrade. Prague lies on the Vltava and Warsaw on the Vistula."
+    },
+    "sv": {
+      "text": "Vilken av de här huvudstäderna ligger vid Donau?",
+      "options": [
+        "Prag",
+        "Warszawa",
+        "Bratislava",
+        "Ljubljana"
+      ],
+      "explanation": "Donau passerar fyra huvudstäder: Wien, Bratislava, Budapest och Belgrad. Prag ligger vid Moldau och Warszawa vid Wisła."
+    }
+  },
+  {
+    "id": "geo-108",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Mauna_Kea",
+    "en": {
+      "text": "Measured from its base on the sea floor, Hawaii's Mauna Kea is taller than Mount Everest.",
+      "explanation": "True, by that measure. Only about 4,207 m of Mauna Kea rises above the sea, but its slopes continue far down into the Pacific, so some authorities call it the world's tallest mountain."
+    },
+    "sv": {
+      "text": "Mätt från sin bas på havsbotten är Mauna Kea på Hawaii högre än Mount Everest.",
+      "explanation": "Sant, med det måttet. Bara cirka 4 207 meter av Mauna Kea syns över havet, men sluttningarna fortsätter långt ner i Stilla havet, så vissa räknar det som världens högsta berg."
+    }
+  },
+  {
+    "id": "geo-109",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Istanbul",
+    "en": {
+      "text": "Which major city is split between Europe and Asia?",
+      "options": [
+        "Athens",
+        "Cairo",
+        "Baku",
+        "Istanbul"
+      ],
+      "explanation": "The Bosporus strait runs through Istanbul. About two-thirds of its people live on the European side."
+    },
+    "sv": {
+      "text": "Vilken storstad är delad mellan Europa och Asien?",
+      "options": [
+        "Aten",
+        "Kairo",
+        "Baku",
+        "Istanbul"
+      ],
+      "explanation": "Bosporen rinner rakt genom Istanbul. Ungefär två tredjedelar av invånarna bor på den europeiska sidan."
+    }
+  },
+  {
+    "id": "geo-110",
+    "category": "geography",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Brazil",
+    "en": {
+      "text": "Brazil shares a border with every other country in South America.",
+      "explanation": "False. Brazil borders every South American country except Ecuador and Chile."
+    },
+    "sv": {
+      "text": "Brasilien gränsar till alla andra länder i Sydamerika.",
+      "explanation": "Falskt. Brasilien gränsar till alla Sydamerikas länder utom Ecuador och Chile."
+    }
+  },
+  {
+    "id": "geo-111",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_River",
+    "en": {
+      "text": "Which river carries the most water into the sea?",
+      "options": [
+        "Amazon",
+        "Nile",
+        "Congo",
+        "Mississippi"
+      ],
+      "explanation": "The Amazon discharges more water than the next several largest rivers combined. Its outflow is so strong that the sea stays fresh far offshore."
+    },
+    "sv": {
+      "text": "Vilken flod för ut mest vatten i havet?",
+      "options": [
+        "Amazonfloden",
+        "Nilen",
+        "Kongofloden",
+        "Mississippi"
+      ],
+      "explanation": "Amazonfloden för ut mer vatten än flera av de näst största floderna tillsammans. Utflödet är så kraftigt att havet förblir sött långt ut från kusten."
+    }
+  },
+  {
+    "id": "geo-112",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Time_in_France",
+    "en": {
+      "text": "Counting overseas territories, which country uses the most time zones?",
+      "options": [
+        "France",
+        "Russia",
+        "United States",
+        "Australia"
+      ],
+      "explanation": "Thanks to territories from the Caribbean to the Pacific and Indian Oceans, France spans 12 time zones, or 13 with its Antarctic claim."
+    },
+    "sv": {
+      "text": "Vilket land använder flest tidszoner om man räknar med territorier utomlands?",
+      "options": [
+        "Frankrike",
+        "Ryssland",
+        "USA",
+        "Australien"
+      ],
+      "explanation": "Tack vare territorier från Karibien till Stilla havet och Indiska oceanen spänner Frankrike över 12 tidszoner, 13 med anspråket i Antarktis."
+    }
+  },
+  {
+    "id": "geo-113",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Cape_Horn",
+    "en": {
+      "text": "Cape Horn, the southern tip of South America, belongs to which country?",
+      "options": [
+        "Argentina",
+        "Chile",
+        "Uruguay",
+        "United Kingdom"
+      ],
+      "explanation": "Cape Horn lies on a small Chilean island in the Tierra del Fuego archipelago and was long feared by sailors for its storms."
+    },
+    "sv": {
+      "text": "Kap Horn, Sydamerikas sydspets, tillhör vilket land?",
+      "options": [
+        "Argentina",
+        "Chile",
+        "Uruguay",
+        "Storbritannien"
+      ],
+      "explanation": "Kap Horn ligger på en liten chilensk ö i Eldslandets arkipelag och var länge fruktat av sjöfarare för sina stormar."
+    }
+  },
+  {
+    "id": "geo-114",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Mont_Blanc",
+    "en": {
+      "text": "Mont Blanc, the highest peak in the Alps, lies on the border between France and which country?",
+      "options": [
+        "Italy",
+        "Switzerland",
+        "Austria",
+        "Germany"
+      ],
+      "explanation": "Italians call it Monte Bianco. Its exact height changes by a few metres from year to year as the summit ice cap shifts."
+    },
+    "sv": {
+      "text": "Mont Blanc, Alpernas högsta topp, ligger på gränsen mellan Frankrike och vilket land?",
+      "options": [
+        "Italien",
+        "Schweiz",
+        "Österrike",
+        "Tyskland"
+      ],
+      "explanation": "På italienska heter berget Monte Bianco. Den exakta höjden varierar med några meter från år till år när istäcket på toppen förändras."
+    }
+  },
+  {
+    "id": "geo-115",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Gotland",
+    "en": {
+      "text": "Which is Sweden's largest island?",
+      "options": [
+        "Gotland",
+        "Öland",
+        "Orust",
+        "Hisingen"
+      ],
+      "explanation": "Gotland lies in the middle of the Baltic Sea, about 125 km long. Öland comes second."
+    },
+    "sv": {
+      "text": "Vilken är Sveriges största ö?",
+      "options": [
+        "Gotland",
+        "Öland",
+        "Orust",
+        "Hisingen"
+      ],
+      "explanation": "Gotland ligger mitt i Östersjön och är cirka 125 km långt. Öland kommer på andra plats."
+    }
+  },
+  {
+    "id": "geo-116",
+    "category": "geography",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Ural_Mountains",
+    "en": {
+      "text": "Which mountain range forms much of the conventional boundary between Europe and Asia?",
+      "options": [
+        "Caucasus",
+        "Urals",
+        "Carpathians",
+        "Altai"
+      ],
+      "explanation": "The Urals are among the world's oldest mountain ranges, perhaps 250 to 300 million years old, which is why they are worn down and fairly low."
+    },
+    "sv": {
+      "text": "Vilken bergskedja utgör en stor del av den vedertagna gränsen mellan Europa och Asien?",
+      "options": [
+        "Kaukasus",
+        "Uralbergen",
+        "Karpaterna",
+        "Altaj"
+      ],
+      "explanation": "Uralbergen hör till världens äldsta bergskedjor, kanske 250–300 miljoner år gamla, och är därför nednötta och ganska låga."
+    }
+  }
+]

@@ -1,0 +1,19 @@
+# Built from content/staging/ — rebuild with the commands in content/README.md
+content/questions.sqlite
+content/questions.sqlite.tmp
+content/dist/
+
+# Python
+__pycache__/
+*.pyc
+
+# Work-in-progress question batches
+content/staging/*.part*.json
+
+# OS and editors
+.DS_Store
+.vscode/
+.idea/
+
+# Local Claude settings
+.claude/settings.local.json

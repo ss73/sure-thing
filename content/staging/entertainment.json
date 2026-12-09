@@ -1,0 +1,2590 @@
+[
+  {
+    "id": "ent-001",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/ABBA",
+    "en": {
+      "text": "The name ABBA is made from the first letters of the four members' first names.",
+      "explanation": "Agnetha, Björn, Benny and Anni-Frid. The letters happen to form a palindrome, which suited the mirrored B in the logo."
+    },
+    "sv": {
+      "text": "Namnet ABBA bildas av första bokstaven i de fyra medlemmarnas förnamn.",
+      "explanation": "Agnetha, Björn, Benny och Anni-Frid. Bokstäverna bildar dessutom ett palindrom, vilket passade den spegelvända B:et i logotypen."
+    }
+  },
+  {
+    "id": "ent-002",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Roxette",
+    "en": {
+      "text": "Which of these Roxette songs was a US number one, together with \"Listen to Your Heart\", from the album Look Sharp!?",
+      "options": [
+        "Joyride",
+        "The Look",
+        "It Must Have Been Love",
+        "Dangerous"
+      ],
+      "explanation": "\"The Look\" topped the Billboard Hot 100 in 1989. Look Sharp! produced two US number ones."
+    },
+    "sv": {
+      "text": "Vilken Roxette-låt från albumet Look Sharp! blev etta i USA, liksom \"Listen to Your Heart\"?",
+      "options": [
+        "Joyride",
+        "The Look",
+        "It Must Have Been Love",
+        "Dangerous"
+      ],
+      "explanation": "\"The Look\" toppade Billboard Hot 100 1989. Look Sharp! gav två amerikanska listettor."
+    }
+  },
+  {
+    "id": "ent-003",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Take_On_Me",
+    "en": {
+      "text": "The famous video for a-ha's \"Take On Me\" mixes live action with what?",
+      "options": [
+        "Claymation",
+        "Puppets",
+        "Pencil-sketch animation",
+        "Early computer graphics"
+      ],
+      "explanation": "The rotoscoped sketch sequences were drawn over filmed footage, and the video took about six months to make."
+    },
+    "sv": {
+      "text": "Den berömda videon till a-has \"Take On Me\" blandar spelfilm med vad?",
+      "options": [
+        "Leranimation",
+        "Dockor",
+        "Blyertstecknad animation",
+        "Tidig datorgrafik"
+      ],
+      "explanation": "De tecknade partierna ritades ovanpå filmade scener (rotoskopi), och videon tog ungefär ett halvår att göra."
+    }
+  },
+  {
+    "id": "ent-004",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Max_Martin",
+    "en": {
+      "text": "Swedish songwriter Max Martin wrote Britney Spears' debut single \"...Baby One More Time\".",
+      "explanation": "He wrote and co-produced it in 1998, and soon followed with \"I Want It That Way\" for the Backstreet Boys."
+    },
+    "sv": {
+      "text": "Den svenske låtskrivaren Max Martin skrev Britney Spears debutsingel \"...Baby One More Time\".",
+      "explanation": "Han skrev och samproducerade den 1998 och följde snart upp med \"I Want It That Way\" åt Backstreet Boys."
+    }
+  },
+  {
+    "id": "ent-005",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Avicii",
+    "en": {
+      "text": "What was the real name of the Swedish DJ Avicii?",
+      "options": [
+        "Tim Bergling",
+        "Axel Hedfors",
+        "Robin Carlsson",
+        "Sebastian Ingrosso"
+      ],
+      "explanation": "Tim Bergling was born in Stockholm in 1989. Axel Hedfors is Axwell's real name, and Robin Carlsson is Robyn's."
+    },
+    "sv": {
+      "text": "Vad hette den svenske dj:n Avicii egentligen?",
+      "options": [
+        "Tim Bergling",
+        "Axel Hedfors",
+        "Robin Carlsson",
+        "Sebastian Ingrosso"
+      ],
+      "explanation": "Tim Bergling föddes i Stockholm 1989. Axel Hedfors är Axwells riktiga namn och Robin Carlsson är Robyns."
+    }
+  },
+  {
+    "id": "ent-006",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Celine_Dion",
+    "en": {
+      "text": "Céline Dion won Eurovision in 1988. Which country did she represent?",
+      "options": [
+        "Canada",
+        "Switzerland",
+        "France",
+        "Belgium"
+      ],
+      "explanation": "The Canadian singer won for Switzerland with the French-language song \"Ne partez pas sans moi\"."
+    },
+    "sv": {
+      "text": "Céline Dion vann Eurovision 1988. Vilket land tävlade hon för?",
+      "options": [
+        "Kanada",
+        "Schweiz",
+        "Frankrike",
+        "Belgien"
+      ],
+      "explanation": "Den kanadensiska sångerskan vann för Schweiz med den franskspråkiga låten \"Ne partez pas sans moi\"."
+    }
+  },
+  {
+    "id": "ent-007",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Lordi",
+    "en": {
+      "text": "Which country won Eurovision 2006 with the masked monster rockers Lordi?",
+      "options": [
+        "Finland",
+        "Norway",
+        "Iceland",
+        "Estonia"
+      ],
+      "explanation": "\"Hard Rock Hallelujah\" won in Athens, and Lordi became the first Finnish group ever to win the contest."
+    },
+    "sv": {
+      "text": "Vilket land vann Eurovision 2006 med de maskerade monsterrockarna Lordi?",
+      "options": [
+        "Finland",
+        "Norge",
+        "Island",
+        "Estland"
+      ],
+      "explanation": "\"Hard Rock Hallelujah\" vann i Aten, och Lordi blev den första finska gruppen som vann tävlingen."
+    }
+  },
+  {
+    "id": "ent-008",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Jaws_(film)",
+    "en": {
+      "text": "What did the film crew nickname the mechanical shark in Jaws?",
+      "options": [
+        "Moby",
+        "Steve",
+        "Bruce",
+        "Big Al"
+      ],
+      "explanation": "It was named after Steven Spielberg's lawyer, Bruce Ramer. Three full-size prop sharks were built for the film."
+    },
+    "sv": {
+      "text": "Vad kallade filmteamet den mekaniska hajen i Hajen?",
+      "options": [
+        "Moby",
+        "Steve",
+        "Bruce",
+        "Big Al"
+      ],
+      "explanation": "Den döptes efter Steven Spielbergs advokat, Bruce Ramer. Tre hajar i full storlek byggdes till filmen."
+    }
+  },
+  {
+    "id": "ent-009",
+    "category": "entertainment",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 11,
+    "reference_num": 8,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+    "en": {
+      "text": "How many Oscars did James Cameron's Titanic (1997) win?",
+      "explanation": "It won 11 of its 14 nominations, including Best Picture, matching the record set by Ben-Hur."
+    },
+    "sv": {
+      "text": "Hur många Oscar vann James Camerons Titanic (1997)?",
+      "explanation": "Den vann 11 av 14 nomineringar, bland annat bästa film, och tangerade därmed Ben-Hurs rekord."
+    }
+  },
+  {
+    "id": "ent-010",
+    "category": "entertainment",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1937,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1910,
+    "max": 1970,
+    "source_url": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+    "en": {
+      "text": "In which year did Disney release Snow White and the Seven Dwarfs, its first animated feature film?",
+      "explanation": "It premiered in 1937 and was the first cel-animated feature film ever. Many in Hollywood had called it \"Disney's Folly\"."
+    },
+    "sv": {
+      "text": "Vilket år släppte Disney Snövit och de sju dvärgarna, sin första tecknade långfilm?",
+      "explanation": "Den hade premiär 1937 och var den första tecknade långfilmen med cellanimation. Många i Hollywood trodde att den skulle bli ett fiasko."
+    }
+  },
+  {
+    "id": "ent-011",
+    "category": "entertainment",
+    "type": "ballpark",
+    "difficulty": 1,
+    "answer_num": 1995,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1978,
+    "max": 2012,
+    "source_url": "https://en.wikipedia.org/wiki/Toy_Story",
+    "en": {
+      "text": "In which year was Toy Story, the first entirely computer-animated feature film, released?",
+      "explanation": "Toy Story arrived in 1995 and was also Pixar's first feature film."
+    },
+    "sv": {
+      "text": "Vilket år kom Toy Story, den första långfilmen helt gjord med datoranimation?",
+      "explanation": "Toy Story kom 1995 och var också Pixars första långfilm."
+    }
+  },
+  {
+    "id": "ent-012",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/The_Jazz_Singer",
+    "en": {
+      "text": "The Jazz Singer (1927) is famous as the first feature film with what?",
+      "options": [
+        "Colour footage",
+        "Widescreen format",
+        "A musical score",
+        "Synchronised singing and speech"
+      ],
+      "explanation": "Most of the film is still silent with title cards: only a few sequences have lip-synchronised singing and talking."
+    },
+    "sv": {
+      "text": "Jazzsångaren (1927) är berömd som den första långfilmen med vad?",
+      "options": [
+        "Färgscener",
+        "Bredbildsformat",
+        "Filmmusik",
+        "Synkroniserad sång och tal"
+      ],
+      "explanation": "Större delen av filmen är fortfarande stum med textskyltar: bara några scener har läppsynkad sång och tal."
+    }
+  },
+  {
+    "id": "ent-013",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Wings_(1927_film)",
+    "en": {
+      "text": "Which film won the top award at the very first Academy Awards?",
+      "options": [
+        "Wings",
+        "Metropolis",
+        "The Jazz Singer",
+        "Nosferatu"
+      ],
+      "explanation": "Wings, a silent First World War film, was praised above all for its realistic air-combat scenes."
+    },
+    "sv": {
+      "text": "Vilken film vann huvudpriset vid den allra första Oscarsgalan?",
+      "options": [
+        "Wings",
+        "Metropolis",
+        "Jazzsångaren",
+        "Nosferatu"
+      ],
+      "explanation": "Wings, en stumfilm om första världskriget, hyllades framför allt för sina realistiska luftstrider."
+    }
+  },
+  {
+    "id": "ent-014",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
+    "en": {
+      "text": "The Mexican film Roma was the first non-English-language film to win the Oscar for Best Picture.",
+      "explanation": "False. Roma was nominated in 2019 but lost to Green Book. The first was the South Korean film Parasite, at the 2020 ceremony."
+    },
+    "sv": {
+      "text": "Den mexikanska filmen Roma var den första icke-engelskspråkiga filmen som vann Oscar för bästa film.",
+      "explanation": "Falskt. Roma var nominerad 2019 men förlorade mot Green Book. Först var den sydkoreanska filmen Parasit, vid galan 2020."
+    }
+  },
+  {
+    "id": "ent-015",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/The_Seventh_Seal",
+    "en": {
+      "text": "In Ingmar Bergman's The Seventh Seal, which game does the knight play against Death?",
+      "options": [
+        "Cards",
+        "Chess",
+        "Dice",
+        "Backgammon"
+      ],
+      "explanation": "The knight hopes to stay alive as long as the game lasts. Max von Sydow played him."
+    },
+    "sv": {
+      "text": "Vilket spel spelar riddaren mot Döden i Ingmar Bergmans Det sjunde inseglet?",
+      "options": [
+        "Kort",
+        "Schack",
+        "Tärning",
+        "Backgammon"
+      ],
+      "explanation": "Riddaren hoppas överleva så länge partiet pågår. Max von Sydow spelade honom."
+    }
+  },
+  {
+    "id": "ent-016",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Greta_Garbo",
+    "en": {
+      "text": "Which Swedish-born Hollywood star is linked forever with the line \"I want to be alone\"?",
+      "options": [
+        "Greta Garbo",
+        "Ingrid Bergman",
+        "Anita Ekberg",
+        "Zarah Leander"
+      ],
+      "explanation": "She said it in Grand Hotel (1932), and the public tied it to her famously private life."
+    },
+    "sv": {
+      "text": "Vilken svenskfödd Hollywoodstjärna förknippas för alltid med repliken \"I want to be alone\"?",
+      "options": [
+        "Greta Garbo",
+        "Ingrid Bergman",
+        "Anita Ekberg",
+        "Zarah Leander"
+      ],
+      "explanation": "Hon sa den i Grand Hotel (1932), och publiken kopplade den till hennes tillbakadragna liv."
+    }
+  },
+  {
+    "id": "ent-017",
+    "category": "entertainment",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 3,
+    "reference_num": 2,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/Ingrid_Bergman",
+    "en": {
+      "text": "How many Academy Awards did Swedish actress Ingrid Bergman win?",
+      "explanation": "She won three, and is one of only a few actresses with three or more acting Oscars."
+    },
+    "sv": {
+      "text": "Hur många Oscar vann den svenska skådespelerskan Ingrid Bergman?",
+      "explanation": "Hon vann tre och är en av bara ett fåtal skådespelerskor med minst tre Oscar för skådespeleri."
+    }
+  },
+  {
+    "id": "ent-018",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Alicia_Vikander",
+    "en": {
+      "text": "Alicia Vikander won an Oscar for her role in which film?",
+      "options": [
+        "Ex Machina",
+        "Tomb Raider",
+        "The Danish Girl",
+        "A Royal Affair"
+      ],
+      "explanation": "She won Best Supporting Actress for playing the painter Gerda Wegener in The Danish Girl (2015)."
+    },
+    "sv": {
+      "text": "För vilken film vann Alicia Vikander en Oscar?",
+      "options": [
+        "Ex Machina",
+        "Tomb Raider",
+        "The Danish Girl",
+        "En kunglig affär"
+      ],
+      "explanation": "Hon fick Oscar för bästa kvinnliga biroll som konstnären Gerda Wegener i The Danish Girl (2015)."
+    }
+  },
+  {
+    "id": "ent-019",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Freddie_Mercury",
+    "en": {
+      "text": "Where was Queen's Freddie Mercury born?",
+      "options": [
+        "Zanzibar",
+        "Mumbai",
+        "Cyprus",
+        "Mauritius"
+      ],
+      "explanation": "He was born in Stone Town on Zanzibar in 1946 to Parsi parents from India, and went to boarding school in India."
+    },
+    "sv": {
+      "text": "Var föddes Queens Freddie Mercury?",
+      "options": [
+        "Zanzibar",
+        "Mumbai",
+        "Cypern",
+        "Mauritius"
+      ],
+      "explanation": "Han föddes i Stone Town på Zanzibar 1946 av parsiska föräldrar från Indien och gick i internatskola i Indien."
+    }
+  },
+  {
+    "id": "ent-020",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/The_Simpsons",
+    "en": {
+      "text": "Before getting their own series, the Simpsons appeared in short sketches on which show?",
+      "options": [
+        "Saturday Night Live",
+        "The Tracey Ullman Show",
+        "The Muppet Show",
+        "Late Night with David Letterman"
+      ],
+      "explanation": "The shorts started in 1987 and ran for three seasons before the half-hour series began."
+    },
+    "sv": {
+      "text": "I vilket program dök familjen Simpson upp i korta sketcher innan de fick en egen serie?",
+      "options": [
+        "Saturday Night Live",
+        "The Tracey Ullman Show",
+        "Mupparna",
+        "Late Night with David Letterman"
+      ],
+      "explanation": "Kortfilmerna började 1987 och gick i tre säsonger innan halvtimmesserien startade."
+    }
+  },
+  {
+    "id": "ent-021",
+    "category": "entertainment",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 236,
+    "unit": "count",
+    "scale": "linear",
+    "min": 50,
+    "max": 500,
+    "source_url": "https://en.wikipedia.org/wiki/Friends",
+    "en": {
+      "text": "How many episodes of Friends were made over its ten seasons?",
+      "explanation": "There were 236 episodes, plus a reunion special in 2021."
+    },
+    "sv": {
+      "text": "Hur många avsnitt av Vänner gjordes under seriens tio säsonger?",
+      "explanation": "Det blev 236 avsnitt, plus ett återföreningsspecial 2021."
+    }
+  },
+  {
+    "id": "ent-022",
+    "category": "entertainment",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 73,
+    "reference_num": 100,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/Game_of_Thrones",
+    "en": {
+      "text": "How many episodes of Game of Thrones were made across its eight seasons?",
+      "explanation": "There were 73. The final two seasons were shorter, with only seven and six episodes."
+    },
+    "sv": {
+      "text": "Hur många avsnitt av Game of Thrones gjordes under seriens åtta säsonger?",
+      "explanation": "Det blev 73. De två sista säsongerna var kortare, med bara sju och sex avsnitt."
+    }
+  },
+  {
+    "id": "ent-023",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Breaking_Bad",
+    "en": {
+      "text": "In which city is the TV series Breaking Bad set?",
+      "options": [
+        "Phoenix",
+        "Las Vegas",
+        "El Paso",
+        "Albuquerque"
+      ],
+      "explanation": "The series was both set and filmed in Albuquerque, New Mexico."
+    },
+    "sv": {
+      "text": "I vilken stad utspelar sig tv-serien Breaking Bad?",
+      "options": [
+        "Phoenix",
+        "Las Vegas",
+        "El Paso",
+        "Albuquerque"
+      ],
+      "explanation": "Serien både utspelar sig och spelades in i Albuquerque i New Mexico."
+    }
+  },
+  {
+    "id": "ent-024",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Darth_Vader",
+    "en": {
+      "text": "In the original Star Wars films, the actor inside Darth Vader's suit was not the actor who voiced him.",
+      "explanation": "David Prowse wore the suit, while James Earl Jones provided the deep voice."
+    },
+    "sv": {
+      "text": "I de första Stjärnornas krig-filmerna var det inte samma skådespelare som bar Darth Vaders dräkt och som gjorde hans röst.",
+      "explanation": "David Prowse bar dräkten, medan James Earl Jones stod för den mörka rösten."
+    }
+  },
+  {
+    "id": "ent-025",
+    "category": "entertainment",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1962,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1945,
+    "max": 1985,
+    "source_url": "https://en.wikipedia.org/wiki/Dr._No_(film)",
+    "en": {
+      "text": "In which year was Dr. No, the first James Bond film, released?",
+      "explanation": "Dr. No came out in 1962 with Sean Connery as 007, nine years after Ian Fleming's first Bond novel."
+    },
+    "sv": {
+      "text": "Vilket år kom Agent 007 med rätt att döda (Dr. No), den första James Bond-filmen?",
+      "explanation": "Filmen kom 1962 med Sean Connery som 007, nio år efter Ian Flemings första Bondroman."
+    }
+  },
+  {
+    "id": "ent-026",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
+    "en": {
+      "text": "Alfred Hitchcock won the Oscar for Best Director for Psycho.",
+      "explanation": "False. He was nominated five times, Psycho included, but never won. His films earned 46 nominations in total."
+    },
+    "sv": {
+      "text": "Alfred Hitchcock vann Oscar för bästa regi för Psycho.",
+      "explanation": "Falskt. Han nominerades fem gånger, bland annat för Psycho, men vann aldrig. Hans filmer fick 46 nomineringar totalt."
+    }
+  },
+  {
+    "id": "ent-027",
+    "category": "entertainment",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 22,
+    "reference_num": 12,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/Walt_Disney",
+    "en": {
+      "text": "How many competitive Academy Awards did Walt Disney win personally?",
+      "explanation": "Besides his 22 competitive Oscars he received four honorary ones, for a total of 26."
+    },
+    "sv": {
+      "text": "Hur många ordinarie Oscar vann Walt Disney personligen?",
+      "explanation": "Utöver sina 22 ordinarie Oscar fick han fyra hedersoscar, alltså 26 totalt."
+    }
+  },
+  {
+    "id": "ent-028",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz_(1939_film)",
+    "en": {
+      "text": "In the original Oz book, Dorothy's magic shoes are ruby red.",
+      "explanation": "False. In the book they are silver. Screenwriter Noel Langley changed them to ruby for the 1939 film, which is celebrated for its vivid Technicolor."
+    },
+    "sv": {
+      "text": "I den ursprungliga boken om Oz är Dorothys trollskor rubinröda.",
+      "explanation": "Falskt. I boken är de av silver. Manusförfattaren Noel Langley gjorde dem rubinröda inför filmen 1939, som är berömd för sin klara Technicolor."
+    }
+  },
+  {
+    "id": "ent-029",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/The_Lion_King",
+    "en": {
+      "text": "The plot of Disney's The Lion King (1994) is often compared to which Shakespeare play?",
+      "options": [
+        "Hamlet",
+        "Macbeth",
+        "King Lear",
+        "Romeo and Juliet"
+      ],
+      "explanation": "A king is murdered by his brother and his son must reclaim the throne. The writers also drew on Bambi and stories from the Bible."
+    },
+    "sv": {
+      "text": "Handlingen i Disneys Lejonkungen (1994) jämförs ofta med vilken Shakespearepjäs?",
+      "options": [
+        "Hamlet",
+        "Macbeth",
+        "Kung Lear",
+        "Romeo och Julia"
+      ],
+      "explanation": "En kung mördas av sin bror och sonen måste ta tillbaka tronen. Manusförfattarna hämtade också idéer från Bambi och Bibeln."
+    }
+  },
+  {
+    "id": "ent-030",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Frozen_(2013_film)",
+    "en": {
+      "text": "Disney's Frozen (2013) is loosely inspired by which Hans Christian Andersen fairy tale?",
+      "options": [
+        "The Little Mermaid",
+        "The Snow Queen",
+        "The Ugly Duckling",
+        "The Little Match Girl"
+      ],
+      "explanation": "Andersen's tale from 1844 was reworked so much that the Snow Queen became the film's heroine, Elsa."
+    },
+    "sv": {
+      "text": "Disneys Frost (2013) är löst inspirerad av vilken saga av H.C. Andersen?",
+      "options": [
+        "Den lilla sjöjungfrun",
+        "Snödrottningen",
+        "Den fula ankungen",
+        "Flickan med svavelstickorna"
+      ],
+      "explanation": "Andersens saga från 1844 gjordes om så mycket att snödrottningen blev filmens hjältinna, Elsa."
+    }
+  },
+  {
+    "id": "ent-031",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Spirited_Away",
+    "en": {
+      "text": "Spirited Away was the first hand-drawn, non-English-language film to win the Oscar for Best Animated Feature.",
+      "explanation": "Hayao Miyazaki's film from Studio Ghibli won at the 2003 ceremony."
+    },
+    "sv": {
+      "text": "Spirited Away var den första handtecknade, icke-engelskspråkiga filmen som vann Oscar för bästa animerade film.",
+      "explanation": "Hayao Miyazakis film från Studio Ghibli vann vid galan 2003."
+    }
+  },
+  {
+    "id": "ent-032",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Smells_Like_Teen_Spirit",
+    "en": {
+      "text": "Nirvana's \"Smells Like Teen Spirit\" got its title from what?",
+      "options": [
+        "A perfume advert",
+        "A school motto",
+        "A deodorant brand",
+        "A magazine headline"
+      ],
+      "explanation": "A friend scrawled \"Kurt smells like Teen Spirit\", meaning a deodorant. Cobain took it as a rebellious slogan."
+    },
+    "sv": {
+      "text": "Varifrån fick Nirvanas \"Smells Like Teen Spirit\" sin titel?",
+      "options": [
+        "En parfymreklam",
+        "En skolas motto",
+        "Ett deodorantmärke",
+        "En tidningsrubrik"
+      ],
+      "explanation": "En vän klottrade \"Kurt smells like Teen Spirit\" och syftade på en deodorant. Cobain trodde att det var en upprorisk slogan."
+    }
+  },
+  {
+    "id": "ent-033",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/The_Rolling_Stones",
+    "en": {
+      "text": "The Rolling Stones took their name from a song by which artist?",
+      "options": [
+        "Muddy Waters",
+        "Chuck Berry",
+        "Bob Dylan",
+        "Little Richard"
+      ],
+      "explanation": "Asked for a band name on the phone, Brian Jones spotted a Muddy Waters record on the floor with the track \"Rollin' Stone\"."
+    },
+    "sv": {
+      "text": "The Rolling Stones tog sitt namn från en låt av vilken artist?",
+      "options": [
+        "Muddy Waters",
+        "Chuck Berry",
+        "Bob Dylan",
+        "Little Richard"
+      ],
+      "explanation": "När Brian Jones fick frågan om bandnamn i telefon såg han en Muddy Waters-skiva på golvet med låten \"Rollin' Stone\"."
+    }
+  },
+  {
+    "id": "ent-034",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Live_Aid",
+    "en": {
+      "text": "Live Aid in 1985 was held at Wembley Stadium in London and at a stadium in which other city?",
+      "options": [
+        "New York",
+        "Los Angeles",
+        "Toronto",
+        "Philadelphia"
+      ],
+      "explanation": "The second concert was at JFK Stadium in Philadelphia. Bob Geldof and Midge Ure organised the event for famine relief in Ethiopia."
+    },
+    "sv": {
+      "text": "Live Aid 1985 hölls på Wembley i London och på en arena i vilken annan stad?",
+      "options": [
+        "New York",
+        "Los Angeles",
+        "Toronto",
+        "Philadelphia"
+      ],
+      "explanation": "Den andra konserten hölls på JFK Stadium i Philadelphia. Bob Geldof och Midge Ure ordnade galan till förmån för svältdrabbade i Etiopien."
+    }
+  },
+  {
+    "id": "ent-035",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/MTV",
+    "en": {
+      "text": "Which music video was the first ever played on MTV?",
+      "options": [
+        "Thriller",
+        "Video Killed the Radio Star",
+        "Money for Nothing",
+        "Billie Jean"
+      ],
+      "explanation": "The Buggles' song was a fitting choice: it is about new technology pushing out the old."
+    },
+    "sv": {
+      "text": "Vilken musikvideo var den allra första som MTV sände?",
+      "options": [
+        "Thriller",
+        "Video Killed the Radio Star",
+        "Money for Nothing",
+        "Billie Jean"
+      ],
+      "explanation": "The Buggles låt var ett passande val: den handlar om ny teknik som slår ut den gamla."
+    }
+  },
+  {
+    "id": "ent-036",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/The_Sound_of_Music_(film)",
+    "en": {
+      "text": "In which city is The Sound of Music set?",
+      "options": [
+        "Vienna",
+        "Innsbruck",
+        "Salzburg",
+        "Munich"
+      ],
+      "explanation": "The film tells a fictionalised version of the von Trapp family's story and was partly shot on location in Salzburg."
+    },
+    "sv": {
+      "text": "I vilken stad utspelar sig Sound of Music?",
+      "options": [
+        "Wien",
+        "Innsbruck",
+        "Salzburg",
+        "München"
+      ],
+      "explanation": "Filmen bygger fritt på familjen von Trapps historia och spelades delvis in på plats i Salzburg."
+    }
+  },
+  {
+    "id": "ent-037",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Kraftwerk",
+    "en": {
+      "text": "The electronic music pioneers Kraftwerk were formed in which German city?",
+      "options": [
+        "Düsseldorf",
+        "Berlin",
+        "Hamburg",
+        "Munich"
+      ],
+      "explanation": "Ralf Hütter and Florian Schneider founded the band in 1970. The name means \"power plant\"."
+    },
+    "sv": {
+      "text": "I vilken tysk stad bildades elektronikapionjärerna Kraftwerk?",
+      "options": [
+        "Düsseldorf",
+        "Berlin",
+        "Hamburg",
+        "München"
+      ],
+      "explanation": "Ralf Hütter och Florian Schneider bildade bandet 1970. Namnet betyder \"kraftverk\"."
+    }
+  },
+  {
+    "id": "ent-038",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Björk",
+    "en": {
+      "text": "Before her solo career, Björk sang in which Icelandic band?",
+      "options": [
+        "Sigur Rós",
+        "Of Monsters and Men",
+        "Múm",
+        "The Sugarcubes"
+      ],
+      "explanation": "The Sugarcubes became the first Icelandic band to break through internationally in the late 1980s."
+    },
+    "sv": {
+      "text": "I vilket isländskt band sjöng Björk innan solokarriären?",
+      "options": [
+        "Sigur Rós",
+        "Of Monsters and Men",
+        "Múm",
+        "The Sugarcubes"
+      ],
+      "explanation": "The Sugarcubes blev i slutet av 1980-talet det första isländska bandet som slog igenom internationellt."
+    }
+  },
+  {
+    "id": "ent-039",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Lovefool",
+    "en": {
+      "text": "The Cardigans' \"Lovefool\" became a worldwide hit after appearing in which film?",
+      "options": [
+        "Romeo + Juliet",
+        "Titanic",
+        "Clueless",
+        "Pulp Fiction"
+      ],
+      "explanation": "Baz Luhrmann's Romeo + Juliet premiered a couple of months after the single, and the song took off internationally."
+    },
+    "sv": {
+      "text": "The Cardigans \"Lovefool\" blev en världshit efter att ha använts i vilken film?",
+      "options": [
+        "Romeo & Julia",
+        "Titanic",
+        "Clueless",
+        "Pulp Fiction"
+      ],
+      "explanation": "Baz Luhrmanns Romeo & Julia hade premiär ett par månader efter singeln, och låten tog fart internationellt."
+    }
+  },
+  {
+    "id": "ent-040",
+    "category": "entertainment",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1986,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1970,
+    "max": 2002,
+    "source_url": "https://en.wikipedia.org/wiki/The_Final_Countdown_(song)",
+    "en": {
+      "text": "In which year did the Swedish band Europe release \"The Final Countdown\"?",
+      "explanation": "The single came out in 1986 and its keyboard riff became a fixture at sports arenas around the world."
+    },
+    "sv": {
+      "text": "Vilket år släppte det svenska bandet Europe \"The Final Countdown\"?",
+      "explanation": "Singeln kom 1986, och keyboardriffet blev ett stående inslag på idrottsarenor världen över."
+    }
+  },
+  {
+    "id": "ent-041",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Chess_(musical)",
+    "en": {
+      "text": "Benny Andersson and Björn Ulvaeus wrote the musical Chess together with which lyricist?",
+      "options": [
+        "Andrew Lloyd Webber",
+        "Stephen Sondheim",
+        "Tim Rice",
+        "Bernie Taupin"
+      ],
+      "explanation": "Tim Rice, known for Jesus Christ Superstar and Evita, wrote the lyrics. Chess premiered as a concept album in 1984."
+    },
+    "sv": {
+      "text": "Benny Andersson och Björn Ulvaeus skrev musikalen Chess tillsammans med vilken textförfattare?",
+      "options": [
+        "Andrew Lloyd Webber",
+        "Stephen Sondheim",
+        "Tim Rice",
+        "Bernie Taupin"
+      ],
+      "explanation": "Tim Rice, känd från Jesus Christ Superstar och Evita, skrev texterna. Chess kom först som konceptalbum 1984."
+    }
+  },
+  {
+    "id": "ent-042",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/ABBA_Voyage",
+    "en": {
+      "text": "ABBA Voyage, the show where digital avatars of the band perform, opened in 2022 in which city?",
+      "options": [
+        "Stockholm",
+        "London",
+        "Las Vegas",
+        "Berlin"
+      ],
+      "explanation": "It plays in the purpose-built ABBA Arena in London's Queen Elizabeth Olympic Park."
+    },
+    "sv": {
+      "text": "ABBA Voyage, där digitala avatarer av gruppen uppträder, hade premiär 2022 i vilken stad?",
+      "options": [
+        "Stockholm",
+        "London",
+        "Las Vegas",
+        "Berlin"
+      ],
+      "explanation": "Showen spelas i den specialbyggda ABBA Arena i Queen Elizabeth Olympic Park i London."
+    }
+  },
+  {
+    "id": "ent-043",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Bob_Dylan",
+    "en": {
+      "text": "Bob Dylan has been awarded the Nobel Prize in Literature.",
+      "explanation": "He received it in 2016 for creating new poetic expressions within the American song tradition."
+    },
+    "sv": {
+      "text": "Bob Dylan har fått Nobelpriset i litteratur.",
+      "explanation": "Han fick det 2016 för att ha skapat nya poetiska uttryck inom den amerikanska sångtraditionen."
+    }
+  },
+  {
+    "id": "ent-044",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/White_Christmas_(song)",
+    "en": {
+      "text": "Which recording is counted as the world's best-selling single in physical copies?",
+      "options": [
+        "Candle in the Wind 1997",
+        "We Are the World",
+        "Bohemian Rhapsody",
+        "White Christmas by Bing Crosby"
+      ],
+      "explanation": "Crosby's version is estimated at over 50 million copies. Elton John's \"Candle in the Wind 1997\" is the best-selling single in Billboard history."
+    },
+    "sv": {
+      "text": "Vilken inspelning räknas som världens mest sålda singel i fysiska exemplar?",
+      "options": [
+        "Candle in the Wind 1997",
+        "We Are the World",
+        "Bohemian Rhapsody",
+        "White Christmas med Bing Crosby"
+      ],
+      "explanation": "Crosbys version beräknas ha sålt över 50 miljoner exemplar. Elton Johns \"Candle in the Wind 1997\" är den mest sålda singeln i Billboards historia."
+    }
+  },
+  {
+    "id": "ent-045",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+    "en": {
+      "text": "Which 1999 film made the slow-motion \"bullet time\" effect famous?",
+      "options": [
+        "The Matrix",
+        "Fight Club",
+        "The Mummy",
+        "Star Wars: Episode I"
+      ],
+      "explanation": "Will Smith reportedly turned down the role of Neo partly because he doubted the ambitious effect would work."
+    },
+    "sv": {
+      "text": "Vilken film från 1999 gjorde slowmotion-effekten \"bullet time\" berömd?",
+      "options": [
+        "The Matrix",
+        "Fight Club",
+        "The Mummy",
+        "Star Wars: Episod I"
+      ],
+      "explanation": "Will Smith ska ha tackat nej till rollen som Neo, delvis för att han tvivlade på den ambitiösa effekten."
+    }
+  },
+  {
+    "id": "ent-046",
+    "category": "entertainment",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1982,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1965,
+    "max": 2000,
+    "source_url": "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial",
+    "en": {
+      "text": "In which year was Steven Spielberg's E.T. the Extra-Terrestrial released?",
+      "explanation": "E.T. came out in 1982, seven years after Spielberg's breakthrough with Jaws."
+    },
+    "sv": {
+      "text": "Vilket år kom Steven Spielbergs E.T.?",
+      "explanation": "E.T. kom 1982, sju år efter Spielbergs genombrott med Hajen."
+    }
+  },
+  {
+    "id": "ent-047",
+    "category": "entertainment",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 142,
+    "reference_num": 100,
+    "unit": "kmh",
+    "source_url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+    "en": {
+      "text": "In Back to the Future, how fast must the DeLorean go to travel through time?",
+      "explanation": "The magic number is 88 miles per hour, about 142 km/h."
+    },
+    "sv": {
+      "text": "Hur fort måste DeLorean-bilen köra för att resa i tiden i Tillbaka till framtiden?",
+      "explanation": "Det magiska talet är 88 miles i timmen, ungefär 142 km/h."
+    }
+  },
+  {
+    "id": "ent-048",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Marlon_Brando",
+    "en": {
+      "text": "Which actor turned down his Best Actor Oscar for The Godfather and sent Sacheen Littlefeather to decline it?",
+      "options": [
+        "Marlon Brando",
+        "Al Pacino",
+        "Robert De Niro",
+        "James Caan"
+      ],
+      "explanation": "Brando boycotted the 1973 ceremony in protest at how Native Americans were treated by the film industry."
+    },
+    "sv": {
+      "text": "Vilken skådespelare vägrade ta emot sin Oscar för Gudfadern och skickade Sacheen Littlefeather för att avböja den?",
+      "options": [
+        "Marlon Brando",
+        "Al Pacino",
+        "Robert De Niro",
+        "James Caan"
+      ],
+      "explanation": "Brando bojkottade galan 1973 i protest mot hur filmbranschen behandlade ursprungsamerikaner."
+    }
+  },
+  {
+    "id": "ent-049",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Hattie_McDaniel",
+    "en": {
+      "text": "The first African American to win an Oscar won it for Gone with the Wind (1939).",
+      "explanation": "Hattie McDaniel won Best Supporting Actress, yet racial segregation kept her from the film's premiere in Atlanta."
+    },
+    "sv": {
+      "text": "Den första afroamerikan som vann en Oscar fick den för Borta med vinden (1939).",
+      "explanation": "Hattie McDaniel vann för bästa kvinnliga biroll, men rassegregeringen hindrade henne från att gå på filmens premiär i Atlanta."
+    }
+  },
+  {
+    "id": "ent-050",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/The_Bridge_(2011_TV_series)",
+    "en": {
+      "text": "The Swedish-Danish crime series The Bridge opens with a body found where?",
+      "options": [
+        "On the Øresund Bridge",
+        "On a ferry to Germany",
+        "In the Stockholm metro",
+        "At Copenhagen airport"
+      ],
+      "explanation": "The body lies exactly on the border between Sweden and Denmark, so police from both countries must work together."
+    },
+    "sv": {
+      "text": "Den svensk-danska kriminalserien Bron börjar med att ett lik hittas var?",
+      "options": [
+        "På Öresundsbron",
+        "På en färja till Tyskland",
+        "I Stockholms tunnelbana",
+        "På Kastrups flygplats"
+      ],
+      "explanation": "Kroppen ligger precis på gränsen mellan Sverige och Danmark, så polis från båda länderna måste samarbeta."
+    }
+  },
+  {
+    "id": "ent-051",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/The_Girl_with_the_Dragon_Tattoo_(2009_film)",
+    "en": {
+      "text": "Who played Lisbeth Salander in the Swedish film The Girl with the Dragon Tattoo (2009)?",
+      "options": [
+        "Rooney Mara",
+        "Alicia Vikander",
+        "Noomi Rapace",
+        "Rebecca Ferguson"
+      ],
+      "explanation": "Noomi Rapace starred opposite Michael Nyqvist. Rooney Mara took the role in the American version two years later."
+    },
+    "sv": {
+      "text": "Vem spelade Lisbeth Salander i den svenska filmen Män som hatar kvinnor (2009)?",
+      "options": [
+        "Rooney Mara",
+        "Alicia Vikander",
+        "Noomi Rapace",
+        "Rebecca Ferguson"
+      ],
+      "explanation": "Noomi Rapace spelade mot Michael Nyqvist. Rooney Mara tog rollen i den amerikanska versionen två år senare."
+    }
+  },
+  {
+    "id": "ent-052",
+    "category": "entertainment",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 4,
+    "reference_num": 2,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/Fanny_and_Alexander",
+    "en": {
+      "text": "How many Oscars did Ingmar Bergman's Fanny and Alexander win?",
+      "explanation": "It won four, including Best Foreign Language Film, plus three Swedish Guldbagge awards."
+    },
+    "sv": {
+      "text": "Hur många Oscar vann Ingmar Bergmans Fanny och Alexander?",
+      "explanation": "Den vann fyra, bland annat för bästa utländska film, plus tre Guldbaggar."
+    }
+  },
+  {
+    "id": "ent-053",
+    "category": "entertainment",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1963,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1945,
+    "max": 1983,
+    "source_url": "https://en.wikipedia.org/wiki/Doctor_Who",
+    "en": {
+      "text": "In which year did the British science fiction series Doctor Who first air?",
+      "explanation": "It began in 1963, and its first run lasted 26 seasons until 1989."
+    },
+    "sv": {
+      "text": "Vilket år sändes den brittiska science fiction-serien Doctor Who för första gången?",
+      "explanation": "Den startade 1963, och den första perioden varade i 26 säsonger fram till 1989."
+    }
+  },
+  {
+    "id": "ent-054",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Mickey_Mouse",
+    "en": {
+      "text": "Who was the first voice of Mickey Mouse?",
+      "options": [
+        "Walt Disney",
+        "Ub Iwerks",
+        "Mel Blanc",
+        "Clarence Nash"
+      ],
+      "explanation": "Walt Disney voiced Mickey himself from 1928 until 1947. Mel Blanc voiced Bugs Bunny and Clarence Nash was Donald Duck."
+    },
+    "sv": {
+      "text": "Vem var Musse Piggs första röst?",
+      "options": [
+        "Walt Disney",
+        "Ub Iwerks",
+        "Mel Blanc",
+        "Clarence Nash"
+      ],
+      "explanation": "Walt Disney gjorde själv Musses röst från 1928 till 1947. Mel Blanc var Snurre Sprätt och Clarence Nash var Kalle Anka."
+    }
+  },
+  {
+    "id": "ent-055",
+    "category": "entertainment",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1928,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1900,
+    "max": 1960,
+    "source_url": "https://en.wikipedia.org/wiki/Steamboat_Willie",
+    "en": {
+      "text": "In which year did Mickey Mouse appear in the short film Steamboat Willie?",
+      "explanation": "It came out in 1928. Disney had seen The Jazz Singer and wanted to make one of the first cartoons with fully synchronised sound."
+    },
+    "sv": {
+      "text": "Vilket år syntes Musse Pigg i kortfilmen Steamboat Willie?",
+      "explanation": "Den kom 1928. Disney hade sett Jazzsångaren och ville göra en av de första tecknade filmerna med helt synkat ljud."
+    }
+  },
+  {
+    "id": "ent-056",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Abbey_Road",
+    "en": {
+      "text": "What are the four Beatles doing on the cover of Abbey Road?",
+      "options": [
+        "Sitting on a park bench",
+        "Standing on a rooftop",
+        "Walking across a zebra crossing",
+        "Waving from a train"
+      ],
+      "explanation": "The crossing is just outside Abbey Road Studios in London, where the band recorded, and the photo is one of the most famous album covers ever."
+    },
+    "sv": {
+      "text": "Vad gör de fyra Beatles-medlemmarna på omslaget till Abbey Road?",
+      "options": [
+        "Sitter på en parkbänk",
+        "Står på ett hustak",
+        "Går över ett övergångsställe",
+        "Vinkar från ett tåg"
+      ],
+      "explanation": "Övergångsstället ligger precis utanför Abbey Road Studios i London där bandet spelade in, och bilden är ett av de mest kända skivomslagen någonsin."
+    }
+  },
+  {
+    "id": "ent-057",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/AC/DC",
+    "en": {
+      "text": "Hard rock band AC/DC was formed in which country?",
+      "options": [
+        "United Kingdom",
+        "United States",
+        "New Zealand",
+        "Australia"
+      ],
+      "explanation": "The Young brothers were born in Scotland, but the band was formed in Sydney in 1973."
+    },
+    "sv": {
+      "text": "I vilket land bildades hårdrocksbandet AC/DC?",
+      "options": [
+        "Storbritannien",
+        "USA",
+        "Nya Zeeland",
+        "Australien"
+      ],
+      "explanation": "Bröderna Young föddes i Skottland, men bandet bildades i Sydney 1973."
+    }
+  },
+  {
+    "id": "ent-058",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1956",
+    "en": {
+      "text": "The first Eurovision Song Contest was held in 1956 in which city?",
+      "options": [
+        "Paris",
+        "Lugano",
+        "Brussels",
+        "Monte Carlo"
+      ],
+      "explanation": "The first contest was held in Lugano, Switzerland, and the host country also won."
+    },
+    "sv": {
+      "text": "I vilken stad hölls den första Eurovision-tävlingen 1956?",
+      "options": [
+        "Paris",
+        "Lugano",
+        "Bryssel",
+        "Monte Carlo"
+      ],
+      "explanation": "Den första tävlingen hölls i Lugano i Schweiz, och värdlandet vann dessutom."
+    }
+  },
+  {
+    "id": "ent-059",
+    "category": "entertainment",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 387,
+    "reference_num": 300,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/Fairytale_(Alexander_Rybak_song)",
+    "en": {
+      "text": "How many points did Norway's Alexander Rybak score when he won Eurovision 2009 with \"Fairytale\"?",
+      "explanation": "He scored 387, a record at the time, beating the previous record set by Lordi in 2006."
+    },
+    "sv": {
+      "text": "Hur många poäng fick norske Alexander Rybak när han vann Eurovision 2009 med \"Fairytale\"?",
+      "explanation": "Han fick 387 poäng, rekord på den tiden, och slog därmed Lordis rekord från 2006."
+    }
+  },
+  {
+    "id": "ent-060",
+    "category": "entertainment",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1978,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1960,
+    "max": 1996,
+    "source_url": "https://en.wikipedia.org/wiki/Grease_(film)",
+    "en": {
+      "text": "In which year was the musical film Grease, with John Travolta and Olivia Newton-John, released?",
+      "explanation": "Grease premiered in 1978, although the story is set in the late 1950s."
+    },
+    "sv": {
+      "text": "Vilket år kom musikalfilmen Grease med John Travolta och Olivia Newton-John?",
+      "explanation": "Grease hade premiär 1978, även om handlingen utspelar sig i slutet av 1950-talet."
+    }
+  },
+  {
+    "id": "ent-061",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Bee_Gees",
+    "en": {
+      "text": "Where were the Gibb brothers of the Bee Gees born?",
+      "options": [
+        "The Isle of Man",
+        "Australia",
+        "Ireland",
+        "Jersey"
+      ],
+      "explanation": "They were born on the Isle of Man, grew up partly in Manchester and started their career after the family moved to Australia."
+    },
+    "sv": {
+      "text": "Var föddes bröderna Gibb i Bee Gees?",
+      "options": [
+        "Isle of Man",
+        "Australien",
+        "Irland",
+        "Jersey"
+      ],
+      "explanation": "De föddes på Isle of Man, växte delvis upp i Manchester och började sin karriär efter att familjen flyttat till Australien."
+    }
+  },
+  {
+    "id": "ent-062",
+    "category": "entertainment",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1999,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1980,
+    "max": 2016,
+    "source_url": "https://en.wikipedia.org/wiki/Mamma_Mia!_(musical)",
+    "en": {
+      "text": "In which year did the ABBA musical Mamma Mia! open in London's West End?",
+      "explanation": "It opened in 1999, reached Broadway in 2001, and became a film in 2008."
+    },
+    "sv": {
+      "text": "Vilket år hade ABBA-musikalen Mamma Mia! premiär i Londons West End?",
+      "explanation": "Den hade premiär 1999, kom till Broadway 2001 och blev film 2008."
+    }
+  },
+  {
+    "id": "ent-063",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Cheiron_Studios",
+    "en": {
+      "text": "Who co-founded Stockholm's Cheiron Studios, the hit factory behind the Backstreet Boys and Britney Spears?",
+      "options": [
+        "Max Martin",
+        "Denniz PoP",
+        "Benny Andersson",
+        "Stikkan Anderson"
+      ],
+      "explanation": "Denniz PoP founded it with Tom Talomaa in the early 1990s on Kungsholmen in Stockholm."
+    },
+    "sv": {
+      "text": "Vem var med och grundade Cheiron Studios i Stockholm, hitfabriken bakom Backstreet Boys och Britney Spears?",
+      "options": [
+        "Max Martin",
+        "Denniz PoP",
+        "Benny Andersson",
+        "Stikkan Anderson"
+      ],
+      "explanation": "Denniz PoP grundade den med Tom Talomaa i början av 1990-talet på Kungsholmen i Stockholm."
+    }
+  },
+  {
+    "id": "ent-064",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Kylie_Minogue",
+    "en": {
+      "text": "Kylie Minogue first became famous as an actress in which soap opera?",
+      "options": [
+        "Home and Away",
+        "EastEnders",
+        "Neighbours",
+        "Coronation Street"
+      ],
+      "explanation": "She played the mechanic Charlene in the Australian soap from 1986 to 1988 before turning to pop."
+    },
+    "sv": {
+      "text": "I vilken såpopera blev Kylie Minogue först känd som skådespelare?",
+      "options": [
+        "Home and Away",
+        "EastEnders",
+        "Grannar",
+        "Coronation Street"
+      ],
+      "explanation": "Hon spelade bilmekanikern Charlene i den australiska såpan 1986–1988 innan hon satsade på pop."
+    }
+  },
+  {
+    "id": "ent-065",
+    "category": "entertainment",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 1895,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1850,
+    "max": 1940,
+    "source_url": "https://en.wikipedia.org/wiki/Auguste_and_Louis_Lumière",
+    "en": {
+      "text": "In which year did the Lumière brothers first screen a film with their Cinématographe?",
+      "explanation": "Their first screening took place in March 1895, which makes them among the very first filmmakers."
+    },
+    "sv": {
+      "text": "Vilket år visade bröderna Lumière för första gången film med sin kinematograf?",
+      "explanation": "Den första visningen ägde rum i mars 1895, vilket gör dem till några av de allra första filmskaparna."
+    }
+  },
+  {
+    "id": "ent-066",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Citizen_Kane",
+    "en": {
+      "text": "In Citizen Kane, what is the dying last word of Charles Foster Kane?",
+      "options": [
+        "Rosebud",
+        "Xanadu",
+        "Mother",
+        "Snowglobe"
+      ],
+      "explanation": "The whole film follows a reporter trying to find out what \"Rosebud\" meant."
+    },
+    "sv": {
+      "text": "Vilket är Charles Foster Kanes sista ord i filmen Citizen Kane?",
+      "options": [
+        "Rosebud",
+        "Xanadu",
+        "Mother",
+        "Snowglobe"
+      ],
+      "explanation": "Hela filmen följer en reporter som försöker ta reda på vad \"Rosebud\" betydde."
+    }
+  },
+  {
+    "id": "ent-067",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Pippi_Longstocking_(1969_TV_series)",
+    "en": {
+      "text": "Who played Pippi Longstocking in the 1969 Swedish TV series, seen around the world?",
+      "options": [
+        "Pernilla August",
+        "Inger Nilsson",
+        "Lena Olin",
+        "Liv Ullmann"
+      ],
+      "explanation": "Inger Nilsson also sang the famous theme song, with lyrics by Astrid Lindgren herself."
+    },
+    "sv": {
+      "text": "Vem spelade Pippi Långstrump i den svenska tv-serien från 1969 som visats över hela världen?",
+      "options": [
+        "Pernilla August",
+        "Inger Nilsson",
+        "Lena Olin",
+        "Liv Ullmann"
+      ],
+      "explanation": "Inger Nilsson sjöng också den kända signaturmelodin, med text av Astrid Lindgren själv."
+    }
+  },
+  {
+    "id": "ent-068",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Dolph_Lundgren",
+    "en": {
+      "text": "Which Swedish actor played the Soviet boxer Ivan Drago in Rocky IV (1985)?",
+      "options": [
+        "Dolph Lundgren",
+        "Stellan Skarsgård",
+        "Peter Stormare",
+        "Joel Kinnaman"
+      ],
+      "explanation": "It was his breakthrough role, and he played Drago again in Creed II (2018)."
+    },
+    "sv": {
+      "text": "Vilken svensk skådespelare spelade den sovjetiske boxaren Ivan Drago i Rocky IV (1985)?",
+      "options": [
+        "Dolph Lundgren",
+        "Stellan Skarsgård",
+        "Peter Stormare",
+        "Joel Kinnaman"
+      ],
+      "explanation": "Det var hans genombrottsroll, och han spelade Drago igen i Creed II (2018)."
+    }
+  },
+  {
+    "id": "ent-069",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Lasse_Hallström",
+    "en": {
+      "text": "Before his Hollywood career, director Lasse Hallström made almost all the music videos for which group?",
+      "options": [
+        "Roxette",
+        "Europe",
+        "ABBA",
+        "The Cardigans"
+      ],
+      "explanation": "He later directed My Life as a Dog, What's Eating Gilbert Grape and Chocolat."
+    },
+    "sv": {
+      "text": "Innan Hollywoodkarriären regisserade Lasse Hallström nästan alla musikvideor åt vilken grupp?",
+      "options": [
+        "Roxette",
+        "Europe",
+        "ABBA",
+        "The Cardigans"
+      ],
+      "explanation": "Han regisserade senare Mitt liv som hund, Gilbert Grape och Chocolat."
+    }
+  },
+  {
+    "id": "ent-070",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Ruben_Östlund",
+    "en": {
+      "text": "Swedish director Ruben Östlund has won the Palme d'Or at Cannes twice.",
+      "explanation": "He won for The Square (2017) and Triangle of Sadness (2022), joining a small group of double winners."
+    },
+    "sv": {
+      "text": "Den svenske regissören Ruben Östlund har vunnit Guldpalmen i Cannes två gånger.",
+      "explanation": "Han vann för The Square (2017) och Triangle of Sadness (2022) och tillhör därmed en liten skara dubbla vinnare."
+    }
+  },
+  {
+    "id": "ent-071",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Ingmar_Bergman",
+    "en": {
+      "text": "On which Swedish island did Ingmar Bergman live, film many of his works and die?",
+      "options": [
+        "Fårö",
+        "Öland",
+        "Orust",
+        "Ven"
+      ],
+      "explanation": "Bergman filmed on Fårö from 1961 onward and died there in 2007."
+    },
+    "sv": {
+      "text": "På vilken svensk ö bodde Ingmar Bergman, spelade in många filmer och dog?",
+      "options": [
+        "Fårö",
+        "Öland",
+        "Orust",
+        "Ven"
+      ],
+      "explanation": "Bergman filmade på Fårö från 1961 och framåt och dog där 2007."
+    }
+  },
+  {
+    "id": "ent-072",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/My_Neighbor_Totoro",
+    "en": {
+      "text": "Which character became the logo of the Japanese animation company Studio Ghibli?",
+      "options": [
+        "Pikachu",
+        "Ponyo",
+        "No-Face",
+        "Totoro"
+      ],
+      "explanation": "The big furry forest spirit from My Neighbor Totoro (1988) became the studio's mascot."
+    },
+    "sv": {
+      "text": "Vilken figur blev logotyp för det japanska animationsbolaget Studio Ghibli?",
+      "options": [
+        "Pikachu",
+        "Ponyo",
+        "No-Face",
+        "Totoro"
+      ],
+      "explanation": "Den stora luddiga skogsanden från Min granne Totoro (1988) blev studions maskot."
+    }
+  },
+  {
+    "id": "ent-073",
+    "category": "entertainment",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1954,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1935,
+    "max": 1973,
+    "source_url": "https://en.wikipedia.org/wiki/Godzilla_(1954_film)",
+    "en": {
+      "text": "In which year did the first Godzilla film come out in Japan?",
+      "explanation": "Ishirō Honda's original came out in 1954. In the story, the monster is mutated by nuclear bomb tests."
+    },
+    "sv": {
+      "text": "Vilket år kom den första Godzillafilmen i Japan?",
+      "explanation": "Ishirō Hondas original kom 1954. I filmen har monstret muterats av kärnvapenprov."
+    }
+  },
+  {
+    "id": "ent-074",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Hindi_cinema",
+    "en": {
+      "text": "Bollywood, the Hindi film industry, is based in which city?",
+      "options": [
+        "Mumbai",
+        "Delhi",
+        "Kolkata",
+        "Chennai"
+      ],
+      "explanation": "The name blends Bombay, Mumbai's old name, with Hollywood."
+    },
+    "sv": {
+      "text": "I vilken stad har Bollywood, den hindispråkiga filmindustrin, sin bas?",
+      "options": [
+        "Mumbai",
+        "Delhi",
+        "Kolkata",
+        "Chennai"
+      ],
+      "explanation": "Namnet är en blandning av Bombay, Mumbais gamla namn, och Hollywood."
+    }
+  },
+  {
+    "id": "ent-075",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Nollywood",
+    "en": {
+      "text": "\"Nollywood\" is the nickname of which country's film industry?",
+      "options": [
+        "Ghana",
+        "Nigeria",
+        "Kenya",
+        "South Africa"
+      ],
+      "explanation": "Nigeria's industry grew rapidly from the 1990s on cheap, fast productions."
+    },
+    "sv": {
+      "text": "\"Nollywood\" är smeknamnet på vilket lands filmindustri?",
+      "options": [
+        "Ghana",
+        "Nigeria",
+        "Kenya",
+        "Sydafrika"
+      ],
+      "explanation": "Nigerias filmindustri växte snabbt från 1990-talet med billiga och snabba produktioner."
+    }
+  },
+  {
+    "id": "ent-076",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Hollywood_Sign",
+    "en": {
+      "text": "The Hollywood sign originally read \"Hollywoodland\".",
+      "explanation": "It went up in 1923 to advertise the Hollywoodland real-estate development and kept that name until 1949."
+    },
+    "sv": {
+      "text": "Hollywoodskylten löd ursprungligen \"Hollywoodland\".",
+      "explanation": "Den sattes upp 1923 som reklam för bostadsprojektet Hollywoodland och hade det namnet fram till 1949."
+    }
+  },
+  {
+    "id": "ent-077",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Venice_Film_Festival",
+    "en": {
+      "text": "Which is the world's oldest film festival?",
+      "options": [
+        "Cannes",
+        "Berlin",
+        "Venice",
+        "Toronto"
+      ],
+      "explanation": "Venice was founded in 1932. Its top prize is the Golden Lion."
+    },
+    "sv": {
+      "text": "Vilken är världens äldsta filmfestival?",
+      "options": [
+        "Cannes",
+        "Berlin",
+        "Venedig",
+        "Toronto"
+      ],
+      "explanation": "Festivalen i Venedig grundades 1932. Huvudpriset heter Guldlejonet."
+    }
+  },
+  {
+    "id": "ent-078",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Mr._Bean",
+    "en": {
+      "text": "The Mr. Bean TV series has very little spoken dialogue, which helped it sell all over the world.",
+      "explanation": "Rowan Atkinson's mostly silent physical comedy draws on silent-film stars and works even for viewers who speak no English."
+    },
+    "sv": {
+      "text": "Tv-serien Mr. Bean innehåller väldigt lite dialog, vilket hjälpte den att säljas över hela världen.",
+      "explanation": "Rowan Atkinsons nästan stumma fysiska komik är inspirerad av stumfilmens stjärnor och fungerar även för tittare som inte kan engelska."
+    }
+  },
+  {
+    "id": "ent-079",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Big_Brother_(franchise)",
+    "en": {
+      "text": "In which country did the reality format Big Brother start?",
+      "options": [
+        "United Kingdom",
+        "United States",
+        "Netherlands",
+        "Sweden"
+      ],
+      "explanation": "John de Mol created it for Dutch TV, borrowing the name from George Orwell's novel 1984."
+    },
+    "sv": {
+      "text": "I vilket land startade dokusåpaformatet Big Brother?",
+      "options": [
+        "Storbritannien",
+        "USA",
+        "Nederländerna",
+        "Sverige"
+      ],
+      "explanation": "John de Mol skapade det för holländsk tv och lånade namnet från George Orwells roman 1984."
+    }
+  },
+  {
+    "id": "ent-080",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 3,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Survivor_(franchise)",
+    "en": {
+      "text": "The first TV version of the reality format later known as Survivor was made in Sweden.",
+      "explanation": "A British producer created the format, but Sweden's Expedition Robinson in 1997 was the first to air it. The US Survivor came in 2000."
+    },
+    "sv": {
+      "text": "Den första tv-versionen av dokusåpaformatet som senare blev känt som Survivor gjordes i Sverige.",
+      "explanation": "En brittisk producent skapade formatet, men svenska Expedition Robinson 1997 var först i rutan. Amerikanska Survivor kom 2000."
+    }
+  },
+  {
+    "id": "ent-081",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Anni-Frid_Lyngstad",
+    "en": {
+      "text": "ABBA's Anni-Frid \"Frida\" Lyngstad was born in which country?",
+      "options": [
+        "Sweden",
+        "Norway",
+        "Germany",
+        "Finland"
+      ],
+      "explanation": "She was born in northern Norway in 1945 and grew up in Sweden with her grandmother."
+    },
+    "sv": {
+      "text": "I vilket land föddes ABBA:s Anni-Frid \"Frida\" Lyngstad?",
+      "options": [
+        "Sverige",
+        "Norge",
+        "Tyskland",
+        "Finland"
+      ],
+      "explanation": "Hon föddes i norra Norge 1945 och växte upp i Sverige hos sin mormor."
+    }
+  },
+  {
+    "id": "ent-082",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/It_Must_Have_Been_Love",
+    "en": {
+      "text": "Roxette's \"It Must Have Been Love\" became a global hit through which 1990 film?",
+      "options": [
+        "Pretty Woman",
+        "Ghost",
+        "Dirty Dancing",
+        "Top Gun"
+      ],
+      "explanation": "It was originally a Christmas single. The lyrics were tweaked for the film to remove the Christmas references."
+    },
+    "sv": {
+      "text": "Roxettes \"It Must Have Been Love\" blev en världshit genom vilken film från 1990?",
+      "options": [
+        "Pretty Woman",
+        "Ghost",
+        "Dirty Dancing",
+        "Top Gun"
+      ],
+      "explanation": "Den var från början en julsingel. Texten justerades inför filmen så att julen försvann."
+    }
+  },
+  {
+    "id": "ent-083",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Dr._Alban",
+    "en": {
+      "text": "Eurodance star Dr. Alban moved to Sweden to study dentistry.",
+      "explanation": "He came from Nigeria to study at Lund University and started DJing to pay for his studies."
+    },
+    "sv": {
+      "text": "Eurodancestjärnan Dr. Alban flyttade till Sverige för att studera till tandläkare.",
+      "explanation": "Han kom från Nigeria för att plugga vid Lunds universitet och började spela som dj för att finansiera studierna."
+    }
+  },
+  {
+    "id": "ent-084",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 3,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Dancing_Queen",
+    "en": {
+      "text": "ABBA performed \"Dancing Queen\" on Swedish TV at a gala for King Carl XVI Gustaf on the eve of his wedding.",
+      "explanation": "The gala in 1976 honoured the king and his bride-to-be, Silvia Sommerlath, who married the next day."
+    },
+    "sv": {
+      "text": "ABBA framförde \"Dancing Queen\" i svensk tv vid en gala för kung Carl XVI Gustaf kvällen före hans bröllop.",
+      "explanation": "Galan 1976 hyllade kungen och hans blivande drottning Silvia Sommerlath, som gifte sig dagen därpå."
+    }
+  },
+  {
+    "id": "ent-085",
+    "category": "entertainment",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 42,
+    "reference_num": 50,
+    "unit": "years",
+    "source_url": "https://en.wikipedia.org/wiki/Elvis_Presley",
+    "en": {
+      "text": "How old was Elvis Presley when he died?",
+      "explanation": "He was born in January 1935 and died at Graceland in Memphis in August 1977, aged 42."
+    },
+    "sv": {
+      "text": "Hur gammal blev Elvis Presley?",
+      "explanation": "Han föddes i januari 1935 och dog på Graceland i Memphis i augusti 1977, 42 år gammal."
+    }
+  },
+  {
+    "id": "ent-086",
+    "category": "entertainment",
+    "type": "ballpark",
+    "difficulty": 1,
+    "answer_num": 1977,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1960,
+    "max": 1995,
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "en": {
+      "text": "In which year did the first Star Wars film reach cinemas?",
+      "explanation": "It opened in the US in May 1977, but Swedish audiences had to wait until December that year."
+    },
+    "sv": {
+      "text": "Vilket år gick den första Stjärnornas krig-filmen upp på bio?",
+      "explanation": "Den hade premiär i USA i maj 1977, men svensk publik fick vänta till december samma år."
+    }
+  },
+  {
+    "id": "ent-087",
+    "category": "entertainment",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 221,
+    "reference_num": 180,
+    "unit": "minutes",
+    "source_url": "https://en.wikipedia.org/wiki/Gone_with_the_Wind_(film)",
+    "en": {
+      "text": "How long is the film Gone with the Wind (1939), not counting overture and intermission?",
+      "explanation": "The film itself runs 221 minutes. With overture, intermission and exit music it reaches almost four hours."
+    },
+    "sv": {
+      "text": "Hur lång är filmen Borta med vinden (1939), utan uvertyr och paus?",
+      "explanation": "Själva filmen är 221 minuter. Med uvertyr, paus och utgångsmusik blir det nästan fyra timmar."
+    }
+  },
+  {
+    "id": "ent-088",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Marilyn_Monroe",
+    "en": {
+      "text": "Which of these was Marilyn Monroe's birth name?",
+      "options": [
+        "Frances Gumm",
+        "Lucille LeSueur",
+        "Doris Kappelhoff",
+        "Norma Jeane Mortenson"
+      ],
+      "explanation": "She was born in Los Angeles in 1926. The other names belong to Judy Garland, Joan Crawford and Doris Day."
+    },
+    "sv": {
+      "text": "Vilket av dessa var Marilyn Monroes födelsenamn?",
+      "options": [
+        "Frances Gumm",
+        "Lucille LeSueur",
+        "Doris Kappelhoff",
+        "Norma Jeane Mortenson"
+      ],
+      "explanation": "Hon föddes i Los Angeles 1926. De andra namnen tillhör Judy Garland, Joan Crawford och Doris Day."
+    }
+  },
+  {
+    "id": "ent-089",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Pulp_Fiction",
+    "en": {
+      "text": "Quentin Tarantino's Pulp Fiction won the Oscar for Best Picture.",
+      "explanation": "False. Forrest Gump won Best Picture that year. Pulp Fiction won the Palme d'Or at Cannes in 1994 and received seven Oscar nominations."
+    },
+    "sv": {
+      "text": "Quentin Tarantinos Pulp Fiction vann Oscar för bästa film.",
+      "explanation": "Falskt. Forrest Gump vann bästa film det året. Pulp Fiction vann Guldpalmen i Cannes 1994 och fick sju Oscarsnomineringar."
+    }
+  },
+  {
+    "id": "ent-090",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Schindler's_List",
+    "en": {
+      "text": "Steven Spielberg shot Schindler's List (1993) in colour.",
+      "explanation": "False. It is almost entirely black and white, because he wanted it to feel like documentary footage of the era. A girl in a red coat is one of the few touches of colour."
+    },
+    "sv": {
+      "text": "Steven Spielberg spelade in Schindler's List (1993) i färg.",
+      "explanation": "Falskt. Den är nästan helt svartvit, eftersom han ville att den skulle kännas som dokumentärfilm från tiden. En flicka i röd kappa är ett av få färginslag."
+    }
+  },
+  {
+    "id": "ent-091",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Tom_Hanks",
+    "en": {
+      "text": "Tom Hanks won back-to-back Best Actor Oscars for Philadelphia and which film?",
+      "options": [
+        "Forrest Gump",
+        "Cast Away",
+        "Saving Private Ryan",
+        "Big"
+      ],
+      "explanation": "He won for Philadelphia (1993) and then for Forrest Gump (1994), in consecutive years."
+    },
+    "sv": {
+      "text": "Tom Hanks vann Oscar för bästa manliga huvudroll två år i rad, för Philadelphia och vilken film?",
+      "options": [
+        "Forrest Gump",
+        "Cast Away",
+        "Rädda menige Ryan",
+        "Big"
+      ],
+      "explanation": "Han vann för Philadelphia (1993) och sedan för Forrest Gump (1994), två år i följd."
+    }
+  },
+  {
+    "id": "ent-092",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Elton_John",
+    "en": {
+      "text": "What was Elton John's name at birth?",
+      "options": [
+        "Gordon Sumner",
+        "Paul Hewson",
+        "Reginald Dwight",
+        "David Jones"
+      ],
+      "explanation": "Reginald Kenneth Dwight was born in 1947. The other names belong to Sting, Bono and David Bowie."
+    },
+    "sv": {
+      "text": "Vad hette Elton John när han föddes?",
+      "options": [
+        "Gordon Sumner",
+        "Paul Hewson",
+        "Reginald Dwight",
+        "David Jones"
+      ],
+      "explanation": "Reginald Kenneth Dwight föddes 1947. De andra namnen tillhör Sting, Bono och David Bowie."
+    }
+  },
+  {
+    "id": "ent-093",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Johnny_Logan_(singer)",
+    "en": {
+      "text": "Ireland's Johnny Logan won Eurovision twice as a singer. In what role did he win it a third time?",
+      "options": [
+        "Conductor",
+        "Songwriter",
+        "Host",
+        "Producer"
+      ],
+      "explanation": "He wrote \"Why Me?\" for Linda Martin, which won for Ireland in 1992."
+    },
+    "sv": {
+      "text": "Irländaren Johnny Logan vann Eurovision två gånger som sångare. I vilken roll vann han en tredje gång?",
+      "options": [
+        "Dirigent",
+        "Låtskrivare",
+        "Programledare",
+        "Producent"
+      ],
+      "explanation": "Han skrev \"Why Me?\" åt Linda Martin, som vann för Irland 1992."
+    }
+  },
+  {
+    "id": "ent-094",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest",
+    "en": {
+      "text": "Loreen's win in 2023 brought Sweden level with Ireland on seven Eurovision victories each.",
+      "explanation": "It was Loreen's second win, after 2012, making her the first woman to win the contest twice."
+    },
+    "sv": {
+      "text": "Loreens seger 2023 gjorde att Sverige kom ikapp Irland med sju Eurovision-segrar var.",
+      "explanation": "Det var Loreens andra seger, efter 2012, och hon blev den första kvinnan som vunnit tävlingen två gånger."
+    }
+  },
+  {
+    "id": "ent-095",
+    "category": "entertainment",
+    "type": "ballpark",
+    "difficulty": 1,
+    "answer_num": 1974,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1958,
+    "max": 1992,
+    "source_url": "https://en.wikipedia.org/wiki/Waterloo_(ABBA_song)",
+    "en": {
+      "text": "In which year did ABBA win Eurovision with \"Waterloo\"?",
+      "explanation": "They won in 1974 at the Dome in Brighton, England, then partied in the Napoleon suite of the Grand Brighton Hotel."
+    },
+    "sv": {
+      "text": "Vilket år vann ABBA Eurovision med \"Waterloo\"?",
+      "explanation": "De vann 1974 i Brighton Dome i England och festade sedan i Napoleonsviten på Grand Brighton Hotel."
+    }
+  },
+  {
+    "id": "ent-096",
+    "category": "entertainment",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 5.9,
+    "reference_num": 4.5,
+    "unit": "minutes",
+    "source_url": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody",
+    "en": {
+      "text": "How long is Queen's single \"Bohemian Rhapsody\"?",
+      "explanation": "It runs 5 minutes 55 seconds, far longer than a normal single in 1975, yet it became a huge hit."
+    },
+    "sv": {
+      "text": "Hur lång är Queens singel \"Bohemian Rhapsody\"?",
+      "explanation": "Den är 5 minuter och 55 sekunder, mycket längre än en vanlig singel 1975, men blev ändå en jättehit."
+    }
+  },
+  {
+    "id": "ent-097",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/I_Will_Always_Love_You",
+    "en": {
+      "text": "\"I Will Always Love You\" was first written for Whitney Houston's film The Bodyguard.",
+      "explanation": "False. Dolly Parton wrote it and released it in 1974. Houston's cover for The Bodyguard (1992) became one of the best-selling singles ever."
+    },
+    "sv": {
+      "text": "\"I Will Always Love You\" skrevs ursprungligen för Whitney Houstons film Bodyguard.",
+      "explanation": "Falskt. Dolly Parton skrev den och släppte den 1974. Houstons version till Bodyguard (1992) blev en av de mest sålda singlarna någonsin."
+    }
+  },
+  {
+    "id": "ent-098",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Hallelujah_(Leonard_Cohen_song)",
+    "en": {
+      "text": "Who wrote and first recorded the much-covered song \"Hallelujah\"?",
+      "options": [
+        "Leonard Cohen",
+        "Jeff Buckley",
+        "Bob Dylan",
+        "Paul Simon"
+      ],
+      "explanation": "Cohen released it in 1984. It took off later through John Cale's cover, which inspired Jeff Buckley's 1994 version."
+    },
+    "sv": {
+      "text": "Vem skrev och spelade först in den flitigt covrade låten \"Hallelujah\"?",
+      "options": [
+        "Leonard Cohen",
+        "Jeff Buckley",
+        "Bob Dylan",
+        "Paul Simon"
+      ],
+      "explanation": "Cohen släppte den 1984. Den lyfte först senare via John Cales cover, som inspirerade Jeff Buckleys version från 1994."
+    }
+  },
+  {
+    "id": "ent-099",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Shrek",
+    "en": {
+      "text": "Toy Story won the very first Oscar for Best Animated Feature.",
+      "explanation": "False. The award was first given in 2002, to Shrek, which beat Monsters, Inc. and Jimmy Neutron: Boy Genius. Toy Story (1995) came out before the category existed."
+    },
+    "sv": {
+      "text": "Toy Story vann den allra första Oscarn för bästa animerade film.",
+      "explanation": "Falskt. Priset delades ut första gången 2002, till Shrek, som slog Monsters, Inc. och Jimmy Neutron. Toy Story (1995) kom innan kategorin fanns."
+    }
+  },
+  {
+    "id": "ent-100",
+    "category": "entertainment",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 7,
+    "reference_num": 3,
+    "unit": "count",
+    "source_url": "https://en.wikipedia.org/wiki/Tom_and_Jerry",
+    "en": {
+      "text": "How many Oscars for Best Animated Short did the Tom and Jerry cartoons win?",
+      "explanation": "Hanna and Barbera's cat-and-mouse shorts won seven, tying with Disney's Silly Symphonies for the most."
+    },
+    "sv": {
+      "text": "Hur många Oscar för bästa animerade kortfilm vann Tom och Jerry?",
+      "explanation": "Hanna och Barberas katt-och-råtta-filmer vann sju, lika många som Disneys Silly Symphonies."
+    }
+  },
+  {
+    "id": "ent-101",
+    "category": "entertainment",
+    "type": "ballpark",
+    "difficulty": 1,
+    "answer_num": 1996,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1982,
+    "max": 2012,
+    "source_url": "https://en.wikipedia.org/wiki/Wannabe_(song)",
+    "en": {
+      "text": "In which year did the Spice Girls release their debut single \"Wannabe\"?",
+      "explanation": "\"Wannabe\" came out in 1996 as their debut single, from the album Spice."
+    },
+    "sv": {
+      "text": "Vilket år släppte Spice Girls debutsingeln \"Wannabe\"?",
+      "explanation": "\"Wannabe\" kom 1996 som gruppens debutsingel, från albumet Spice."
+    }
+  },
+  {
+    "id": "ent-102",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/The_Shining_(film)",
+    "en": {
+      "text": "Stanley Kubrick's The Shining is based on a novel by which author?",
+      "options": [
+        "Stephen King",
+        "Dean Koontz",
+        "Anne Rice",
+        "Thomas Harris"
+      ],
+      "explanation": "Jack Nicholson and Shelley Duvall starred. King was famously unhappy with Kubrick's version."
+    },
+    "sv": {
+      "text": "Stanley Kubricks The Shining bygger på en roman av vilken författare?",
+      "options": [
+        "Stephen King",
+        "Dean Koontz",
+        "Anne Rice",
+        "Thomas Harris"
+      ],
+      "explanation": "Jack Nicholson och Shelley Duvall spelade huvudrollerna. King var känt missnöjd med Kubricks version."
+    }
+  },
+  {
+    "id": "ent-103",
+    "category": "entertainment",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1942,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1925,
+    "max": 1965,
+    "source_url": "https://en.wikipedia.org/wiki/Casablanca_(film)",
+    "en": {
+      "text": "In which year was Casablanca, with Humphrey Bogart and Ingrid Bergman, released?",
+      "explanation": "Casablanca came out in 1942, in the middle of the Second World War it depicts."
+    },
+    "sv": {
+      "text": "Vilket år kom Casablanca med Humphrey Bogart och Ingrid Bergman?",
+      "explanation": "Casablanca kom 1942, mitt under det andra världskrig som filmen skildrar."
+    }
+  },
+  {
+    "id": "ent-104",
+    "category": "entertainment",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 1973,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1960,
+    "max": 1990,
+    "source_url": "https://en.wikipedia.org/wiki/Pink_Floyd",
+    "en": {
+      "text": "In which year did Pink Floyd release The Dark Side of the Moon?",
+      "explanation": "It came out in 1973 and, together with The Wall, has been inducted into the Grammy Hall of Fame."
+    },
+    "sv": {
+      "text": "Vilket år släppte Pink Floyd The Dark Side of the Moon?",
+      "explanation": "Den kom 1973 och har, liksom The Wall, valts in i Grammy Hall of Fame."
+    }
+  },
+  {
+    "id": "ent-105",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Måns_Zelmerlöw",
+    "en": {
+      "text": "With which song did Måns Zelmerlöw win Eurovision for Sweden in 2015?",
+      "options": [
+        "Euphoria",
+        "Fairytale",
+        "Heroes",
+        "Satellite"
+      ],
+      "explanation": "\"Heroes\" won Melodifestivalen first and then the contest in Vienna."
+    },
+    "sv": {
+      "text": "Med vilken låt vann Måns Zelmerlöw Eurovision för Sverige 2015?",
+      "options": [
+        "Euphoria",
+        "Fairytale",
+        "Heroes",
+        "Satellite"
+      ],
+      "explanation": "\"Heroes\" vann först Melodifestivalen och sedan tävlingen i Wien."
+    }
+  },
+  {
+    "id": "ent-106",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Lose_Yourself",
+    "en": {
+      "text": "Eminem's \"Lose Yourself\" from 8 Mile was the first hip-hop song to win the Oscar for Best Original Song.",
+      "explanation": "It won at the 2003 ceremony. Eminem later performed the song as a surprise at the Oscars in 2020."
+    },
+    "sv": {
+      "text": "Eminems \"Lose Yourself\" från 8 Mile var den första hiphoplåten som vann Oscar för bästa originalsång.",
+      "explanation": "Den vann vid galan 2003. Eminem framförde senare låten som en överraskning på Oscarsgalan 2020."
+    }
+  },
+  {
+    "id": "ent-107",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Moonwalk_(dance)",
+    "en": {
+      "text": "Michael Jackson made the moonwalk world-famous in 1983 while performing which song on TV?",
+      "options": [
+        "Thriller",
+        "Billie Jean",
+        "Beat It",
+        "Bad"
+      ],
+      "explanation": "He did it on the Motown 25 TV special, and the move became his trademark whenever he sang \"Billie Jean\"."
+    },
+    "sv": {
+      "text": "Michael Jackson gjorde moonwalken världsberömd 1983 när han framförde vilken låt i tv?",
+      "options": [
+        "Thriller",
+        "Billie Jean",
+        "Beat It",
+        "Bad"
+      ],
+      "explanation": "Det skedde i tv-specialen Motown 25, och steget blev hans kännetecken varje gång han sjöng \"Billie Jean\"."
+    }
+  },
+  {
+    "id": "ent-108",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Carola_Häggkvist",
+    "en": {
+      "text": "With which song did Carola win Eurovision for Sweden in 1991?",
+      "options": [
+        "Fångad av en stormvind",
+        "Främling",
+        "Invincible",
+        "Diggi-Loo Diggi-Ley"
+      ],
+      "explanation": "It was her second Eurovision. She came third in 1983 with \"Främling\" and fifth in 2006 with \"Invincible\"."
+    },
+    "sv": {
+      "text": "Med vilken låt vann Carola Eurovision för Sverige 1991?",
+      "options": [
+        "Fångad av en stormvind",
+        "Främling",
+        "Invincible",
+        "Diggi-Loo Diggi-Ley"
+      ],
+      "explanation": "Det var hennes andra Eurovision. Hon kom trea 1983 med \"Främling\" och femma 2006 med \"Invincible\"."
+    }
+  },
+  {
+    "id": "ent-109",
+    "category": "entertainment",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Thriller_(album)",
+    "en": {
+      "text": "Michael Jackson's Thriller is regarded as the best-selling album of all time.",
+      "explanation": "It is estimated to have sold about 70 million copies worldwide, and held the title already by early 1984."
+    },
+    "sv": {
+      "text": "Michael Jacksons Thriller räknas som det mest sålda albumet genom tiderna.",
+      "explanation": "Det beräknas ha sålt omkring 70 miljoner exemplar i världen och hade titeln redan i början av 1984."
+    }
+  },
+  {
+    "id": "ent-110",
+    "category": "entertainment",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_(film_series)",
+    "en": {
+      "text": "In which country were Peter Jackson's Lord of the Rings films shot?",
+      "options": [
+        "Ireland",
+        "Iceland",
+        "New Zealand",
+        "Canada"
+      ],
+      "explanation": "All three films were shot back to back in Jackson's home country, from October 1999 to December 2000."
+    },
+    "sv": {
+      "text": "I vilket land spelades Peter Jacksons Sagan om ringen-filmer in?",
+      "options": [
+        "Irland",
+        "Island",
+        "Nya Zeeland",
+        "Kanada"
+      ],
+      "explanation": "Alla tre filmerna spelades in i ett svep i Jacksons hemland, från oktober 1999 till december 2000."
+    }
+  },
+  {
+    "id": "ent-111",
+    "category": "entertainment",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 13.7,
+    "reference_num": 8,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/Hollywood_Sign",
+    "en": {
+      "text": "How tall are the letters of the Hollywood sign?",
+      "explanation": "Each letter is about 13.7 m (45 feet) tall, and the whole sign is about 137 m long."
+    },
+    "sv": {
+      "text": "Hur höga är bokstäverna i Hollywoodskylten?",
+      "explanation": "Varje bokstav är ungefär 13,7 meter hög, och hela skylten är omkring 137 meter lång."
+    }
+  }
+]

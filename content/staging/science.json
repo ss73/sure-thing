@@ -1,0 +1,2592 @@
+[
+  {
+    "id": "sci-001",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Femur",
+    "en": {
+      "text": "Which is the longest bone in the human body?",
+      "options": [
+        "Tibia",
+        "Femur",
+        "Humerus",
+        "Fibula"
+      ],
+      "explanation": "The femur, or thigh bone, is also the thickest bone in the body, and its length is about a quarter of a person's height."
+    },
+    "sv": {
+      "text": "Vilket är människokroppens längsta ben?",
+      "options": [
+        "Skenbenet",
+        "Lårbenet",
+        "Överarmsbenet",
+        "Vadbenet"
+      ],
+      "explanation": "Lårbenet är också kroppens tjockaste ben, och dess längd motsvarar ungefär en fjärdedel av kroppslängden."
+    }
+  },
+  {
+    "id": "sci-002",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Stapes",
+    "en": {
+      "text": "The smallest bone in the human body sits where?",
+      "options": [
+        "In the toe",
+        "In the nose",
+        "In the middle ear",
+        "In the wrist"
+      ],
+      "explanation": "The stapes, or stirrup, is about 3 mm long and passes sound vibrations on to the inner ear."
+    },
+    "sv": {
+      "text": "Var sitter människokroppens minsta ben?",
+      "options": [
+        "I tån",
+        "I näsan",
+        "I mellanörat",
+        "I handleden"
+      ],
+      "explanation": "Stigbygeln är bara cirka 3 mm lång och för ljudvibrationerna vidare till innerörat."
+    }
+  },
+  {
+    "id": "sci-003",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Liver",
+    "en": {
+      "text": "Which is the largest internal organ in the human body?",
+      "options": [
+        "Liver",
+        "Brain",
+        "Lungs",
+        "Small intestine"
+      ],
+      "explanation": "It is the heaviest internal organ, typically 1–2 kg in an adult, and also the body's largest gland."
+    },
+    "sv": {
+      "text": "Vilket är människokroppens största inre organ?",
+      "options": [
+        "Levern",
+        "Hjärnan",
+        "Lungorna",
+        "Tunntarmen"
+      ],
+      "explanation": "Den är det tyngsta inre organet, oftast 1–2 kg hos en vuxen, och dessutom kroppens största körtel."
+    }
+  },
+  {
+    "id": "sci-004",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Tooth_enamel",
+    "en": {
+      "text": "What is the hardest substance in the human body?",
+      "options": [
+        "Thigh bone",
+        "Fingernail",
+        "Tooth enamel",
+        "Skull bone"
+      ],
+      "explanation": "Enamel is about 96% mineral and contains no cells, so beyond minor remineralisation the body cannot repair it."
+    },
+    "sv": {
+      "text": "Vilket är det hårdaste ämnet i människokroppen?",
+      "options": [
+        "Lårbenet",
+        "Nagelsubstans",
+        "Tandemalj",
+        "Skallbenet"
+      ],
+      "explanation": "Emalj består till cirka 96 procent av mineral och saknar celler, så utöver en viss remineralisering kan kroppen inte laga den."
+    }
+  },
+  {
+    "id": "sci-005",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Scurvy",
+    "en": {
+      "text": "Sailors on long voyages once suffered from scurvy. Lack of which vitamin causes it?",
+      "options": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin B12"
+      ],
+      "explanation": "It takes at least a month with almost no vitamin C before symptoms appear. Sailors learned that oranges, lemons and limes cured it long before anyone knew why."
+    },
+    "sv": {
+      "text": "Sjömän på långa resor drabbades förr av skörbjugg. Brist på vilket vitamin orsakar sjukdomen?",
+      "options": [
+        "A-vitamin",
+        "C-vitamin",
+        "D-vitamin",
+        "B12-vitamin"
+      ],
+      "explanation": "Det tar minst en månad nästan helt utan C-vitamin innan symtomen kommer. Sjömännen lärde sig att apelsiner, citroner och limefrukter botade sjukdomen långt innan någon förstod varför."
+    }
+  },
+  {
+    "id": "sci-006",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Blood_type",
+    "en": {
+      "text": "Which blood type is known as the universal donor for red blood cells?",
+      "options": [
+        "AB positive",
+        "A negative",
+        "B positive",
+        "O negative"
+      ],
+      "explanation": "O negative red cells carry no A, B or RhD antigens, so almost anyone can receive them in an emergency."
+    },
+    "sv": {
+      "text": "Vilken blodgrupp kallas universalgivare för röda blodkroppar?",
+      "options": [
+        "AB positiv",
+        "A negativ",
+        "B positiv",
+        "O negativ"
+      ],
+      "explanation": "Röda blodkroppar av typ O negativ saknar A-, B- och RhD-antigen, så nästan alla kan få dem i ett akutläge."
+    }
+  },
+  {
+    "id": "sci-007",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Lung",
+    "en": {
+      "text": "The right lung has three lobes. How many does the left lung have?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "explanation": "The left lung is smaller because it shares space in the chest with the heart."
+    },
+    "sv": {
+      "text": "Högra lungan har tre lober. Hur många har den vänstra?",
+      "options": [
+        "En",
+        "Två",
+        "Tre",
+        "Fyra"
+      ],
+      "explanation": "Vänstra lungan är mindre eftersom den delar utrymmet i bröstkorgen med hjärtat."
+    }
+  },
+  {
+    "id": "sci-008",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Karyotype",
+    "en": {
+      "text": "How many chromosomes are there in a normal human body cell?",
+      "options": [
+        "23",
+        "46",
+        "48",
+        "64"
+      ],
+      "explanation": "Humans have 23 pairs, one set inherited from each parent."
+    },
+    "sv": {
+      "text": "Hur många kromosomer finns det i en vanlig mänsklig kroppscell?",
+      "options": [
+        "23",
+        "46",
+        "48",
+        "64"
+      ],
+      "explanation": "Människan har 23 par, där den ena uppsättningen kommer från vardera föräldern."
+    }
+  },
+  {
+    "id": "sci-009",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Hydrochloric_acid",
+    "en": {
+      "text": "Which strong acid does your stomach produce to digest food?",
+      "options": [
+        "Hydrochloric acid",
+        "Sulfuric acid",
+        "Citric acid",
+        "Acetic acid"
+      ],
+      "explanation": "Gastric acid consists mainly of hydrochloric acid, the same strong acid used in labs and industry."
+    },
+    "sv": {
+      "text": "Vilken stark syra producerar magsäcken för att bryta ner maten?",
+      "options": [
+        "Saltsyra",
+        "Svavelsyra",
+        "Citronsyra",
+        "Ättiksyra"
+      ],
+      "explanation": "Magsyran består främst av saltsyra, samma starka syra som används i laboratorier och industri."
+    }
+  },
+  {
+    "id": "sci-010",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Penicillin",
+    "en": {
+      "text": "Who discovered penicillin after noticing mould killing bacteria in a dish?",
+      "options": [
+        "Louis Pasteur",
+        "Robert Koch",
+        "Alexander Fleming",
+        "Edward Jenner"
+      ],
+      "explanation": "Fleming made the discovery in 1928, from a mould of the Penicillium genus."
+    },
+    "sv": {
+      "text": "Vem upptäckte penicillinet efter att ha sett mögel döda bakterier i en odlingsskål?",
+      "options": [
+        "Louis Pasteur",
+        "Robert Koch",
+        "Alexander Fleming",
+        "Edward Jenner"
+      ],
+      "explanation": "Fleming gjorde upptäckten 1928, i ett mögel av släktet Penicillium."
+    }
+  },
+  {
+    "id": "sci-011",
+    "category": "science",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Ten_percent_of_the_brain_myth",
+    "en": {
+      "text": "Humans use only about 10% of their brains.",
+      "explanation": "A myth. Brain scans show that all parts of the brain are active, and damage to almost any area causes some loss of function."
+    },
+    "sv": {
+      "text": "Människan använder bara omkring 10 procent av hjärnan.",
+      "explanation": "En myt. Hjärnavbildning visar att alla delar av hjärnan är aktiva, och skador nästan var som helst ger något bortfall."
+    }
+  },
+  {
+    "id": "sci-012",
+    "category": "science",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Tongue_map",
+    "en": {
+      "text": "Different parts of the tongue are responsible for different tastes, such as sweet at the tip and bitter at the back.",
+      "explanation": "The 'tongue map' comes from a 1942 book that misrepresented a German study from 1901. All basic tastes can be sensed across the whole tongue."
+    },
+    "sv": {
+      "text": "Olika delar av tungan känner olika smaker, till exempel sött längst fram och beskt längst bak.",
+      "explanation": "Den så kallade tungkartan kommer från en bok från 1942 som återgav en tysk studie från 1901 fel. Alla grundsmaker kan kännas över hela tungan."
+    }
+  },
+  {
+    "id": "sci-013",
+    "category": "science",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Human_skeleton",
+    "en": {
+      "text": "A newborn baby has fewer bones than an adult.",
+      "explanation": "It's the other way around: a newborn has around 270 bones, and many of them fuse together during childhood."
+    },
+    "sv": {
+      "text": "Ett nyfött barn har färre ben i kroppen än en vuxen.",
+      "explanation": "Tvärtom: en nyfödd har runt 270 ben, och många av dem växer ihop under uppväxten."
+    }
+  },
+  {
+    "id": "sci-014",
+    "category": "science",
+    "type": "tf",
+    "difficulty": 3,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Human_microbiome",
+    "en": {
+      "text": "The bacteria in your body outnumber your own cells by about ten to one.",
+      "explanation": "The ten-to-one figure is an old, rough guess. Current estimates put microbial and human cells in the same order of magnitude, roughly even."
+    },
+    "sv": {
+      "text": "Bakterierna i kroppen är ungefär tio gånger fler än kroppens egna celler.",
+      "explanation": "Siffran tio till ett är en gammal grov gissning. Dagens uppskattningar visar att mikrobceller och kroppsceller är ungefär lika många."
+    }
+  },
+  {
+    "id": "sci-015",
+    "category": "science",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 115,
+    "reference_num": 200,
+    "unit": "days",
+    "source_url": "https://en.wikipedia.org/wiki/Red_blood_cell",
+    "en": {
+      "text": "How long does a human red blood cell typically live?",
+      "explanation": "About 100 to 120 days. An adult makes around 2.4 million new red blood cells every second."
+    },
+    "sv": {
+      "text": "Hur länge lever en röd blodkropp hos människan normalt?",
+      "explanation": "Ungefär 100 till 120 dagar. En vuxen bildar omkring 2,4 miljoner nya röda blodkroppar varje sekund."
+    }
+  },
+  {
+    "id": "sci-016",
+    "category": "science",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 20,
+    "reference_num": 5,
+    "unit": "percent",
+    "source_url": "https://en.wikipedia.org/wiki/Human_brain",
+    "en": {
+      "text": "The brain is about 2% of body weight. What share of the body's resting energy does it use?",
+      "explanation": "Up to about 20%, more than any other organ."
+    },
+    "sv": {
+      "text": "Hjärnan står för cirka 2 procent av kroppsvikten. Hur stor andel av kroppens energi i vila förbrukar den?",
+      "explanation": "Upp till ungefär 20 procent, mer än något annat organ."
+    }
+  },
+  {
+    "id": "sci-017",
+    "category": "science",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 86000000000,
+    "unit": "count",
+    "scale": "log",
+    "min": 100000000,
+    "max": 10000000000000,
+    "source_url": "https://en.wikipedia.org/wiki/Human_brain",
+    "en": {
+      "text": "Roughly how many neurons are there in an adult human brain?",
+      "explanation": "About 86 billion, and around the same number of other, non-neuron cells."
+    },
+    "sv": {
+      "text": "Ungefär hur många nervceller finns det i en vuxen människas hjärna?",
+      "explanation": "Omkring 86 miljarder, och ungefär lika många andra celler."
+    }
+  },
+  {
+    "id": "sci-018",
+    "category": "science",
+    "type": "ballpark",
+    "difficulty": 1,
+    "answer_num": 206,
+    "unit": "count",
+    "scale": "linear",
+    "min": 50,
+    "max": 400,
+    "source_url": "https://en.wikipedia.org/wiki/Human_skeleton",
+    "en": {
+      "text": "How many bones are there in an adult human skeleton?",
+      "explanation": "Around 206, not counting the small extra bones that some people have."
+    },
+    "sv": {
+      "text": "Hur många ben finns det i en vuxen människas skelett?",
+      "explanation": "Ungefär 206, om man inte räknar de små extra ben som vissa människor har."
+    }
+  },
+  {
+    "id": "sci-019",
+    "category": "science",
+    "type": "ballpark",
+    "difficulty": 1,
+    "answer_num": 32,
+    "unit": "count",
+    "scale": "linear",
+    "min": 10,
+    "max": 60,
+    "source_url": "https://en.wikipedia.org/wiki/Human_tooth",
+    "en": {
+      "text": "How many teeth does a full adult set have, including wisdom teeth?",
+      "explanation": "32. Children have only 20 milk teeth."
+    },
+    "sv": {
+      "text": "Hur många tänder har en vuxen med full uppsättning, visdomständerna inräknade?",
+      "explanation": "32. Barn har bara 20 mjölktänder."
+    }
+  },
+  {
+    "id": "sci-020",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Octopus",
+    "en": {
+      "text": "How many hearts does an octopus have?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Eight"
+      ],
+      "explanation": "Two hearts pump blood through the gills and a third pumps it round the body. Its blood is blue, thanks to copper-based haemocyanin."
+    },
+    "sv": {
+      "text": "Hur många hjärtan har en åttaarmad bläckfisk?",
+      "options": [
+        "Ett",
+        "Två",
+        "Tre",
+        "Åtta"
+      ],
+      "explanation": "Två hjärtan pumpar blod genom gälarna och ett tredje pumpar runt det i kroppen. Blodet är blått tack vare kopparhaltigt hemocyanin."
+    }
+  },
+  {
+    "id": "sci-021",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Platypus",
+    "en": {
+      "text": "Which of these mammals lays eggs?",
+      "options": [
+        "Platypus",
+        "Armadillo",
+        "Pangolin",
+        "Sloth"
+      ],
+      "explanation": "The platypus and the four species of echidna are the only living mammals that lay eggs."
+    },
+    "sv": {
+      "text": "Vilket av dessa däggdjur lägger ägg?",
+      "options": [
+        "Näbbdjur",
+        "Bälta",
+        "Myrkott",
+        "Sengångare"
+      ],
+      "explanation": "Näbbdjuret och de fyra arterna av myrpiggsvin är de enda nu levande däggdjur som lägger ägg."
+    }
+  },
+  {
+    "id": "sci-022",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Wombat",
+    "en": {
+      "text": "Which animal is famous for producing cube-shaped droppings?",
+      "options": [
+        "Koala",
+        "Kangaroo",
+        "Tasmanian devil",
+        "Wombat"
+      ],
+      "explanation": "Wombats leave the cubes on rocks and logs to mark territory, and the flat sides stop them rolling away."
+    },
+    "sv": {
+      "text": "Vilket djur är känt för att bajsa kubformade spillningar?",
+      "options": [
+        "Koala",
+        "Känguru",
+        "Pungdjävul",
+        "Vombat"
+      ],
+      "explanation": "Vombaten lägger kuberna på stenar och stockar för att märka revir, och de platta sidorna gör att de inte rullar iväg."
+    }
+  },
+  {
+    "id": "sci-023",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Fingerprint",
+    "en": {
+      "text": "Which animal has fingerprints so similar to human ones that they are hard to tell apart?",
+      "options": [
+        "Chimpanzee",
+        "Koala",
+        "Raccoon",
+        "Gorilla"
+      ],
+      "explanation": "Even under an electron microscope, koala prints can be hard to tell from human ones. Ridged fingertips help both species grip."
+    },
+    "sv": {
+      "text": "Vilket djur har fingeravtryck så lika människans att de är svåra att skilja åt?",
+      "options": [
+        "Schimpans",
+        "Koala",
+        "Tvättbjörn",
+        "Gorilla"
+      ],
+      "explanation": "Även i elektronmikroskop kan koalans avtryck vara svåra att skilja från människans. Fingrarnas räfflor ger båda arterna bättre grepp."
+    }
+  },
+  {
+    "id": "sci-024",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/European_eel",
+    "en": {
+      "text": "European eels from Swedish lakes swim thousands of kilometres to spawn. Where?",
+      "options": [
+        "The Black Sea",
+        "Off Iceland",
+        "The Sargasso Sea",
+        "The Bay of Biscay"
+      ],
+      "explanation": "The trip from Europe is about 6,500 km, and nobody has yet managed to breed eels at scale in captivity."
+    },
+    "sv": {
+      "text": "Ål från svenska sjöar simmar tusentals kilometer för att leka. Vart?",
+      "options": [
+        "Svarta havet",
+        "Utanför Island",
+        "Sargassohavet",
+        "Biscayabukten"
+      ],
+      "explanation": "Resan från Europa är omkring 6 500 km, och ingen har ännu lyckats föda upp ål i stor skala i fångenskap."
+    }
+  },
+  {
+    "id": "sci-025",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Greenland_shark",
+    "en": {
+      "text": "Which vertebrate is thought to have the longest lifespan, possibly several centuries?",
+      "options": [
+        "Greenland shark",
+        "Bowhead whale",
+        "Galápagos tortoise",
+        "Koi carp"
+      ],
+      "explanation": "One study estimated its oldest shark at between about 272 and 510 years old."
+    },
+    "sv": {
+      "text": "Vilket ryggradsdjur tros leva längst, kanske i flera hundra år?",
+      "options": [
+        "Håkäring",
+        "Grönlandsval",
+        "Galápagossköldpadda",
+        "Koikarp"
+      ],
+      "explanation": "En studie uppskattade att den äldsta undersökta håkäringen var mellan ungefär 272 och 510 år gammal."
+    }
+  },
+  {
+    "id": "sci-026",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Cuckoo",
+    "en": {
+      "text": "Which bird is famous for laying its eggs in other birds' nests?",
+      "options": [
+        "Magpie",
+        "Woodpecker",
+        "Swallow",
+        "Cuckoo"
+      ],
+      "explanation": "This habit, called brood parasitism, gave English the words 'cuckoo's egg' and 'cuckold'."
+    },
+    "sv": {
+      "text": "Vilken fågel är känd för att lägga sina ägg i andra fåglars bon?",
+      "options": [
+        "Skata",
+        "Hackspett",
+        "Svala",
+        "Gök"
+      ],
+      "explanation": "Beteendet kallas boparasitism, och fosterföräldrarna får föda upp gökens unge."
+    }
+  },
+  {
+    "id": "sci-027",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Seahorse",
+    "en": {
+      "text": "In which animal does the male become pregnant and give birth?",
+      "options": [
+        "Penguin",
+        "Seahorse",
+        "Octopus",
+        "Frog"
+      ],
+      "explanation": "The female deposits up to 1,500 eggs in the male's brood pouch, and he carries them for up to about six weeks."
+    },
+    "sv": {
+      "text": "Hos vilket djur är det hanen som blir dräktig och föder ungarna?",
+      "options": [
+        "Pingvin",
+        "Sjöhäst",
+        "Bläckfisk",
+        "Groda"
+      ],
+      "explanation": "Honan lägger upp till 1 500 ägg i hanens yngelficka, och han bär dem i upp till ungefär sex veckor."
+    }
+  },
+  {
+    "id": "sci-028",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Mosquito",
+    "en": {
+      "text": "Which animal kills the most people each year?",
+      "options": [
+        "Shark",
+        "Snake",
+        "Crocodile",
+        "Mosquito"
+      ],
+      "explanation": "By spreading malaria, dengue and other diseases, mosquitoes cause over a million deaths a year."
+    },
+    "sv": {
+      "text": "Vilket djur dödar flest människor varje år?",
+      "options": [
+        "Haj",
+        "Orm",
+        "Krokodil",
+        "Mygga"
+      ],
+      "explanation": "Genom att sprida malaria, dengue och andra sjukdomar orsakar myggor över en miljon dödsfall om året."
+    }
+  },
+  {
+    "id": "sci-029",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Sea_otter",
+    "en": {
+      "text": "Which animal has the densest fur of any animal?",
+      "options": [
+        "Arctic fox",
+        "Musk ox",
+        "Sea otter",
+        "Chinchilla"
+      ],
+      "explanation": "Sea otters have no blubber, so they rely on fur with up to about 150,000 hairs per square centimetre."
+    },
+    "sv": {
+      "text": "Vilket djur har den tätaste pälsen av alla djur?",
+      "options": [
+        "Fjällräv",
+        "Myskoxe",
+        "Havsutter",
+        "Chinchilla"
+      ],
+      "explanation": "Havsuttern saknar späcklager och förlitar sig i stället på en päls med upp till ungefär 150 000 hårstrån per kvadratcentimeter."
+    }
+  },
+  {
+    "id": "sci-030",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Turritopsis_dohrnii",
+    "en": {
+      "text": "The so-called 'immortal' animal that can revert to an earlier life stage is a kind of what?",
+      "options": [
+        "Sponge",
+        "Jellyfish",
+        "Sea urchin",
+        "Flatworm"
+      ],
+      "explanation": "After reaching sexual maturity, Turritopsis dohrnii can turn back into a polyp and start its life cycle again."
+    },
+    "sv": {
+      "text": "Det så kallade odödliga djuret som kan gå tillbaka till ett tidigare livsstadium är en sorts vad?",
+      "options": [
+        "Svampdjur",
+        "Manet",
+        "Sjöborre",
+        "Plattmask"
+      ],
+      "explanation": "Även efter att ha blivit könsmogen kan Turritopsis dohrnii förvandlas tillbaka till en polyp och börja om sin livscykel."
+    }
+  },
+  {
+    "id": "sci-031",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Moose",
+    "en": {
+      "text": "What is the largest living species of deer?",
+      "options": [
+        "Red deer",
+        "Reindeer",
+        "Moose",
+        "Wapiti"
+      ],
+      "explanation": "The largest subspecies, the Alaskan moose, can stand over 2.1 metres at the shoulder."
+    },
+    "sv": {
+      "text": "Vilken är den största nu levande hjortarten?",
+      "options": [
+        "Kronhjort",
+        "Ren",
+        "Älg",
+        "Wapiti"
+      ],
+      "explanation": "Den största underarten, alaskaälgen, kan ha en mankhöjd på över 2,1 meter."
+    }
+  },
+  {
+    "id": "sci-032",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Arctic_tern",
+    "en": {
+      "text": "Which bird makes the longest known annual migration, from the Arctic to the Antarctic and back?",
+      "options": [
+        "Albatross",
+        "Arctic tern",
+        "Barn swallow",
+        "White stork"
+      ],
+      "explanation": "Terns nesting in Iceland and Greenland fly about 70,900 km a year on average, and get two summers every year."
+    },
+    "sv": {
+      "text": "Vilken fågel gör den längsta kända årliga flytten, från Arktis till Antarktis och tillbaka?",
+      "options": [
+        "Albatross",
+        "Silvertärna",
+        "Ladusvala",
+        "Vit stork"
+      ],
+      "explanation": "Silvertärnor som häckar på Island och Grönland flyger i snitt omkring 70 900 km om året och får två somrar varje år."
+    }
+  },
+  {
+    "id": "sci-033",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Rafflesia_arnoldii",
+    "en": {
+      "text": "Which plant has the largest single flower in the world, up to about a metre across?",
+      "options": [
+        "Rafflesia",
+        "Giant water lily",
+        "Sunflower",
+        "Magnolia"
+      ],
+      "explanation": "Rafflesia smells of rotting meat to attract flies, and has no leaves, stem or roots of its own: it is a parasite."
+    },
+    "sv": {
+      "text": "Vilken växt har världens största enskilda blomma, upp till ungefär en meter i diameter?",
+      "options": [
+        "Rafflesia",
+        "Jättenäckros",
+        "Solros",
+        "Magnolia"
+      ],
+      "explanation": "Rafflesian luktar ruttet kött för att locka flugor och saknar egna blad, stam och rötter: den är en parasit."
+    }
+  },
+  {
+    "id": "sci-034",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Mitochondrion",
+    "en": {
+      "text": "Which part of the cell produces most of its energy and is often called its powerhouse?",
+      "options": [
+        "Nucleus",
+        "Mitochondrion",
+        "Ribosome",
+        "Cell membrane"
+      ],
+      "explanation": "Mitochondria have their own DNA, similar to that of bacteria, because they descend from free-living microbes that merged with early cells."
+    },
+    "sv": {
+      "text": "Vilken del av cellen producerar det mesta av energin och kallas ofta cellens kraftverk?",
+      "options": [
+        "Cellkärnan",
+        "Mitokondrien",
+        "Ribosomen",
+        "Cellmembranet"
+      ],
+      "explanation": "Mitokondrierna har eget DNA som liknar bakteriers, eftersom de härstammar från frilevande mikrober som smälte samman med tidiga celler."
+    }
+  },
+  {
+    "id": "sci-035",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Uracil",
+    "en": {
+      "text": "Which base is found in RNA but not in DNA?",
+      "options": [
+        "Adenine",
+        "Guanine",
+        "Thymine",
+        "Uracil"
+      ],
+      "explanation": "In RNA, uracil takes the place of thymine and pairs with adenine."
+    },
+    "sv": {
+      "text": "Vilken kvävebas finns i RNA men inte i DNA?",
+      "options": [
+        "Adenin",
+        "Guanin",
+        "Tymin",
+        "Uracil"
+      ],
+      "explanation": "I RNA ersätter uracil tymin och parar sig med adenin."
+    }
+  },
+  {
+    "id": "sci-036",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Carl_Linnaeus",
+    "en": {
+      "text": "Which scientist established the two-part Latin naming system for species, as in Homo sapiens?",
+      "options": [
+        "Carl Linnaeus",
+        "Charles Darwin",
+        "Gregor Mendel",
+        "Jean-Baptiste Lamarck"
+      ],
+      "explanation": "The Swede Carl Linnaeus, known as the father of modern taxonomy, formalised the system in the 18th century."
+    },
+    "sv": {
+      "text": "Vilken forskare införde systemet med tvådelade latinska artnamn, som Homo sapiens?",
+      "options": [
+        "Carl von Linné",
+        "Charles Darwin",
+        "Gregor Mendel",
+        "Jean-Baptiste Lamarck"
+      ],
+      "explanation": "Carl von Linné, kallad den moderna taxonomins fader, gjorde systemet till standard på 1700-talet."
+    }
+  },
+  {
+    "id": "sci-037",
+    "category": "science",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_science,_technology,_and_mathematics",
+    "en": {
+      "text": "Bats are blind.",
+      "explanation": "No bat species is truly blind. Many use echolocation, but the large fruit bats have well-developed eyesight."
+    },
+    "sv": {
+      "text": "Fladdermöss är blinda.",
+      "explanation": "Ingen fladdermusart är verkligt blind. Många använder ekolokalisering, men flyghundarna har välutvecklad syn."
+    }
+  },
+  {
+    "id": "sci-038",
+    "category": "science",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Lemming",
+    "en": {
+      "text": "Lemmings regularly commit mass suicide by jumping off cliffs.",
+      "explanation": "A myth spread largely by the 1958 Disney film White Wilderness, where the filmmakers forced lemmings over a cliff."
+    },
+    "sv": {
+      "text": "Lämlar begår regelbundet massjälvmord genom att kasta sig ut för klippor.",
+      "explanation": "En myt som främst spreds av Disneyfilmen White Wilderness från 1958, där filmteamet själva tvingade lämlar ut över en klippkant."
+    }
+  },
+  {
+    "id": "sci-039",
+    "category": "science",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Flamingo",
+    "en": {
+      "text": "Flamingos get their pink colour from the food they eat.",
+      "explanation": "Beta-carotene and other pigments in their food colour the feathers. Captive flamingos can turn pale if their diet lacks it."
+    },
+    "sv": {
+      "text": "Flamingor får sin rosa färg från maten de äter.",
+      "explanation": "Betakaroten och andra färgämnen i födan färgar fjädrarna. Flamingor i fångenskap kan bli bleka om maten saknar dem."
+    }
+  },
+  {
+    "id": "sci-040",
+    "category": "science",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Banana",
+    "en": {
+      "text": "Botanically speaking, a banana is a berry.",
+      "explanation": "Botanists class the banana as a berry, sometimes described as a 'leathery berry', because the whole fruit develops from a single flower's ovary."
+    },
+    "sv": {
+      "text": "Botaniskt sett är en banan ett bär.",
+      "explanation": "Botaniker räknar bananen som ett bär, ibland kallat ett läderartat bär, eftersom hela frukten utvecklas ur en enda blommas fruktämne."
+    }
+  },
+  {
+    "id": "sci-041",
+    "category": "science",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Fungus",
+    "en": {
+      "text": "Fungi are more closely related to animals than to plants.",
+      "explanation": "Fungi were long studied as part of botany, but genetics shows they are closer to animals. Their cell walls are made of chitin, like insect shells."
+    },
+    "sv": {
+      "text": "Svampar är närmare släkt med djur än med växter.",
+      "explanation": "Svampar studerades länge inom botaniken, men genetiken visar att de står djuren närmare. Cellväggarna består av kitin, precis som insekters skal."
+    }
+  },
+  {
+    "id": "sci-042",
+    "category": "science",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 180,
+    "reference_num": 50,
+    "unit": "kg",
+    "source_url": "https://en.wikipedia.org/wiki/Blue_whale",
+    "en": {
+      "text": "How much did the heart of a stranded blue whale weigh when it was measured?",
+      "explanation": "About 180 kg, the largest heart known in any animal."
+    },
+    "sv": {
+      "text": "Hur mycket vägde hjärtat från en strandad blåval när det mättes?",
+      "explanation": "Ungefär 180 kg, det största hjärta som är känt hos något djur."
+    }
+  },
+  {
+    "id": "sci-043",
+    "category": "science",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 104,
+    "reference_num": 140,
+    "unit": "kmh",
+    "source_url": "https://en.wikipedia.org/wiki/Cheetah",
+    "en": {
+      "text": "What is the highest reliably measured running speed of a cheetah?",
+      "explanation": "The highest reliably measured speed is 104 km/h. A popular figure of 114 km/h turned out to come from a faulty measurement."
+    },
+    "sv": {
+      "text": "Vilken är den högsta tillförlitligt uppmätta löphastigheten hos en gepard?",
+      "explanation": "Den högsta tillförlitligt uppmätta farten är 104 km/h. En ofta citerad siffra på 114 km/h visade sig bygga på en felaktig mätning."
+    }
+  },
+  {
+    "id": "sci-044",
+    "category": "science",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 91,
+    "reference_num": 150,
+    "unit": "cm",
+    "source_url": "https://en.wikipedia.org/wiki/Bamboo",
+    "en": {
+      "text": "How much can some bamboo species grow in a single day?",
+      "explanation": "Growth rates of up to around 91 cm in 24 hours have been reported, making bamboo one of the fastest-growing plants."
+    },
+    "sv": {
+      "text": "Hur mycket kan vissa bambuarter växa på ett enda dygn?",
+      "explanation": "Man har rapporterat tillväxt på upp till cirka 91 cm på ett dygn, vilket gör bambu till en av de snabbast växande växterna."
+    }
+  },
+  {
+    "id": "sci-045",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Venus",
+    "en": {
+      "text": "Which is the hottest planet in the solar system?",
+      "options": [
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Jupiter"
+      ],
+      "explanation": "Venus is further from the Sun than Mercury, but its thick carbon dioxide atmosphere traps heat, giving surface temperatures around 464 °C."
+    },
+    "sv": {
+      "text": "Vilken är solsystemets varmaste planet?",
+      "options": [
+        "Merkurius",
+        "Venus",
+        "Mars",
+        "Jupiter"
+      ],
+      "explanation": "Venus ligger längre från solen än Merkurius, men den tjocka koldioxidatmosfären stänger inne värmen och ger yttemperaturer runt 464 °C."
+    }
+  },
+  {
+    "id": "sci-046",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Uranus",
+    "en": {
+      "text": "Which planet is tilted so far over that it essentially rolls around the Sun on its side?",
+      "options": [
+        "Saturn",
+        "Neptune",
+        "Mars",
+        "Uranus"
+      ],
+      "explanation": "During Uranus's 84-year orbit, each pole gets around 42 years of continuous sunlight followed by 42 years of darkness."
+    },
+    "sv": {
+      "text": "Vilken planet lutar så mycket att den i princip rullar runt solen på sidan?",
+      "options": [
+        "Saturnus",
+        "Neptunus",
+        "Mars",
+        "Uranus"
+      ],
+      "explanation": "Under Uranus 84 år långa varv runt solen får varje pol omkring 42 år av ständigt solljus följt av 42 år av mörker."
+    }
+  },
+  {
+    "id": "sci-047",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Mars",
+    "en": {
+      "text": "How many moons does Mars have?",
+      "options": [
+        "None",
+        "One",
+        "Two",
+        "Four"
+      ],
+      "explanation": "Phobos and Deimos are small and irregularly shaped. One theory says Phobos is the remnant of an ancient ring around Mars."
+    },
+    "sv": {
+      "text": "Hur många månar har Mars?",
+      "options": [
+        "Ingen",
+        "En",
+        "Två",
+        "Fyra"
+      ],
+      "explanation": "Phobos och Deimos är små och oregelbundet formade. Enligt en teori är Phobos en rest av en uråldrig ring runt Mars."
+    }
+  },
+  {
+    "id": "sci-048",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Olympus_Mons",
+    "en": {
+      "text": "On which planet is Olympus Mons, a volcano about two and a half times the height of Mount Everest?",
+      "options": [
+        "Mars",
+        "Venus",
+        "Mercury",
+        "Earth"
+      ],
+      "explanation": "Its slopes are so gentle and wide that someone standing on them would hardly notice they were on a mountain: the slope continues far beyond the horizon."
+    },
+    "sv": {
+      "text": "På vilken planet ligger Olympus Mons, en vulkan ungefär två och en halv gånger så hög som Mount Everest?",
+      "options": [
+        "Mars",
+        "Venus",
+        "Merkurius",
+        "Jorden"
+      ],
+      "explanation": "Sluttningarna är så flacka och breda att den som står på dem knappt skulle märka att det är ett berg: sluttningen fortsätter långt bortom horisonten."
+    }
+  },
+  {
+    "id": "sci-049",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Ganymede_(moon)",
+    "en": {
+      "text": "Which is the largest moon in the solar system, bigger even than the planet Mercury?",
+      "options": [
+        "Titan",
+        "Ganymede",
+        "Callisto",
+        "Io"
+      ],
+      "explanation": "Jupiter's moon Ganymede is the only moon known to have its own magnetic field."
+    },
+    "sv": {
+      "text": "Vilken är solsystemets största måne, större till och med än planeten Merkurius?",
+      "options": [
+        "Titan",
+        "Ganymedes",
+        "Callisto",
+        "Io"
+      ],
+      "explanation": "Jupitermånen Ganymedes är den enda kända månen med ett eget magnetfält."
+    }
+  },
+  {
+    "id": "sci-050",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Discovery_of_Neptune",
+    "en": {
+      "text": "Which planet was found because mathematicians predicted where it had to be before anyone saw it?",
+      "options": [
+        "Uranus",
+        "Saturn",
+        "Pluto",
+        "Neptune"
+      ],
+      "explanation": "Irregularities in Uranus's orbit led Urbain Le Verrier to calculate where Neptune should be. Astronomers in Berlin found it there in September 1846."
+    },
+    "sv": {
+      "text": "Vilken planet hittades tack vare att matematiker räknat ut var den måste finnas innan någon sett den?",
+      "options": [
+        "Uranus",
+        "Saturnus",
+        "Pluto",
+        "Neptunus"
+      ],
+      "explanation": "Störningar i Uranus bana fick Urbain Le Verrier att räkna ut var Neptunus borde finnas. Astronomer i Berlin hittade den där i september 1846."
+    }
+  },
+  {
+    "id": "sci-051",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Proxima_Centauri",
+    "en": {
+      "text": "Apart from the Sun, which is the nearest known star to Earth?",
+      "options": [
+        "Sirius",
+        "Betelgeuse",
+        "Proxima Centauri",
+        "Polaris"
+      ],
+      "explanation": "Proxima Centauri is about 4.25 light-years away, a small red dwarf too faint to see with the naked eye."
+    },
+    "sv": {
+      "text": "Vilken är den närmaste kända stjärnan till jorden, solen oräknad?",
+      "options": [
+        "Sirius",
+        "Betelgeuse",
+        "Proxima Centauri",
+        "Polstjärnan"
+      ],
+      "explanation": "Proxima Centauri ligger ungefär 4,25 ljusår bort och är en liten röd dvärg som är för ljussvag för blotta ögat."
+    }
+  },
+  {
+    "id": "sci-052",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Jupiter",
+    "en": {
+      "text": "Which planet has the shortest day, spinning once in under ten hours?",
+      "options": [
+        "Mercury",
+        "Jupiter",
+        "Earth",
+        "Neptune"
+      ],
+      "explanation": "Despite being the largest planet, Jupiter spins once in just under 10 hours."
+    },
+    "sv": {
+      "text": "Vilken planet har kortast dygn och snurrar ett varv på under tio timmar?",
+      "options": [
+        "Merkurius",
+        "Jupiter",
+        "Jorden",
+        "Neptunus"
+      ],
+      "explanation": "Trots att Jupiter är störst av planeterna snurrar den ett varv på knappt 10 timmar."
+    }
+  },
+  {
+    "id": "sci-053",
+    "category": "science",
+    "type": "tf",
+    "difficulty": 3,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Venus",
+    "en": {
+      "text": "A day on Venus lasts longer than a year on Venus.",
+      "explanation": "Venus takes 243 Earth days to spin once, but less than 225 days to orbit the Sun. It also spins backwards compared with most planets."
+    },
+    "sv": {
+      "text": "Ett dygn på Venus är längre än ett år på Venus.",
+      "explanation": "Venus behöver 243 jorddygn för att snurra ett varv men mindre än 225 dygn för att kretsa runt solen. Den snurrar dessutom åt motsatt håll mot de flesta planeter."
+    }
+  },
+  {
+    "id": "sci-054",
+    "category": "science",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Saturn",
+    "en": {
+      "text": "Saturn's average density is lower than that of water.",
+      "explanation": "It is the only planet less dense than water, so in a big enough bathtub it would, in theory, float."
+    },
+    "sv": {
+      "text": "Saturnus genomsnittliga densitet är lägre än vattnets.",
+      "explanation": "Den är den enda planeten som är mindre tät än vatten, så i ett tillräckligt stort badkar skulle den i teorin flyta."
+    }
+  },
+  {
+    "id": "sci-055",
+    "category": "science",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Sun",
+    "en": {
+      "text": "The Sun will end its life by exploding as a supernova.",
+      "explanation": "It is far too light for that. In about 5 billion years it will swell into a red giant and then shrink into a white dwarf."
+    },
+    "sv": {
+      "text": "Solen kommer att avsluta sitt liv genom att explodera som en supernova.",
+      "explanation": "Den är alldeles för lätt för det. Om ungefär 5 miljarder år sväller den upp till en röd jätte och krymper sedan till en vit dvärg."
+    }
+  },
+  {
+    "id": "sci-056",
+    "category": "science",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Earth's_orbit",
+    "en": {
+      "text": "Earth is at its closest to the Sun in early January.",
+      "explanation": "Seasons are caused by the tilt of Earth's axis, not distance. The Northern Hemisphere has winter when Earth is nearest the Sun, around 3 January."
+    },
+    "sv": {
+      "text": "Jorden är som närmast solen i början av januari.",
+      "explanation": "Årstiderna beror på att jordaxeln lutar, inte på avståndet. Norra halvklotet har vinter när jorden är som närmast solen, runt den 3 januari."
+    }
+  },
+  {
+    "id": "sci-057",
+    "category": "science",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+    "en": {
+      "text": "The Great Wall of China can be seen with the naked eye from the Moon.",
+      "explanation": "The wall is long but narrow, and built from local materials that blend into the landscape. Even from low orbit it is very hard to spot."
+    },
+    "sv": {
+      "text": "Kinesiska muren kan ses med blotta ögat från månen.",
+      "explanation": "Muren är lång men smal och byggd av lokala material som smälter in i landskapet. Även från låg omloppsbana är den mycket svår att se."
+    }
+  },
+  {
+    "id": "sci-058",
+    "category": "science",
+    "type": "ballpark",
+    "difficulty": 1,
+    "answer_num": 384400,
+    "unit": "km",
+    "scale": "log",
+    "min": 10000,
+    "max": 10000000,
+    "source_url": "https://en.wikipedia.org/wiki/Lunar_distance",
+    "en": {
+      "text": "What is the average distance from Earth to the Moon?",
+      "explanation": "About 384,400 km. Scientists measure it to within centimetres by timing laser pulses bounced off the Moon."
+    },
+    "sv": {
+      "text": "Hur långt är det i genomsnitt från jorden till månen?",
+      "explanation": "Ungefär 384 400 km. Forskare mäter avståndet på centimetern när genom att ta tid på laserpulser som studsar mot månen."
+    }
+  },
+  {
+    "id": "sci-059",
+    "category": "science",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 149600000,
+    "reference_num": 100000000,
+    "unit": "km",
+    "source_url": "https://en.wikipedia.org/wiki/Astronomical_unit",
+    "en": {
+      "text": "What is the average distance from Earth to the Sun?",
+      "explanation": "About 149.6 million km, a distance astronomers call one astronomical unit."
+    },
+    "sv": {
+      "text": "Hur långt är det i genomsnitt från jorden till solen?",
+      "explanation": "Ungefär 149,6 miljoner km, ett avstånd som astronomer kallar en astronomisk enhet."
+    }
+  },
+  {
+    "id": "sci-060",
+    "category": "science",
+    "type": "ballpark",
+    "difficulty": 1,
+    "answer_num": 8.3,
+    "unit": "minutes",
+    "scale": "linear",
+    "min": 0,
+    "max": 60,
+    "source_url": "https://en.wikipedia.org/wiki/Sunlight",
+    "en": {
+      "text": "How long does light from the Sun take to reach Earth?",
+      "explanation": "About 8 minutes and 20 seconds. If the Sun vanished, we wouldn't notice until then."
+    },
+    "sv": {
+      "text": "Hur lång tid tar det för solljuset att nå jorden?",
+      "explanation": "Ungefär 8 minuter och 20 sekunder. Om solen försvann skulle vi inte märka det förrän då."
+    }
+  },
+  {
+    "id": "sci-061",
+    "category": "science",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 99.86,
+    "reference_num": 90,
+    "unit": "percent",
+    "source_url": "https://en.wikipedia.org/wiki/Sun",
+    "en": {
+      "text": "What share of the solar system's total mass is in the Sun?",
+      "explanation": "About 99.86%. Jupiter accounts for most of the rest."
+    },
+    "sv": {
+      "text": "Hur stor andel av solsystemets totala massa finns i solen?",
+      "explanation": "Ungefär 99,86 procent. Jupiter står för det mesta av resten."
+    }
+  },
+  {
+    "id": "sci-062",
+    "category": "science",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 88,
+    "reference_num": 150,
+    "unit": "days",
+    "source_url": "https://en.wikipedia.org/wiki/Mercury_(planet)",
+    "en": {
+      "text": "How long is a year on Mercury, measured in Earth days?",
+      "explanation": "88 days. Mercury races round the Sun at about 47 km per second, much faster than Earth's 30."
+    },
+    "sv": {
+      "text": "Hur långt är ett år på Merkurius, räknat i jorddygn?",
+      "explanation": "88 dygn. Merkurius rusar runt solen i ungefär 47 km per sekund, betydligt fortare än jordens 30."
+    }
+  },
+  {
+    "id": "sci-063",
+    "category": "science",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 687,
+    "unit": "days",
+    "scale": "linear",
+    "min": 200,
+    "max": 1500,
+    "source_url": "https://en.wikipedia.org/wiki/Mars",
+    "en": {
+      "text": "How long is a year on Mars, measured in Earth days?",
+      "explanation": "687 Earth days, almost two Earth years. A Martian day, on the other hand, is only about 24.6 hours."
+    },
+    "sv": {
+      "text": "Hur långt är ett år på Mars, räknat i jorddygn?",
+      "explanation": "687 jorddygn, nästan två jordår. Ett marsdygn är däremot bara ungefär 24,6 timmar."
+    }
+  },
+  {
+    "id": "sci-064",
+    "category": "science",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 76,
+    "reference_num": 100,
+    "unit": "years",
+    "source_url": "https://en.wikipedia.org/wiki/Halley's_Comet",
+    "en": {
+      "text": "Roughly how often does Halley's Comet return to the inner solar system?",
+      "explanation": "About every 76 years, though the period varies between roughly 74 and 79 years. It was last seen in 1986 and returns in 2061."
+    },
+    "sv": {
+      "text": "Ungefär hur ofta återvänder Halleys komet till det inre solsystemet?",
+      "explanation": "Ungefär vart 76:e år, men perioden varierar mellan cirka 74 och 79 år. Den syntes senast 1986 och återkommer 2061."
+    }
+  },
+  {
+    "id": "sci-065",
+    "category": "science",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 165,
+    "unit": "years",
+    "scale": "log",
+    "min": 10,
+    "max": 2000,
+    "source_url": "https://en.wikipedia.org/wiki/Neptune",
+    "en": {
+      "text": "How long does Neptune take to orbit the Sun once?",
+      "explanation": "About 165 Earth years, so each season on Neptune lasts around forty years."
+    },
+    "sv": {
+      "text": "Hur lång tid tar det för Neptunus att gå ett varv runt solen?",
+      "explanation": "Ungefär 165 jordår, så varje årstid på Neptunus varar i omkring fyrtio år."
+    }
+  },
+  {
+    "id": "sci-066",
+    "category": "science",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 107000,
+    "reference_num": 10000,
+    "unit": "kmh",
+    "source_url": "https://en.wikipedia.org/wiki/Earth's_orbit",
+    "en": {
+      "text": "How fast does Earth travel in its orbit around the Sun?",
+      "explanation": "About 107,000 km/h, or nearly 30 km every second."
+    },
+    "sv": {
+      "text": "Hur fort färdas jorden i sin bana runt solen?",
+      "explanation": "Ungefär 107 000 km/h, eller nästan 30 km varje sekund."
+    }
+  },
+  {
+    "id": "sci-067",
+    "category": "science",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 13800000000,
+    "reference_num": 5000000000,
+    "unit": "years",
+    "source_url": "https://en.wikipedia.org/wiki/Age_of_the_universe",
+    "en": {
+      "text": "How old is the universe?",
+      "explanation": "About 13.8 billion years, based largely on data from the Planck space telescope. That's roughly three times the age of Earth."
+    },
+    "sv": {
+      "text": "Hur gammalt är universum?",
+      "explanation": "Ungefär 13,8 miljarder år, främst enligt data från rymdteleskopet Planck. Det är ungefär tre gånger jordens ålder."
+    }
+  },
+  {
+    "id": "sci-068",
+    "category": "science",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 4540000000,
+    "unit": "years",
+    "scale": "log",
+    "min": 10000000,
+    "max": 1000000000000,
+    "source_url": "https://en.wikipedia.org/wiki/Age_of_Earth",
+    "en": {
+      "text": "How old is Earth?",
+      "explanation": "About 4.54 billion years, give or take 50 million, worked out by radiometric dating."
+    },
+    "sv": {
+      "text": "Hur gammal är jorden?",
+      "explanation": "Ungefär 4,54 miljarder år, plus minus 50 miljoner, framräknat med radiometrisk datering."
+    }
+  },
+  {
+    "id": "sci-069",
+    "category": "science",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 9460000000000,
+    "unit": "km",
+    "scale": "log",
+    "min": 1000000000,
+    "max": 10000000000000000,
+    "source_url": "https://en.wikipedia.org/wiki/Light-year",
+    "en": {
+      "text": "How far does light travel in one year?",
+      "explanation": "About 9.46 trillion km, or 9,460 billion km. The IAU defines it using the Julian year of 365.25 days."
+    },
+    "sv": {
+      "text": "Hur långt färdas ljuset på ett år?",
+      "explanation": "Ungefär 9 460 miljarder km. Internationella astronomiska unionen definierar det utifrån ett julianskt år på 365,25 dygn."
+    }
+  },
+  {
+    "id": "sci-070",
+    "category": "science",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 2006,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1930,
+    "max": 2025,
+    "source_url": "https://en.wikipedia.org/wiki/Pluto",
+    "en": {
+      "text": "In which year was Pluto reclassified as a dwarf planet?",
+      "explanation": "The International Astronomical Union voted in 2006, after discoveries of other Pluto-sized objects beyond Neptune."
+    },
+    "sv": {
+      "text": "Vilket år klassades Pluto om till dvärgplanet?",
+      "explanation": "Internationella astronomiska unionen röstade om saken 2006, efter att andra objekt i Plutos storlek hittats bortom Neptunus."
+    }
+  },
+  {
+    "id": "sci-071",
+    "category": "science",
+    "type": "ballpark",
+    "difficulty": 2,
+    "answer_num": 109,
+    "unit": "count",
+    "scale": "log",
+    "min": 5,
+    "max": 2000,
+    "source_url": "https://en.wikipedia.org/wiki/Sun",
+    "en": {
+      "text": "How many Earths would fit side by side across the diameter of the Sun?",
+      "explanation": "About 109. The Sun's mass is around 330,000 times that of Earth."
+    },
+    "sv": {
+      "text": "Hur många jordklot skulle få plats på rad tvärs över solens diameter?",
+      "explanation": "Ungefär 109. Solens massa är omkring 330 000 gånger jordens."
+    }
+  },
+  {
+    "id": "sci-072",
+    "category": "science",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": 16.5,
+    "reference_num": 30,
+    "unit": "percent",
+    "source_url": "https://en.wikipedia.org/wiki/Moon",
+    "en": {
+      "text": "How strong is gravity on the Moon's surface compared with Earth's, in percent?",
+      "explanation": "About 16.5%, roughly one sixth, and about half the surface gravity of Mars."
+    },
+    "sv": {
+      "text": "Hur stark är tyngdkraften på månens yta jämfört med jordens, i procent?",
+      "explanation": "Ungefär 16,5 procent, alltså runt en sjättedel och ungefär hälften av tyngdkraften på Mars."
+    }
+  },
+  {
+    "id": "sci-073",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Lead",
+    "en": {
+      "text": "Which element has the chemical symbol Pb?",
+      "options": [
+        "Lead",
+        "Platinum",
+        "Palladium",
+        "Phosphorus"
+      ],
+      "explanation": "Pb comes from the Latin name 'plumbum'. Lead has atomic number 82."
+    },
+    "sv": {
+      "text": "Vilket grundämne har den kemiska beteckningen Pb?",
+      "options": [
+        "Bly",
+        "Platina",
+        "Palladium",
+        "Fosfor"
+      ],
+      "explanation": "Pb kommer från det latinska namnet plumbum. Bly har atomnummer 82."
+    }
+  },
+  {
+    "id": "sci-074",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Gallium",
+    "en": {
+      "text": "Which metal can melt in your hand?",
+      "options": [
+        "Aluminium",
+        "Magnesium",
+        "Gallium",
+        "Tin"
+      ],
+      "explanation": "Gallium melts at about 30 °C, so a lump held in the palm slowly turns to liquid."
+    },
+    "sv": {
+      "text": "Vilken metall kan smälta i handen?",
+      "options": [
+        "Aluminium",
+        "Magnesium",
+        "Gallium",
+        "Tenn"
+      ],
+      "explanation": "Gallium smälter vid ungefär 30 °C, så en bit som hålls i handflatan blir sakta flytande."
+    }
+  },
+  {
+    "id": "sci-075",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Holmium",
+    "en": {
+      "text": "Which chemical element is named after Stockholm?",
+      "options": [
+        "Hafnium",
+        "Holmium",
+        "Scandium",
+        "Thulium"
+      ],
+      "explanation": "Holmium comes from Holmia, the Latin name for Stockholm. Hafnium is named after Copenhagen."
+    },
+    "sv": {
+      "text": "Vilket grundämne har fått sitt namn efter Stockholm?",
+      "options": [
+        "Hafnium",
+        "Holmium",
+        "Skandium",
+        "Tulium"
+      ],
+      "explanation": "Holmium kommer av Holmia, det latinska namnet på Stockholm. Hafnium är uppkallat efter Köpenhamn."
+    }
+  },
+  {
+    "id": "sci-076",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Ytterby",
+    "en": {
+      "text": "How many chemical elements are named after the small Swedish village of Ytterby?",
+      "options": [
+        "One",
+        "Two",
+        "Four",
+        "Six"
+      ],
+      "explanation": "Yttrium, ytterbium, terbium and erbium all take their names from the Ytterby mine on Resarö outside Stockholm."
+    },
+    "sv": {
+      "text": "Hur många grundämnen har fått sina namn efter den lilla byn Ytterby?",
+      "options": [
+        "Ett",
+        "Två",
+        "Fyra",
+        "Sex"
+      ],
+      "explanation": "Yttrium, ytterbium, terbium och erbium har alla fått namn efter Ytterby gruva på Resarö utanför Stockholm."
+    }
+  },
+  {
+    "id": "sci-077",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Abundance_of_the_chemical_elements",
+    "en": {
+      "text": "Which is the most abundant element in the universe?",
+      "options": [
+        "Hydrogen",
+        "Helium",
+        "Oxygen",
+        "Carbon"
+      ],
+      "explanation": "Hydrogen makes up about 74% of ordinary matter by mass and helium most of the rest, both largely made in the Big Bang."
+    },
+    "sv": {
+      "text": "Vilket är det vanligaste grundämnet i universum?",
+      "options": [
+        "Väte",
+        "Helium",
+        "Syre",
+        "Kol"
+      ],
+      "explanation": "Väte utgör ungefär 74 procent av den vanliga materien räknat i massa och helium det mesta av resten, båda till stor del bildade vid big bang."
+    }
+  },
+  {
+    "id": "sci-078",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Abundance_of_the_chemical_elements",
+    "en": {
+      "text": "Which element makes up the largest share of the human body by mass?",
+      "options": [
+        "Carbon",
+        "Oxygen",
+        "Hydrogen",
+        "Nitrogen"
+      ],
+      "explanation": "Our cells are 65–90% water by mass, and about 89% of water's mass is oxygen."
+    },
+    "sv": {
+      "text": "Vilket grundämne står för störst andel av människokroppens massa?",
+      "options": [
+        "Kol",
+        "Syre",
+        "Väte",
+        "Kväve"
+      ],
+      "explanation": "Våra celler består till 65–90 procent av vatten, och ungefär 89 procent av vattnets massa är syre."
+    }
+  },
+  {
+    "id": "sci-079",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Dry_ice",
+    "en": {
+      "text": "What is dry ice?",
+      "options": [
+        "Frozen nitrogen",
+        "Frozen water with salt",
+        "Frozen helium",
+        "Frozen carbon dioxide"
+      ],
+      "explanation": "At normal pressure dry ice turns straight from solid to gas at −78.5 °C, so it leaves no puddles."
+    },
+    "sv": {
+      "text": "Vad är torris?",
+      "options": [
+        "Fryst kväve",
+        "Fryst saltvatten",
+        "Fryst helium",
+        "Fryst koldioxid"
+      ],
+      "explanation": "Vid normalt tryck övergår torris direkt från fast form till gas vid −78,5 °C, så den lämnar inga pölar."
+    }
+  },
+  {
+    "id": "sci-080",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Tungsten",
+    "en": {
+      "text": "Which metal has the highest melting point of all metals?",
+      "options": [
+        "Iron",
+        "Titanium",
+        "Platinum",
+        "Tungsten"
+      ],
+      "explanation": "Tungsten melts at about 3,400 °C. Its chemical symbol is W, after its other name, wolfram."
+    },
+    "sv": {
+      "text": "Vilken metall har högst smältpunkt av alla metaller?",
+      "options": [
+        "Järn",
+        "Titan",
+        "Platina",
+        "Volfram"
+      ],
+      "explanation": "Volfram smälter vid ungefär 3 400 °C. Den kemiska beteckningen är W, efter just namnet wolfram."
+    }
+  },
+  {
+    "id": "sci-081",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Radon",
+    "en": {
+      "text": "Which radioactive gas can seep up from the ground into homes and cause lung cancer?",
+      "options": [
+        "Helium",
+        "Radon",
+        "Argon",
+        "Methane"
+      ],
+      "explanation": "Radon is denser than air, so it collects in basements. After smoking it is one of the leading causes of lung cancer."
+    },
+    "sv": {
+      "text": "Vilken radioaktiv gas kan läcka upp ur marken in i bostäder och orsaka lungcancer?",
+      "options": [
+        "Helium",
+        "Radon",
+        "Argon",
+        "Metan"
+      ],
+      "explanation": "Radon är tyngre än luft och samlas därför i källare. Efter rökning är det en av de främsta orsakerna till lungcancer."
+    }
+  },
+  {
+    "id": "sci-082",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Albert_Einstein",
+    "en": {
+      "text": "Albert Einstein received the 1921 Nobel Prize in Physics for which work?",
+      "options": [
+        "The special theory of relativity",
+        "The general theory of relativity",
+        "E = mc²",
+        "The photoelectric effect"
+      ],
+      "explanation": "The prize cited his services to theoretical physics and especially his discovery of the law of the photoelectric effect, not relativity."
+    },
+    "sv": {
+      "text": "Albert Einstein fick Nobelpriset i fysik 1921 för vilket arbete?",
+      "options": [
+        "Speciella relativitetsteorin",
+        "Allmänna relativitetsteorin",
+        "E = mc²",
+        "Den fotoelektriska effekten"
+      ],
+      "explanation": "Motiveringen lyfte fram hans insatser för teoretisk fysik och särskilt upptäckten av lagen för den fotoelektriska effekten, inte relativitetsteorin."
+    }
+  },
+  {
+    "id": "sci-083",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Rayleigh_scattering",
+    "en": {
+      "text": "Why is the daytime sky blue?",
+      "options": [
+        "It reflects the colour of the oceans",
+        "Air scatters blue light more than red light",
+        "Ozone is blue",
+        "Water vapour absorbs red light"
+      ],
+      "explanation": "Shorter blue wavelengths are scattered much more strongly by air molecules. At sunset the light travels further through air, so mostly red and orange remains."
+    },
+    "sv": {
+      "text": "Varför är himlen blå på dagen?",
+      "options": [
+        "Den speglar havens färg",
+        "Luften sprider blått ljus mer än rött",
+        "Ozon är blått",
+        "Vattenånga absorberar rött ljus"
+      ],
+      "explanation": "Kortvågigt blått ljus sprids mycket mer av luftens molekyler. Vid solnedgången färdas ljuset längre genom luften, så mest rött och orange blir kvar."
+    }
+  },
+  {
+    "id": "sci-084",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Marble",
+    "en": {
+      "text": "Marble is which type of rock?",
+      "options": [
+        "Igneous",
+        "Sedimentary",
+        "Metamorphic",
+        "Volcanic"
+      ],
+      "explanation": "Marble forms when limestone is transformed by heat and pressure deep underground."
+    },
+    "sv": {
+      "text": "Vilken bergartstyp är marmor?",
+      "options": [
+        "Magmatisk",
+        "Sedimentär",
+        "Metamorf",
+        "Vulkanisk"
+      ],
+      "explanation": "Marmor bildas när kalksten omvandlas av värme och tryck djupt nere i jordskorpan."
+    }
+  },
+  {
+    "id": "sci-085",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Talc",
+    "en": {
+      "text": "Which mineral is the softest on the Mohs hardness scale?",
+      "options": [
+        "Talc",
+        "Gypsum",
+        "Calcite",
+        "Quartz"
+      ],
+      "explanation": "Talc defines 1 on the scale and diamond 10."
+    },
+    "sv": {
+      "text": "Vilket mineral är mjukast på Mohs hårdhetsskala?",
+      "options": [
+        "Talk",
+        "Gips",
+        "Kalcit",
+        "Kvarts"
+      ],
+      "explanation": "Talk definierar värdet 1 på skalan och diamant 10."
+    }
+  },
+  {
+    "id": "sci-086",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Aurora",
+    "en": {
+      "text": "The common green light of the northern lights comes mainly from which gas?",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Neon",
+        "Helium"
+      ],
+      "explanation": "Charged particles from the Sun excite oxygen atoms, which glow green. It is the most common auroral colour, partly because our eyes are most sensitive to green."
+    },
+    "sv": {
+      "text": "Det vanliga gröna ljuset i norrskenet kommer främst från vilken gas?",
+      "options": [
+        "Syre",
+        "Kväve",
+        "Neon",
+        "Helium"
+      ],
+      "explanation": "Laddade partiklar från solen exciterar syreatomer, som då lyser grönt. Det är norrskenets vanligaste färg, delvis för att ögat är känsligast för grönt."
+    }
+  },
+  {
+    "id": "sci-087",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 2,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Stratosphere",
+    "en": {
+      "text": "In which layer of the atmosphere is most of the ozone layer found?",
+      "options": [
+        "Troposphere",
+        "Stratosphere",
+        "Mesosphere",
+        "Thermosphere"
+      ],
+      "explanation": "Because ozone absorbs ultraviolet light, the stratosphere gets warmer with height, the opposite of the layer below."
+    },
+    "sv": {
+      "text": "I vilket av atmosfärens skikt finns det mesta av ozonlagret?",
+      "options": [
+        "Troposfären",
+        "Stratosfären",
+        "Mesosfären",
+        "Termosfären"
+      ],
+      "explanation": "Eftersom ozonet absorberar ultraviolett ljus blir stratosfären varmare med höjden, tvärtemot skiktet under."
+    }
+  },
+  {
+    "id": "sci-088",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Svante_Arrhenius",
+    "en": {
+      "text": "Which Swedish scientist was the first to use physical chemistry to estimate how much more carbon dioxide in the air would warm the Earth?",
+      "options": [
+        "Anders Celsius",
+        "Svante Arrhenius",
+        "Anders Ångström",
+        "Jöns Jacob Berzelius"
+      ],
+      "explanation": "His work helped lay the ground for modern climate science. In 1903 he became the first Swedish Nobel laureate, in chemistry."
+    },
+    "sv": {
+      "text": "Vilken svensk forskare var först med att använda fysikalisk kemi för att uppskatta hur mycket mer koldioxid i luften skulle värma jorden?",
+      "options": [
+        "Anders Celsius",
+        "Svante Arrhenius",
+        "Anders Ångström",
+        "Jöns Jacob Berzelius"
+      ],
+      "explanation": "Hans arbete lade grunden för den moderna klimatforskningen. År 1903 blev han den förste svenske Nobelpristagaren, i kemi."
+    }
+  },
+  {
+    "id": "sci-089",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 3,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Alfred_Wegener",
+    "en": {
+      "text": "Who first proposed, in 1912, that the continents slowly drift across the Earth's surface?",
+      "options": [
+        "Alfred Wegener",
+        "Charles Lyell",
+        "James Hutton",
+        "Arthur Holmes"
+      ],
+      "explanation": "Mainstream geology rejected the idea until the 1960s, when new evidence led to today's theory of plate tectonics."
+    },
+    "sv": {
+      "text": "Vem föreslog först, 1912, att kontinenterna långsamt driver över jordytan?",
+      "options": [
+        "Alfred Wegener",
+        "Charles Lyell",
+        "James Hutton",
+        "Arthur Holmes"
+      ],
+      "explanation": "Den etablerade geologin avvisade idén fram till 1960-talet, då nya belägg ledde fram till dagens plattektonik."
+    }
+  },
+  {
+    "id": "sci-090",
+    "category": "science",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/Glass",
+    "en": {
+      "text": "Old church windows are thicker at the bottom because glass is a very slow-flowing liquid.",
+      "explanation": "Glass is an amorphous solid with all the mechanical properties of a solid. Old panes were simply uneven from the start."
+    },
+    "sv": {
+      "text": "Gamla kyrkfönster är tjockare nertill eftersom glas är en mycket trögflytande vätska.",
+      "explanation": "Glas är ett amorft fast ämne med alla egenskaper hos ett fast material. Gamla rutor var helt enkelt ojämna redan från början."
+    }
+  },
+  {
+    "id": "sci-091",
+    "category": "science",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Anders_Celsius",
+    "en": {
+      "text": "On Anders Celsius's original temperature scale, water boiled at 0 degrees and froze at 100.",
+      "explanation": "Carl Linnaeus reversed the scale in 1745, a year after Celsius died."
+    },
+    "sv": {
+      "text": "På Anders Celsius ursprungliga temperaturskala kokade vatten vid 0 grader och frös vid 100.",
+      "explanation": "Carl von Linné vände på skalan 1745, året efter att Celsius dött."
+    }
+  },
+  {
+    "id": "sci-092",
+    "category": "science",
+    "type": "tf",
+    "difficulty": 2,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Marie_Curie",
+    "en": {
+      "text": "Marie Curie is the only person to have won Nobel Prizes in two different sciences.",
+      "explanation": "She won in physics in 1903 and in chemistry in 1911. She was also the first woman to win a Nobel Prize."
+    },
+    "sv": {
+      "text": "Marie Curie är den enda person som har fått Nobelpris i två olika naturvetenskaper.",
+      "explanation": "Hon fick priset i fysik 1903 och i kemi 1911. Hon var också den första kvinnan som fick ett Nobelpris."
+    }
+  },
+  {
+    "id": "sci-093",
+    "category": "science",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": false,
+    "source_url": "https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_science,_technology,_and_mathematics",
+    "en": {
+      "text": "Lightning never strikes the same place twice.",
+      "explanation": "Lightning can and often does strike the same spot again, especially tall, prominent objects."
+    },
+    "sv": {
+      "text": "Blixten slår aldrig ner på samma ställe två gånger.",
+      "explanation": "Blixten kan, och gör ofta, slå ner på samma ställe igen, särskilt i höga och framträdande föremål."
+    }
+  },
+  {
+    "id": "sci-094",
+    "category": "science",
+    "type": "tf",
+    "difficulty": 1,
+    "answer_bool": true,
+    "source_url": "https://en.wikipedia.org/wiki/Desert",
+    "en": {
+      "text": "Antarctica counts as a desert.",
+      "explanation": "Deserts are defined by low precipitation, not heat. Antarctica is the world's largest cold desert."
+    },
+    "sv": {
+      "text": "Antarktis räknas som en öken.",
+      "explanation": "Öknar definieras av lite nederbörd, inte av värme. Antarktis är världens största kalla öken."
+    }
+  },
+  {
+    "id": "sci-095",
+    "category": "science",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 343,
+    "reference_num": 500,
+    "unit": "ms",
+    "source_url": "https://en.wikipedia.org/wiki/Speed_of_sound",
+    "en": {
+      "text": "How fast does sound travel through air at 20 °C?",
+      "explanation": "About 343 m/s. That's why counting seconds between lightning and thunder works: roughly 3 seconds per kilometre."
+    },
+    "sv": {
+      "text": "Hur fort färdas ljud genom luft vid 20 °C?",
+      "explanation": "Ungefär 343 m/s. Därför fungerar det att räkna sekunder mellan blixt och knall: ungefär 3 sekunder per kilometer."
+    }
+  },
+  {
+    "id": "sci-096",
+    "category": "science",
+    "type": "ballpark",
+    "difficulty": 1,
+    "answer_num": -273.15,
+    "unit": "celsius",
+    "scale": "linear",
+    "min": -500,
+    "max": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Absolute_zero",
+    "en": {
+      "text": "What is absolute zero, the lowest possible temperature, in degrees Celsius?",
+      "explanation": "−273.15 °C, or 0 kelvin. It can be approached in labs but never quite reached."
+    },
+    "sv": {
+      "text": "Vad är absoluta nollpunkten, den lägsta möjliga temperaturen, i grader Celsius?",
+      "explanation": "−273,15 °C, eller 0 kelvin. Man kan komma mycket nära i laboratorier men aldrig riktigt nå dit."
+    }
+  },
+  {
+    "id": "sci-097",
+    "category": "science",
+    "type": "hl",
+    "difficulty": 2,
+    "answer_num": -196,
+    "reference_num": -150,
+    "unit": "celsius",
+    "source_url": "https://en.wikipedia.org/wiki/Liquid_nitrogen",
+    "en": {
+      "text": "At what temperature does liquid nitrogen boil at normal pressure?",
+      "explanation": "About −196 °C, or 77 kelvin. It is made by distilling liquefied air."
+    },
+    "sv": {
+      "text": "Vid vilken temperatur kokar flytande kväve vid normalt tryck?",
+      "explanation": "Vid ungefär −196 °C, eller 77 kelvin. Det framställs genom destillation av flytande luft."
+    }
+  },
+  {
+    "id": "sci-098",
+    "category": "science",
+    "type": "hl",
+    "difficulty": 1,
+    "answer_num": 4,
+    "reference_num": 0,
+    "unit": "celsius",
+    "source_url": "https://en.wikipedia.org/wiki/Properties_of_water",
+    "en": {
+      "text": "At what temperature is fresh water at its densest?",
+      "explanation": "About 4 °C (3.98 °C to be exact). Most liquids get denser the colder they get, so water is unusual."
+    },
+    "sv": {
+      "text": "Vid vilken temperatur har sötvatten högst densitet?",
+      "explanation": "Vid ungefär 4 °C (närmare bestämt 3,98 °C). De flesta vätskor blir tätare ju kallare de blir, så vatten är ovanligt."
+    }
+  },
+  {
+    "id": "sci-099",
+    "category": "science",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 9,
+    "reference_num": 15,
+    "unit": "percent",
+    "source_url": "https://en.wikipedia.org/wiki/Ice",
+    "en": {
+      "text": "By roughly how many percent does water expand in volume when it freezes?",
+      "explanation": "About 9%, which makes ice roughly 8% less dense than liquid water, so it floats."
+    },
+    "sv": {
+      "text": "Med ungefär hur många procent ökar vattnets volym när det fryser?",
+      "explanation": "Ungefär 9 procent, vilket gör isen ungefär 8 procent mindre tät än flytande vatten, så den flyter."
+    }
+  },
+  {
+    "id": "sci-100",
+    "category": "science",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 1538,
+    "unit": "celsius",
+    "scale": "linear",
+    "min": 200,
+    "max": 4000,
+    "source_url": "https://en.wikipedia.org/wiki/Iron",
+    "en": {
+      "text": "What is the melting point of pure iron?",
+      "explanation": "1,538 °C. As molten iron cools past this point it crystallises, then changes crystal structure several more times as it cools further."
+    },
+    "sv": {
+      "text": "Vid vilken temperatur smälter rent järn?",
+      "explanation": "Vid 1 538 °C. När smält järn svalnar förbi den punkten kristalliseras det, och byter sedan kristallstruktur flera gånger till under fortsatt avsvalning."
+    }
+  },
+  {
+    "id": "sci-101",
+    "category": "science",
+    "type": "ballpark",
+    "difficulty": 3,
+    "answer_num": 5700,
+    "unit": "years",
+    "scale": "log",
+    "min": 100,
+    "max": 100000,
+    "source_url": "https://en.wikipedia.org/wiki/Carbon-14",
+    "en": {
+      "text": "What is the half-life of carbon-14, the isotope used to date ancient organic remains?",
+      "explanation": "About 5,700 years. That's why radiocarbon dating only works back to around 50,000 years."
+    },
+    "sv": {
+      "text": "Vilken halveringstid har kol-14, isotopen som används för att datera forntida organiska lämningar?",
+      "explanation": "Ungefär 5 700 år. Därför fungerar kol-14-datering bara ungefär 50 000 år bakåt."
+    }
+  },
+  {
+    "id": "sci-102",
+    "category": "science",
+    "type": "ballpark",
+    "difficulty": 1,
+    "answer_num": 66000000,
+    "unit": "years",
+    "scale": "log",
+    "min": 100000,
+    "max": 1000000000,
+    "source_url": "https://en.wikipedia.org/wiki/Cretaceous–Paleogene_extinction_event",
+    "en": {
+      "text": "How many years ago did the non-bird dinosaurs die out?",
+      "explanation": "About 66 million years ago, most likely after an asteroid struck what is now Mexico's Yucatán Peninsula."
+    },
+    "sv": {
+      "text": "Hur många år sedan dog dinosaurierna ut, fåglarna undantagna?",
+      "explanation": "För ungefär 66 miljoner år sedan, troligen efter att en asteroid slog ner där Yucatánhalvön i Mexiko ligger i dag."
+    }
+  },
+  {
+    "id": "sci-103",
+    "category": "science",
+    "type": "hl",
+    "difficulty": 3,
+    "answer_num": 300,
+    "reference_num": 100,
+    "unit": "m",
+    "source_url": "https://en.wikipedia.org/wiki/High_Coast",
+    "en": {
+      "text": "Since the last ice age, how much has the land at Sweden's High Coast risen?",
+      "explanation": "About 300 m, which explains the area's unusually tall cliffs. Land uplift after the ice age was first recognised and studied here."
+    },
+    "sv": {
+      "text": "Hur mycket har landet vid Höga kusten höjt sig sedan senaste istiden?",
+      "explanation": "Ungefär 300 meter, vilket förklarar områdets ovanligt höga klippor. Landhöjningen efter istiden upptäcktes och studerades först här."
+    }
+  },
+  {
+    "id": "sci-104",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Jupiter",
+    "en": {
+      "text": "Which is the largest planet in the solar system?",
+      "options": [
+        "Saturn",
+        "Neptune",
+        "Jupiter",
+        "Uranus"
+      ],
+      "explanation": "Jupiter has nearly 2.5 times the mass of all the other planets combined."
+    },
+    "sv": {
+      "text": "Vilken är solsystemets största planet?",
+      "options": [
+        "Saturnus",
+        "Neptunus",
+        "Jupiter",
+        "Uranus"
+      ],
+      "explanation": "Jupiter har nästan 2,5 gånger så stor massa som alla andra planeter tillsammans."
+    }
+  },
+  {
+    "id": "sci-105",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Tide",
+    "en": {
+      "text": "What is mainly responsible for the ocean tides on Earth?",
+      "options": [
+        "The Moon's gravity",
+        "The wind",
+        "Earth's magnetic field",
+        "Underwater earthquakes"
+      ],
+      "explanation": "The Sun's gravity also plays a part. When Sun and Moon line up, the tides become extra large."
+    },
+    "sv": {
+      "text": "Vad orsakar främst tidvattnet i jordens hav?",
+      "options": [
+        "Månens dragningskraft",
+        "Vinden",
+        "Jordens magnetfält",
+        "Jordbävningar under havet"
+      ],
+      "explanation": "Solens dragningskraft bidrar också. När solen och månen står i linje blir tidvattnet extra stort."
+    }
+  },
+  {
+    "id": "sci-106",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Heart",
+    "en": {
+      "text": "How many chambers does the human heart have?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Six"
+      ],
+      "explanation": "Two atria receive blood and two ventricles pump it out, to the lungs and to the rest of the body."
+    },
+    "sv": {
+      "text": "Hur många kammare och förmak har människans hjärta sammanlagt?",
+      "options": [
+        "Två",
+        "Tre",
+        "Fyra",
+        "Sex"
+      ],
+      "explanation": "Två förmak tar emot blodet och två kammare pumpar ut det, till lungorna och till resten av kroppen."
+    }
+  },
+  {
+    "id": "sci-107",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Insulin",
+    "en": {
+      "text": "Which organ produces the hormone insulin?",
+      "options": [
+        "Liver",
+        "Pancreas",
+        "Kidneys",
+        "Thyroid"
+      ],
+      "explanation": "Insulin is made by beta cells in small clusters in the pancreas called the islets of Langerhans."
+    },
+    "sv": {
+      "text": "Vilket organ producerar hormonet insulin?",
+      "options": [
+        "Levern",
+        "Bukspottkörteln",
+        "Njurarna",
+        "Sköldkörteln"
+      ],
+      "explanation": "Insulin tillverkas av betaceller i små cellklungor i bukspottkörteln som kallas Langerhans öar."
+    }
+  },
+  {
+    "id": "sci-108",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Newton_(unit)",
+    "en": {
+      "text": "What is the SI unit of force?",
+      "options": [
+        "Joule",
+        "Watt",
+        "Pascal",
+        "Newton"
+      ],
+      "explanation": "It is named after Isaac Newton: one newton accelerates a 1 kg mass by 1 metre per second squared."
+    },
+    "sv": {
+      "text": "Vilken är SI-enheten för kraft?",
+      "options": [
+        "Joule",
+        "Watt",
+        "Pascal",
+        "Newton"
+      ],
+      "explanation": "Den är uppkallad efter Isaac Newton: en newton ger massan 1 kg accelerationen 1 meter per sekund i kvadrat."
+    }
+  },
+  {
+    "id": "sci-109",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Photosynthesis",
+    "en": {
+      "text": "Which gas do plants take in from the air to carry out photosynthesis?",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "explanation": "Surprisingly, the oxygen plants give off comes from splitting water, not from the carbon dioxide."
+    },
+    "sv": {
+      "text": "Vilken gas tar växterna upp ur luften för att kunna fotosyntetisera?",
+      "options": [
+        "Syre",
+        "Koldioxid",
+        "Kväve",
+        "Väte"
+      ],
+      "explanation": "Det syre som växterna släpper ut kommer faktiskt från vatten som spjälkas, inte från koldioxiden."
+    }
+  },
+  {
+    "id": "sci-110",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Blue_whale",
+    "en": {
+      "text": "What is the largest animal known to have ever lived?",
+      "options": [
+        "Argentinosaurus",
+        "Megalodon",
+        "African elephant",
+        "Blue whale"
+      ],
+      "explanation": "Blue whales reach about 30 m and up to around 190 tonnes, larger than any known dinosaur."
+    },
+    "sv": {
+      "text": "Vilket är det största djur som veterligen har levt?",
+      "options": [
+        "Argentinosaurus",
+        "Megalodon",
+        "Afrikansk elefant",
+        "Blåval"
+      ],
+      "explanation": "Blåvalen kan bli omkring 30 meter lång och väga upp till runt 190 ton, mer än någon känd dinosaurie."
+    }
+  },
+  {
+    "id": "sci-111",
+    "category": "science",
+    "type": "mc",
+    "difficulty": 1,
+    "answer_index": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Mars",
+    "en": {
+      "text": "What gives Mars its reddish colour?",
+      "options": [
+        "Red algae",
+        "Hot lava",
+        "Iron oxide, essentially rust",
+        "Reflected light from the Sun's red glow"
+      ],
+      "explanation": "Iron oxide dust covers much of the surface. Up close the colour can look more like butterscotch."
+    },
+    "sv": {
+      "text": "Vad ger Mars dess rödaktiga färg?",
+      "options": [
+        "Röda alger",
+        "Het lava",
+        "Järnoxid, i princip rost",
+        "Återkastat rött ljus från solen"
+      ],
+      "explanation": "Damm av järnoxid täcker stora delar av ytan. På nära håll kan färgen snarare påminna om kola."
+    }
+  }
+]

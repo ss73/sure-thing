@@ -1,0 +1,2572 @@
+[
+  {
+    "id": "his-001",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Kalmar_Union",
+    "en": {
+      "text": "Which ruler brought Denmark, Norway and Sweden together in the Kalmar Union of 1397?",
+      "options": [
+        "Margaret I",
+        "Christian II",
+        "Gustav Vasa",
+        "Cnut the Great"
+      ],
+      "explanation": "Queen Margaret I engineered the union, and her grand-nephew Eric of Pomerania was crowned king of all three realms."
+    },
+    "sv": {
+      "text": "Vilken härskare förde samman Danmark, Norge och Sverige i Kalmarunionen 1397?",
+      "options": [
+        "Margareta",
+        "Kristian II",
+        "Gustav Vasa",
+        "Knut den store"
+      ],
+      "explanation": "Drottning Margareta låg bakom unionen, och hennes systerdotterson Erik av Pommern kröntes till kung över alla tre rikena."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "his-002",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Stockholm_Bloodbath",
+    "en": {
+      "text": "Which king ordered the mass executions known as the Stockholm Bloodbath in 1520?",
+      "options": [
+        "Gustav Vasa",
+        "Christian II",
+        "Eric of Pomerania",
+        "Charles XII"
+      ],
+      "explanation": "Christian II of Denmark had around 80–100 people executed after his coronation; in Sweden he is still remembered as 'Christian the Tyrant'."
+    },
+    "sv": {
+      "text": "Vilken kung låg bakom massavrättningarna som kallas Stockholms blodbad 1520?",
+      "options": [
+        "Gustav Vasa",
+        "Kristian II",
+        "Erik av Pommern",
+        "Karl XII"
+      ],
+      "explanation": "Kristian II lät avrätta omkring 80–100 personer efter sin kröning, och i Sverige kallas han fortfarande Kristian Tyrann."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "his-003",
+    "category": "history",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/National_Day_of_Sweden",
+    "en": {
+      "text": "Sweden's national day, 6 June, marks the date Gustav Vasa was elected king in 1523.",
+      "explanation": "True. The date also honours the adoption of later constitutions, but it only became a public holiday in 2005."
+    },
+    "sv": {
+      "text": "Sveriges nationaldag, den 6 juni, firar att Gustav Vasa valdes till kung 1523.",
+      "explanation": "Sant. Dagen firar även att senare regeringsformer antogs, men den blev helgdag först 2005."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "his-004",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Battle_of_Lützen_(1632)",
+    "en": {
+      "text": "In which battle was the Swedish king Gustavus Adolphus killed?",
+      "options": [
+        "Breitenfeld",
+        "Poltava",
+        "Lützen",
+        "Narva"
+      ],
+      "explanation": "The Swedes still won in 1632: after the king fell, his infantry overran the Imperial centre before nightfall."
+    },
+    "sv": {
+      "text": "I vilket slag stupade Gustav II Adolf?",
+      "options": [
+        "Breitenfeld",
+        "Poltava",
+        "Lützen",
+        "Narva"
+      ],
+      "explanation": "Svenskarna vann ändå slaget 1632: efter kungens död bröt infanteriet igenom kejsarnas center före mörkrets inbrott."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "his-005",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Battle_of_Poltava",
+    "en": {
+      "text": "Which 1709 battle against Peter the Great's Russia marked the beginning of the end of Sweden as a great power?",
+      "options": [
+        "Poltava",
+        "Lützen",
+        "Narva",
+        "Borodino"
+      ],
+      "explanation": "Charles XII's army was crushed near Poltava in present-day Ukraine, and Russia took over as the leading power in northern Europe."
+    },
+    "sv": {
+      "text": "Vilket slag mot Peter den stores Ryssland 1709 inledde slutet för Sverige som stormakt?",
+      "options": [
+        "Poltava",
+        "Lützen",
+        "Narva",
+        "Borodino"
+      ],
+      "explanation": "Karl XII:s armé krossades vid Poltava i dagens Ukraina, och Ryssland tog över som nordeuropas ledande makt."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "his-006",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Charles_XII_of_Sweden",
+    "en": {
+      "text": "After his defeat in 1709, the Swedish king Charles XII spent about five years as a guest in which empire?",
+      "options": [
+        "The Holy Roman Empire",
+        "The Russian Empire",
+        "The Persian Empire",
+        "The Ottoman Empire"
+      ],
+      "explanation": "He settled at Bender, and his hosts eventually grew so tired of him that janissaries stormed his camp and took him captive."
+    },
+    "sv": {
+      "text": "Efter nederlaget 1709 tillbringade Karl XII ungefär fem år som gäst i vilket rike?",
+      "options": [
+        "Tysk-romerska riket",
+        "Ryssland",
+        "Persien",
+        "Osmanska riket"
+      ],
+      "explanation": "Han slog sig ner vid Bender, och värdarna tröttnade till slut så mycket att janitsjarer stormade hans läger och tog honom tillfånga – den så kallade kalabaliken."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "his-007",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Charles_XII_of_Sweden",
+    "en": {
+      "text": "In which present-day country was Charles XII of Sweden killed in 1718?",
+      "options": [
+        "Denmark",
+        "Norway",
+        "Finland",
+        "Poland"
+      ],
+      "explanation": "He was hit in the head in the trenches at Fredriksten fortress, and it is still debated whether the shot came from the enemy or his own side."
+    },
+    "sv": {
+      "text": "I vilket nuvarande land dödades Karl XII 1718?",
+      "options": [
+        "Danmark",
+        "Norge",
+        "Finland",
+        "Polen"
+      ],
+      "explanation": "Han träffades i huvudet i löpgravarna vid Fredrikstens fästning, och det är fortfarande omstritt om skottet kom från fienden eller de egna leden."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "his-008",
+    "category": "history",
+    "type": "ballpark",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Lindisfarne",
+    "en": {
+      "text": "In what year did Vikings raid the monastery of Lindisfarne, often taken as the start of the Viking Age?",
+      "explanation": "The 793 attack on the island monastery off north-east England shocked Christian Europe."
+    },
+    "sv": {
+      "text": "Vilket år plundrade vikingar klostret på Lindisfarne, ofta räknat som vikingatidens början?",
+      "explanation": "Angreppet 793 på klostret på ön utanför nordöstra England chockade det kristna Europa."
+    },
+    "answer_num": 793,
+    "unit": "year",
+    "scale": "linear",
+    "min": 600,
+    "max": 1000
+  },
+  {
+    "id": "his-009",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/L'Anse_aux_Meadows",
+    "en": {
+      "text": "In which present-day country lies L'Anse aux Meadows, the only confirmed Norse site in the Americas?",
+      "options": [
+        "Greenland",
+        "United States",
+        "Canada",
+        "Iceland"
+      ],
+      "explanation": "The site on Newfoundland dates to around the year 1000, nearly five centuries before Columbus."
+    },
+    "sv": {
+      "text": "I vilket nuvarande land ligger L'Anse aux Meadows, den enda bekräftade nordiska boplatsen i Amerika?",
+      "options": [
+        "Grönland",
+        "USA",
+        "Kanada",
+        "Island"
+      ],
+      "explanation": "Platsen på Newfoundland är från omkring år 1000, nästan fem sekler före Columbus."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "his-010",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Varangian_Guard",
+    "en": {
+      "text": "The Varangian Guard, full of Norse warriors, served as bodyguards to which rulers?",
+      "options": [
+        "The kings of France",
+        "The popes",
+        "The caliphs of Baghdad",
+        "The Byzantine emperors"
+      ],
+      "explanation": "Scandinavians, mostly Swedes, travelled to Constantinople to serve, and runic graffiti in the Hagia Sophia is thought to be the guardsmen's work."
+    },
+    "sv": {
+      "text": "Väringagardet, fullt av nordiska krigare, var livvakt åt vilka härskare?",
+      "options": [
+        "Frankrikes kungar",
+        "Påvarna",
+        "Kaliferna i Bagdad",
+        "De bysantinska kejsarna"
+      ],
+      "explanation": "Skandinaver, främst svenskar, reste till Konstantinopel för att tjänstgöra, och runristningar i Hagia Sofia tros vara gardisternas verk."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "his-011",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge",
+    "en": {
+      "text": "Which Norwegian king died invading England in 1066, weeks before the Battle of Hastings?",
+      "options": [
+        "Harald Hardrada",
+        "Olaf Tryggvason",
+        "Harald Bluetooth",
+        "Sweyn Forkbeard"
+      ],
+      "explanation": "Harald Hardrada fell at Stamford Bridge; the battle is traditionally said to mark the end of the Viking Age."
+    },
+    "sv": {
+      "text": "Vilken norsk kung dog när han invaderade England 1066, veckor före slaget vid Hastings?",
+      "options": [
+        "Harald Hårdråde",
+        "Olav Tryggvason",
+        "Harald Blåtand",
+        "Sven Tveskägg"
+      ],
+      "explanation": "Harald Hårdråde stupade vid Stamford Bridge, och slaget brukar räknas som vikingatidens slut."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "his-012",
+    "category": "history",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Cnut",
+    "en": {
+      "text": "The Danish king Cnut the Great ruled England, Denmark and Sweden at the same time.",
+      "explanation": "False. His 'North Sea Empire' was England, Denmark and Norway, and it broke apart soon after his death in 1035."
+    },
+    "sv": {
+      "text": "Den danske kungen Knut den store härskade samtidigt över England, Danmark och Sverige.",
+      "explanation": "Falskt. Hans Nordsjövälde bestod av England, Danmark och Norge, och det föll sönder kort efter hans död 1035."
+    },
+    "answer_bool": false
+  },
+  {
+    "id": "his-013",
+    "category": "history",
+    "type": "ballpark",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Peace_of_Westphalia",
+    "en": {
+      "text": "In what year did the Peace of Westphalia end the Thirty Years' War?",
+      "explanation": "Sweden came out of the peace with territories in northern Germany, such as Western Pomerania."
+    },
+    "sv": {
+      "text": "Vilket år avslutade westfaliska freden trettioåriga kriget?",
+      "explanation": "Sverige fick genom freden landområden i norra Tyskland, bland annat Vorpommern."
+    },
+    "answer_num": 1648,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1500,
+    "max": 1800
+  },
+  {
+    "id": "his-014",
+    "category": "history",
+    "type": "hl",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Finnish_War",
+    "en": {
+      "text": "In what year did Sweden lose Finland to Russia?",
+      "explanation": "Finland had been part of the Swedish realm for centuries before becoming a Russian grand duchy in 1809."
+    },
+    "sv": {
+      "text": "Vilket år förlorade Sverige Finland till Ryssland?",
+      "explanation": "Finland hade varit en del av det svenska riket i sekler innan det blev ett ryskt storfurstendöme 1809."
+    },
+    "answer_num": 1809,
+    "reference_num": 1700,
+    "unit": "year"
+  },
+  {
+    "id": "his-015",
+    "category": "history",
+    "type": "hl",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Dissolution_of_the_union_between_Norway_and_Sweden",
+    "en": {
+      "text": "In what year was the union between Sweden and Norway dissolved?",
+      "explanation": "In the Norwegian referendum that year, 368,208 voted for dissolution and just 184 against."
+    },
+    "sv": {
+      "text": "Vilket år upplöstes unionen mellan Sverige och Norge?",
+      "explanation": "I den norska folkomröstningen samma år röstade 368 208 för upplösning och bara 184 emot."
+    },
+    "answer_num": 1905,
+    "reference_num": 1800,
+    "unit": "year"
+  },
+  {
+    "id": "his-016",
+    "category": "history",
+    "type": "ballpark",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Althing",
+    "en": {
+      "text": "In what year was Iceland's parliament, the Althing, founded?",
+      "explanation": "It first met in 930 at Þingvellir and claims to be the longest-running parliament in the world."
+    },
+    "sv": {
+      "text": "Vilket år grundades Islands parlament, Alltinget?",
+      "explanation": "Det samlades första gången 930 på Þingvellir och gör anspråk på att vara världens äldsta parlament."
+    },
+    "answer_num": 930,
+    "unit": "year",
+    "scale": "linear",
+    "min": 700,
+    "max": 1100
+  },
+  {
+    "id": "his-017",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Treaty_of_Roskilde",
+    "en": {
+      "text": "Which region did Denmark give up to Sweden in the Treaty of Roskilde in 1658?",
+      "options": [
+        "Gotland",
+        "Scania",
+        "Jämtland",
+        "Finland"
+      ],
+      "explanation": "Charles X Gustav forced the treaty after his army crossed the frozen straits of Denmark on foot."
+    },
+    "sv": {
+      "text": "Vilket landskap avträdde Danmark till Sverige genom freden i Roskilde 1658?",
+      "options": [
+        "Gotland",
+        "Skåne",
+        "Jämtland",
+        "Finland"
+      ],
+      "explanation": "Karl X Gustav tvingade fram freden efter att hans armé tågat över de frusna Bälten."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "his-018",
+    "category": "history",
+    "type": "tf",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Christina,_Queen_of_Sweden",
+    "en": {
+      "text": "Queen Christina of Sweden gave up her throne, converted to Catholicism and spent her later life in Rome.",
+      "explanation": "True. She abdicated in 1654 and is one of the few women buried in the Vatican Grottoes beneath St Peter's."
+    },
+    "sv": {
+      "text": "Drottning Kristina abdikerade, blev katolik och tillbringade resten av livet i Rom.",
+      "explanation": "Sant. Hon abdikerade 1654 och är en av få kvinnor som vilar i Vatikangrottorna under Peterskyrkan."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "his-019",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Charles_XIV_John",
+    "en": {
+      "text": "Before becoming king of Sweden, Jean-Baptiste Bernadotte was a marshal under which ruler?",
+      "options": [
+        "Louis XVI",
+        "Frederick the Great",
+        "Napoleon",
+        "Peter the Great"
+      ],
+      "explanation": "Sweden unexpectedly picked the French marshal as crown prince in 1810, and he founded the Bernadotte dynasty."
+    },
+    "sv": {
+      "text": "Innan han blev svensk kung var Jean-Baptiste Bernadotte marskalk under vilken härskare?",
+      "options": [
+        "Ludvig XVI",
+        "Fredrik den store",
+        "Napoleon",
+        "Peter den store"
+      ],
+      "explanation": "Sverige valde oväntat den franske marskalken till kronprins 1810, och han grundade ätten Bernadotte."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "his-020",
+    "category": "history",
+    "type": "hl",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Swedish–Norwegian_War_(1814)",
+    "en": {
+      "text": "In what year did Sweden fight the brief war against Norway that began its long era of military neutrality?",
+      "explanation": "The war lasted under three weeks in the summer of 1814; Sweden's next armed conflict with another state was the Libya intervention in 2011."
+    },
+    "sv": {
+      "text": "Vilket år utkämpade Sverige det korta kriget mot Norge som inledde landets långa period av militär neutralitet?",
+      "explanation": "Kriget varade knappt tre veckor sommaren 1814, och nästa gång Sverige deltog i en väpnad konflikt mot en annan stat var i Libyen 2011."
+    },
+    "answer_num": 1814,
+    "reference_num": 1914,
+    "unit": "year"
+  },
+  {
+    "id": "his-021",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Hanseatic_League",
+    "en": {
+      "text": "Which German city was the leading member of the medieval Hanseatic League?",
+      "options": [
+        "Lübeck",
+        "Munich",
+        "Cologne",
+        "Berlin"
+      ],
+      "explanation": "Lübeck was the League's informal capital, and many member towns adopted its town law."
+    },
+    "sv": {
+      "text": "Vilken tysk stad var den ledande medlemmen i den medeltida Hansan?",
+      "options": [
+        "Lübeck",
+        "München",
+        "Köln",
+        "Berlin"
+      ],
+      "explanation": "Lübeck var Hansans informella huvudstad, och många medlemsstäder tog över dess stadslag."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "his-022",
+    "category": "history",
+    "type": "hl",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+    "en": {
+      "text": "How tall was the Great Pyramid of Giza when it was completed?",
+      "explanation": "At about 146.6 metres it was the world's tallest human-made structure for more than 3,700 years."
+    },
+    "sv": {
+      "text": "Hur hög var Cheopspyramiden när den var färdig?",
+      "explanation": "Med sina cirka 146,6 meter var den världens högsta byggnadsverk i mer än 3 700 år."
+    },
+    "answer_num": 146.6,
+    "reference_num": 100,
+    "unit": "m"
+  },
+  {
+    "id": "his-023",
+    "category": "history",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Cleopatra",
+    "en": {
+      "text": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid of Giza.",
+      "explanation": "True. The pyramid was built around 2600 BC, over 2,500 years before Cleopatra died in 30 BC, while the Moon landing came about 2,000 years after her."
+    },
+    "sv": {
+      "text": "Kleopatra levde närmare månlandningen i tid än byggandet av Cheopspyramiden.",
+      "explanation": "Sant. Pyramiden byggdes omkring 2600 f.Kr., mer än 2 500 år innan Kleopatra dog år 30 f.Kr., medan månlandningen kom ungefär 2 000 år efter henne."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "his-024",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Cleopatra",
+    "en": {
+      "text": "What was the ethnic background of Cleopatra's royal family?",
+      "options": [
+        "Egyptian",
+        "Roman",
+        "Persian",
+        "Macedonian Greek"
+      ],
+      "explanation": "The Ptolemies descended from one of Alexander the Great's generals; Cleopatra is the only one of them known to have learned Egyptian."
+    },
+    "sv": {
+      "text": "Vilken etnisk bakgrund hade Kleopatras kungasläkt?",
+      "options": [
+        "Egyptisk",
+        "Romersk",
+        "Persisk",
+        "Makedonisk-grekisk"
+      ],
+      "explanation": "Ptolemaierna härstammade från en av Alexander den stores generaler, och Kleopatra är den enda av dem som veterligen lärde sig egyptiska."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "his-025",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Code_of_Hammurabi",
+    "en": {
+      "text": "In which ancient city did King Hammurabi issue his famous law code?",
+      "options": [
+        "Athens",
+        "Babylon",
+        "Thebes",
+        "Carthage"
+      ],
+      "explanation": "The best-known copy is a basalt stele from around 1750 BC, found at Susa in Iran and now in the Louvre."
+    },
+    "sv": {
+      "text": "I vilken antik stad utfärdade kung Hammurabi sin berömda lagsamling?",
+      "options": [
+        "Aten",
+        "Babylon",
+        "Thebe",
+        "Kartago"
+      ],
+      "explanation": "Den mest kända kopian är en basaltstele från omkring 1750 f.Kr., som hittades i Susa i Iran och i dag står på Louvren."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "his-026",
+    "category": "history",
+    "type": "hl",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar",
+    "en": {
+      "text": "How many stab wounds did Julius Caesar receive when he was assassinated?",
+      "explanation": "He was stabbed 23 times, yet an examination of the body found that only one wound, near his ribs, was fatal."
+    },
+    "sv": {
+      "text": "Hur många knivhugg fick Julius Caesar när han mördades?",
+      "explanation": "Han fick 23 hugg, men en undersökning av kroppen visade att bara ett av dem, vid revbenen, var dödligt."
+    },
+    "answer_num": 23,
+    "reference_num": 12,
+    "unit": "count"
+  },
+  {
+    "id": "his-027",
+    "category": "history",
+    "type": "ballpark",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD",
+    "en": {
+      "text": "In what year AD did Mount Vesuvius bury Pompeii?",
+      "explanation": "The ash preserved the town so well that the hollows left by victims' bodies could later be filled with plaster."
+    },
+    "sv": {
+      "text": "Vilket år e.Kr. begravde Vesuvius staden Pompeji?",
+      "explanation": "Askan bevarade staden så väl att hålrummen efter offrens kroppar senare kunde fyllas med gips."
+    },
+    "answer_num": 79,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1,
+    "max": 400
+  },
+  {
+    "id": "his-028",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Romulus_Augustulus",
+    "en": {
+      "text": "Who deposed Romulus Augustulus in 476, usually seen as the end of the Western Roman Empire?",
+      "options": [
+        "Attila",
+        "Alaric",
+        "Odoacer",
+        "Theodoric"
+      ],
+      "explanation": "Odoacer did not take the title of emperor; he sent the imperial regalia east to Constantinople and ruled Italy as king."
+    },
+    "sv": {
+      "text": "Vem avsatte Romulus Augustulus år 476, som brukar räknas som slutet för Västrom?",
+      "options": [
+        "Attila",
+        "Alarik",
+        "Odoaker",
+        "Teoderik"
+      ],
+      "explanation": "Odoaker tog inte kejsartiteln utan skickade de kejserliga insignierna österut till Konstantinopel och styrde Italien som kung."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "his-029",
+    "category": "history",
+    "type": "ballpark",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople",
+    "en": {
+      "text": "In what year did Constantinople fall to the Ottoman Turks?",
+      "explanation": "Sultan Mehmed II took the city on 29 May after a 53-day siege, ending the Byzantine Empire."
+    },
+    "sv": {
+      "text": "Vilket år föll Konstantinopel till osmanerna?",
+      "explanation": "Sultan Mehmed II intog staden den 29 maj efter 53 dagars belägring och gjorde slut på Bysantinska riket."
+    },
+    "answer_num": 1453,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1300,
+    "max": 1600
+  },
+  {
+    "id": "his-030",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Terracotta_Army",
+    "en": {
+      "text": "The Terracotta Army was buried to guard the tomb of which ruler?",
+      "options": [
+        "Qin Shi Huang",
+        "Kublai Khan",
+        "Genghis Khan",
+        "Emperor Meiji"
+      ],
+      "explanation": "China's first emperor was buried with thousands of life-size clay soldiers, found by farmers digging a well in 1974."
+    },
+    "sv": {
+      "text": "Terrakottaarmén begravdes för att vakta vilken härskares grav?",
+      "options": [
+        "Qin Shi Huangdi",
+        "Khubilai khan",
+        "Djingis khan",
+        "Kejsar Meiji"
+      ],
+      "explanation": "Kinas förste kejsare begravdes med tusentals soldater av lera i naturlig storlek, som bönder hittade när de grävde en brunn 1974."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "his-031",
+    "category": "history",
+    "type": "hl",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+    "en": {
+      "text": "How old was Alexander the Great when he died?",
+      "explanation": "He died at 32 in Babylon, having built one of the largest empires of the ancient world in little over a decade."
+    },
+    "sv": {
+      "text": "Hur gammal var Alexander den store när han dog?",
+      "explanation": "Han dog i Babylon, 32 år gammal, efter att på drygt tio år ha byggt ett av antikens största riken."
+    },
+    "answer_num": 32,
+    "reference_num": 45,
+    "unit": "years"
+  },
+  {
+    "id": "his-032",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+    "en": {
+      "text": "Which philosopher was the teenage Alexander the Great's tutor?",
+      "options": [
+        "Socrates",
+        "Aristotle",
+        "Plato",
+        "Diogenes"
+      ],
+      "explanation": "Aristotle taught him until he was 16 and gave him an annotated copy of the Iliad that he later carried on campaign."
+    },
+    "sv": {
+      "text": "Vilken filosof var den unge Alexander den stores lärare?",
+      "options": [
+        "Sokrates",
+        "Aristoteles",
+        "Platon",
+        "Diogenes"
+      ],
+      "explanation": "Aristoteles undervisade honom tills han var 16 och gav honom ett kommenterat exemplar av Iliaden som han sedan bar med sig på fälttågen."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "his-033",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Battle_of_Thermopylae",
+    "en": {
+      "text": "Which Persian king led the army that defeated the Spartans at Thermopylae in 480 BC?",
+      "options": [
+        "Cyrus the Great",
+        "Darius I",
+        "Xerxes I",
+        "Cambyses II"
+      ],
+      "explanation": "Xerxes won the battle, but his invasion of Greece failed after the naval defeat at Salamis later the same year."
+    },
+    "sv": {
+      "text": "Vilken persisk kung ledde hären som besegrade spartanerna vid Thermopyle 480 f.Kr.?",
+      "options": [
+        "Kyros den store",
+        "Dareios I",
+        "Xerxes I",
+        "Kambyses II"
+      ],
+      "explanation": "Xerxes vann slaget, men invasionen av Grekland misslyckades efter sjönederlaget vid Salamis samma år."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "his-034",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Rosetta_Stone",
+    "en": {
+      "text": "The Rosetta Stone carries the same decree in Egyptian hieroglyphs, Demotic and which third script?",
+      "options": [
+        "Ancient Greek",
+        "Latin",
+        "Aramaic",
+        "Phoenician"
+      ],
+      "explanation": "French soldiers found it in 1799, and the Greek text was the key that let scholars crack hieroglyphs."
+    },
+    "sv": {
+      "text": "Rosettestenen bär samma dekret med hieroglyfer, demotisk skrift och vilken tredje skrift?",
+      "options": [
+        "Forngrekiska",
+        "Latin",
+        "Arameiska",
+        "Feniciska"
+      ],
+      "explanation": "Franska soldater hittade den 1799, och den grekiska texten blev nyckeln till att tyda hieroglyferna."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "his-035",
+    "category": "history",
+    "type": "ballpark",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Tutankhamun",
+    "en": {
+      "text": "In what year did Howard Carter discover Tutankhamun's tomb?",
+      "explanation": "Although robbed in ancient times, the tomb still held much of its treasure and the undisturbed mummy of the king, who died at about 19."
+    },
+    "sv": {
+      "text": "Vilket år hittade Howard Carter Tutankhamuns grav?",
+      "explanation": "Graven hade plundrats redan under antiken men rymde ändå stora delar av skatterna och kungens orörda mumie. Han dog vid ungefär 19 års ålder."
+    },
+    "answer_num": 1922,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1800,
+    "max": 2000
+  },
+  {
+    "id": "his-036",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Machu_Picchu",
+    "en": {
+      "text": "Which civilisation built Machu Picchu?",
+      "options": [
+        "The Maya",
+        "The Aztecs",
+        "The Olmecs",
+        "The Inca"
+      ],
+      "explanation": "It was built around 1450, probably as an estate for the emperor Pachacuti, and abandoned about a century later."
+    },
+    "sv": {
+      "text": "Vilken civilisation byggde Machu Picchu?",
+      "options": [
+        "Mayafolket",
+        "Aztekerna",
+        "Olmekerna",
+        "Inkafolket"
+      ],
+      "explanation": "Den byggdes omkring 1450, troligen som ett gods åt kejsaren Pachacútec, och övergavs ungefär hundra år senare."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "his-037",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Quipu",
+    "en": {
+      "text": "What did the Inca use to keep records in place of writing?",
+      "options": [
+        "Clay tablets",
+        "Knotted cords",
+        "Carved bones",
+        "Painted pebbles"
+      ],
+      "explanation": "Quipus stored numbers in knots on strings; some scholars think they may also have stored narratives."
+    },
+    "sv": {
+      "text": "Vad använde inkafolket för att föra register i stället för skrift?",
+      "options": [
+        "Lertavlor",
+        "Knutade snören",
+        "Ristade ben",
+        "Målade stenar"
+      ],
+      "explanation": "Quipus lagrade tal som knutar på snören, och vissa forskare tror att de även kan ha bevarat berättelser."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "his-038",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Tenochtitlan",
+    "en": {
+      "text": "Which modern capital stands on the ruins of the Aztec capital Tenochtitlan?",
+      "options": [
+        "Lima",
+        "Guatemala City",
+        "Mexico City",
+        "Bogotá"
+      ],
+      "explanation": "Tenochtitlan was built on an island in Lake Texcoco, and Cortés founded the Spanish capital directly on its ruins."
+    },
+    "sv": {
+      "text": "Vilken nutida huvudstad ligger på ruinerna av aztekernas huvudstad Tenochtitlan?",
+      "options": [
+        "Lima",
+        "Guatemala City",
+        "Mexico City",
+        "Bogotá"
+      ],
+      "explanation": "Tenochtitlan byggdes på en ö i Texcocosjön, och Cortés grundade den spanska huvudstaden direkt på dess ruiner."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "his-039",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Atahualpa",
+    "en": {
+      "text": "Which captured Inca emperor offered Francisco Pizarro a room filled with gold as ransom?",
+      "options": [
+        "Pachacuti",
+        "Manco Inca",
+        "Huayna Capac",
+        "Atahualpa"
+      ],
+      "explanation": "He promised to fill it once with gold and twice with silver; the Spanish took the treasure and executed him anyway in 1533."
+    },
+    "sv": {
+      "text": "Vilken tillfångatagen inkakejsare erbjöd Francisco Pizarro ett rum fyllt med guld som lösen?",
+      "options": [
+        "Pachacútec",
+        "Manco Inca",
+        "Huayna Cápac",
+        "Atahualpa"
+      ],
+      "explanation": "Han lovade att fylla det en gång med guld och två gånger med silver. Spanjorerna tog skatten men avrättade honom ändå 1533."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "his-040",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Mansa_Musa",
+    "en": {
+      "text": "Mansa Musa, whose lavish pilgrimage to Mecca reportedly lowered the value of gold in Egypt, ruled which empire?",
+      "options": [
+        "Songhai",
+        "Mali",
+        "Ghana",
+        "Aksum"
+      ],
+      "explanation": "According to an Arab writer of the time, his gifts in Cairo in 1324 kept gold's value down for at least twelve years."
+    },
+    "sv": {
+      "text": "Mansa Musa, vars påkostade pilgrimsfärd till Mecka sägs ha sänkt guldets värde i Egypten, styrde vilket rike?",
+      "options": [
+        "Songhai",
+        "Mali",
+        "Ghana",
+        "Aksum"
+      ],
+      "explanation": "Enligt en samtida arabisk skribent höll hans gåvor i Kairo 1324 nere guldets värde i minst tolv år."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "his-041",
+    "category": "history",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+    "en": {
+      "text": "The country Zimbabwe is named after a medieval stone city built in southern Africa.",
+      "explanation": "True. Great Zimbabwe's walls were built without mortar, and white Rhodesian authorities long claimed that Africans could not have built them."
+    },
+    "sv": {
+      "text": "Landet Zimbabwe har fått sitt namn efter en medeltida stenstad i södra Afrika.",
+      "explanation": "Sant. Murarna i Stora Zimbabwe byggdes utan murbruk, och den vita regimen i Rhodesia hävdade länge att afrikaner inte kunde ha byggt dem."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "his-042",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Battle_of_Adwa",
+    "en": {
+      "text": "At the Battle of Adwa in 1896, Ethiopia decisively defeated which European power?",
+      "options": [
+        "Italy",
+        "Britain",
+        "France",
+        "Germany"
+      ],
+      "explanation": "The defeat forced Italy to recognise Ethiopia's sovereignty, while almost all of Africa was being colonised."
+    },
+    "sv": {
+      "text": "I slaget vid Adwa 1896 besegrade Etiopien vilken europeisk makt?",
+      "options": [
+        "Italien",
+        "Storbritannien",
+        "Frankrike",
+        "Tyskland"
+      ],
+      "explanation": "Nederlaget tvingade Italien att erkänna Etiopiens självständighet, medan nästan hela Afrika koloniserades."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "his-043",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Kublai_Khan",
+    "en": {
+      "text": "Which Chinese dynasty did Kublai Khan found?",
+      "options": [
+        "Ming",
+        "Song",
+        "Yuan",
+        "Qing"
+      ],
+      "explanation": "Kublai, a grandson of Genghis Khan, became the first non-Han emperor to rule all of China proper."
+    },
+    "sv": {
+      "text": "Vilken kinesisk dynasti grundade Khubilai khan?",
+      "options": [
+        "Ming",
+        "Song",
+        "Yuan",
+        "Qing"
+      ],
+      "explanation": "Khubilai, sonson till Djingis khan, blev den förste icke-hankinesiske kejsaren som styrde hela det egentliga Kina."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "his-044",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Marco_Polo",
+    "en": {
+      "text": "Which city was the explorer Marco Polo from?",
+      "options": [
+        "Genoa",
+        "Venice",
+        "Florence",
+        "Lisbon"
+      ],
+      "explanation": "His travel account was dictated to a fellow prisoner while he was held in a Genoese jail."
+    },
+    "sv": {
+      "text": "Vilken stad kom upptäcktsresanden Marco Polo från?",
+      "options": [
+        "Genua",
+        "Venedig",
+        "Florens",
+        "Lissabon"
+      ],
+      "explanation": "Hans reseskildring dikterades för en medfånge medan han satt i fängelse i Genua."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "his-045",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Ibn_Battuta",
+    "en": {
+      "text": "Ibn Battuta, who travelled further than any known pre-modern explorer, came from which present-day country?",
+      "options": [
+        "Egypt",
+        "Persia",
+        "Turkey",
+        "Morocco"
+      ],
+      "explanation": "Born in Tangier, he spent about 30 years travelling through Africa, Asia and Europe."
+    },
+    "sv": {
+      "text": "Ibn Battuta, som reste längre än någon annan känd upptäckare före den moderna tiden, kom från vilket nuvarande land?",
+      "options": [
+        "Egypten",
+        "Iran",
+        "Turkiet",
+        "Marocko"
+      ],
+      "explanation": "Han föddes i Tanger och reste i omkring 30 år genom Afrika, Asien och Europa."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "his-046",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Zheng_He",
+    "en": {
+      "text": "Admiral Zheng He led huge treasure fleets across the Indian Ocean for which Chinese dynasty?",
+      "options": [
+        "Ming",
+        "Tang",
+        "Han",
+        "Qing"
+      ],
+      "explanation": "His seven voyages reached as far as East Africa, decades before European ships rounded Africa."
+    },
+    "sv": {
+      "text": "Amiral Zheng He ledde enorma skattflottor över Indiska oceanen för vilken kinesisk dynasti?",
+      "options": [
+        "Ming",
+        "Tang",
+        "Han",
+        "Qing"
+      ],
+      "explanation": "Hans sju resor nådde ända till Östafrika, årtionden innan europeiska fartyg rundade Afrika."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "his-047",
+    "category": "history",
+    "type": "tf",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Ferdinand_Magellan",
+    "en": {
+      "text": "Ferdinand Magellan completed the first voyage around the world.",
+      "explanation": "False. Magellan was killed in the Philippines in 1521; Juan Sebastián Elcano led the survivors home."
+    },
+    "sv": {
+      "text": "Ferdinand Magellan fullbordade den första resan runt jorden.",
+      "explanation": "Falskt. Magellan dödades i Filippinerna 1521, och Juan Sebastián Elcano ledde de överlevande hem."
+    },
+    "answer_bool": false
+  },
+  {
+    "id": "his-048",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+    "en": {
+      "text": "Where did Christopher Columbus first make landfall in the Americas in 1492?",
+      "options": [
+        "The Bahamas",
+        "Cuba",
+        "Florida",
+        "Brazil"
+      ],
+      "explanation": "He landed on an island the locals called Guanahani, and never clearly gave up his belief that he had reached Asia."
+    },
+    "sv": {
+      "text": "Var steg Christofer Columbus först i land i Amerika 1492?",
+      "options": [
+        "Bahamas",
+        "Kuba",
+        "Florida",
+        "Brasilien"
+      ],
+      "explanation": "Han landsteg på en ö som invånarna kallade Guanahani och övergav aldrig riktigt tron att han nått Asien."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "his-049",
+    "category": "history",
+    "type": "ballpark",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Vasco_da_Gama",
+    "en": {
+      "text": "In what year did Vasco da Gama reach India, completing the first sea voyage from Europe to Asia around Africa?",
+      "explanation": "He landed near Calicut in May, opening a sea route that let Portugal build a trading empire in Asia."
+    },
+    "sv": {
+      "text": "Vilket år nådde Vasco da Gama Indien och fullbordade den första sjöresan från Europa till Asien runt Afrika?",
+      "explanation": "Han landsteg vid Calicut i maj och öppnade en sjöväg som lät Portugal bygga ett handelsimperium i Asien."
+    },
+    "answer_num": 1498,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1400,
+    "max": 1600
+  },
+  {
+    "id": "his-050",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Roald_Amundsen",
+    "en": {
+      "text": "Who led the first expedition to reach the South Pole, in December 1911?",
+      "options": [
+        "Robert Falcon Scott",
+        "Roald Amundsen",
+        "Ernest Shackleton",
+        "Fridtjof Nansen"
+      ],
+      "explanation": "Amundsen's team beat Scott's by about a month, helped by sled dogs and skilled skiing."
+    },
+    "sv": {
+      "text": "Vem ledde den första expeditionen som nådde sydpolen, i december 1911?",
+      "options": [
+        "Robert Falcon Scott",
+        "Roald Amundsen",
+        "Ernest Shackleton",
+        "Fridtjof Nansen"
+      ],
+      "explanation": "Amundsens lag var ungefär en månad före Scotts, mycket tack vare slädhundar och skidor."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "his-051",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Black_Death",
+    "en": {
+      "text": "Roughly what share of Europe's population did the Black Death kill between 1346 and 1353?",
+      "options": [
+        "About 2%",
+        "About 10%",
+        "30–60%",
+        "Over 90%"
+      ],
+      "explanation": "Estimates range from about 30% to 60%. The disease was caused by the bacterium Yersinia pestis, spread largely by fleas."
+    },
+    "sv": {
+      "text": "Ungefär hur stor del av Europas befolkning dog i digerdöden 1346–1353?",
+      "options": [
+        "Cirka 2 %",
+        "Cirka 10 %",
+        "30–60 %",
+        "Över 90 %"
+      ],
+      "explanation": "Uppskattningarna landar på mellan 30 och 60 procent. Sjukdomen orsakades av bakterien Yersinia pestis, som till stor del spreds av loppor."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "his-052",
+    "category": "history",
+    "type": "hl",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Hundred_Years'_War",
+    "en": {
+      "text": "How many years did the Hundred Years' War between England and France actually last?",
+      "explanation": "It actually lasted 116 years, broken up by long truces."
+    },
+    "sv": {
+      "text": "Hur många år varade hundraårskriget mellan England och Frankrike egentligen?",
+      "explanation": "Det varade i själva verket 116 år, med långa vapenvilor emellan."
+    },
+    "answer_num": 116,
+    "reference_num": 100,
+    "unit": "years"
+  },
+  {
+    "id": "his-053",
+    "category": "history",
+    "type": "hl",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War",
+    "en": {
+      "text": "How long did the Anglo-Zanzibar War of 1896 last?",
+      "explanation": "Somewhere between 38 and 45 minutes, making it the shortest war on record."
+    },
+    "sv": {
+      "text": "Hur länge varade kriget mellan Storbritannien och Zanzibar 1896?",
+      "explanation": "Någonstans mellan 38 och 45 minuter, vilket gör det till det kortaste krig som finns dokumenterat."
+    },
+    "answer_num": 38,
+    "reference_num": 90,
+    "unit": "minutes"
+  },
+  {
+    "id": "his-054",
+    "category": "history",
+    "type": "ballpark",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Ninety-five_Theses",
+    "en": {
+      "text": "In what year did Martin Luther write his Ninety-five Theses, the spark of the Reformation?",
+      "explanation": "The famous image of Luther nailing them to a church door in Wittenberg may never have happened; posting theses for debate was routine anyway."
+    },
+    "sv": {
+      "text": "Vilket år skrev Martin Luther sina 95 teser, gnistan till reformationen?",
+      "explanation": "Den berömda bilden av Luther som spikar upp dem på en kyrkdörr i Wittenberg kanske aldrig hände, och att anslå teser för debatt var ändå rutin."
+    },
+    "answer_num": 1517,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1400,
+    "max": 1650
+  },
+  {
+    "id": "his-055",
+    "category": "history",
+    "type": "hl",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Storming_of_the_Bastille",
+    "en": {
+      "text": "How many prisoners were held in the Bastille when it was stormed on 14 July 1789?",
+      "explanation": "Only seven, yet the storming of the half-empty fortress became the symbol of the French Revolution."
+    },
+    "sv": {
+      "text": "Hur många fångar satt i Bastiljen när den stormades den 14 juli 1789?",
+      "explanation": "Bara sju, men stormningen av den halvtomma fästningen blev ändå franska revolutionens symbol."
+    },
+    "answer_num": 7,
+    "reference_num": 60,
+    "unit": "count"
+  },
+  {
+    "id": "his-056",
+    "category": "history",
+    "type": "tf",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Napoleon",
+    "en": {
+      "text": "Napoleon was born on Corsica only a year after the island became French.",
+      "explanation": "True. Genoa ceded Corsica to France in 1768, and Napoleon was born in Ajaccio in 1769."
+    },
+    "sv": {
+      "text": "Napoleon föddes på Korsika bara ett år efter att ön blivit fransk.",
+      "explanation": "Sant. Genua avträdde Korsika till Frankrike 1768, och Napoleon föddes i Ajaccio 1769."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "his-057",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Battle_of_Waterloo",
+    "en": {
+      "text": "In which present-day country was the Battle of Waterloo fought?",
+      "options": [
+        "France",
+        "Belgium",
+        "Netherlands",
+        "Germany"
+      ],
+      "explanation": "Napoleon was beaten near Waterloo in 1815 by Wellington's coalition army and Blücher's Prussians."
+    },
+    "sv": {
+      "text": "I vilket nuvarande land utkämpades slaget vid Waterloo?",
+      "options": [
+        "Frankrike",
+        "Belgien",
+        "Nederländerna",
+        "Tyskland"
+      ],
+      "explanation": "Napoleon besegrades nära Waterloo 1815 av Wellingtons koalitionsarmé och Blüchers preussare."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "his-058",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Haitian_Revolution",
+    "en": {
+      "text": "Which country became independent in 1804 after a revolt by enslaved people?",
+      "options": [
+        "Haiti",
+        "Jamaica",
+        "Cuba",
+        "Brazil"
+      ],
+      "explanation": "The revolt against French rule is one of the only slave uprisings in history that led to a new state."
+    },
+    "sv": {
+      "text": "Vilket land blev självständigt 1804 efter ett uppror av förslavade människor?",
+      "options": [
+        "Haiti",
+        "Jamaica",
+        "Kuba",
+        "Brasilien"
+      ],
+      "explanation": "Upproret mot det franska styret är ett av historiens få slavuppror som ledde till att en ny stat bildades."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "his-059",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Simón_Bolívar",
+    "en": {
+      "text": "Which country is named after the independence leader Simón Bolívar?",
+      "options": [
+        "Colombia",
+        "Ecuador",
+        "Peru",
+        "Bolivia"
+      ],
+      "explanation": "Venezuela also carries his name in its official title, the Bolivarian Republic of Venezuela."
+    },
+    "sv": {
+      "text": "Vilket land är uppkallat efter frihetshjälten Simón Bolívar?",
+      "options": [
+        "Colombia",
+        "Ecuador",
+        "Peru",
+        "Bolivia"
+      ],
+      "explanation": "Även Venezuela bär hans namn i sitt officiella namn, Bolivarianska republiken Venezuela."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "his-060",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Dejima",
+    "en": {
+      "text": "During Japan's long period of isolation, which Europeans were allowed to trade from the artificial island of Dejima?",
+      "options": [
+        "The Portuguese",
+        "The Spanish",
+        "The Dutch",
+        "The English"
+      ],
+      "explanation": "From 1641 to 1858 the Dutch were the only Westerners with access to the Japanese market."
+    },
+    "sv": {
+      "text": "Under Japans långa isolering, vilka européer fick handla från den konstgjorda ön Dejima?",
+      "options": [
+        "Portugiserna",
+        "Spanjorerna",
+        "Holländarna",
+        "Engelsmännen"
+      ],
+      "explanation": "Från 1641 till 1858 var holländarna de enda västerlänningar som fick tillgång till den japanska marknaden."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "his-061",
+    "category": "history",
+    "type": "tf",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Treaty_of_Nanking",
+    "en": {
+      "text": "Britain gained Hong Kong Island as a result of the First Opium War.",
+      "explanation": "True. The 1842 Treaty of Nanking ceded the island to Britain 'in perpetuity'."
+    },
+    "sv": {
+      "text": "Storbritannien fick Hongkongön som en följd av det första opiumkriget.",
+      "explanation": "Sant. Genom Nanjingfördraget 1842 avträddes ön till Storbritannien ”för all framtid”."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "his-062",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Taj_Mahal",
+    "en": {
+      "text": "The Mughal emperor Shah Jahan built the Taj Mahal as a tomb for whom?",
+      "options": [
+        "His wife",
+        "His mother",
+        "His father",
+        "His teacher"
+      ],
+      "explanation": "Mumtaz Mahal died in 1631 giving birth to their 14th child; the complex took about two decades to finish."
+    },
+    "sv": {
+      "text": "Mogulkejsaren Shah Jahan byggde Taj Mahal som grav åt vem?",
+      "options": [
+        "Sin hustru",
+        "Sin mor",
+        "Sin far",
+        "Sin lärare"
+      ],
+      "explanation": "Mumtaz Mahal dog 1631 när hon födde parets fjortonde barn, och anläggningen tog runt två decennier att bygga."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "his-063",
+    "category": "history",
+    "type": "hl",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Salt_March",
+    "en": {
+      "text": "How far did Gandhi walk on the Salt March of 1930?",
+      "explanation": "He walked about 387 km in 24 days to Dandi, where he broke the British salt laws."
+    },
+    "sv": {
+      "text": "Hur långt gick Gandhi under saltmarschen 1930?",
+      "explanation": "Han gick omkring 387 km på 24 dagar till Dandi, där han bröt mot de brittiska saltlagarna."
+    },
+    "answer_num": 387,
+    "reference_num": 150,
+    "unit": "km"
+  },
+  {
+    "id": "his-064",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand",
+    "en": {
+      "text": "In which city was Archduke Franz Ferdinand assassinated in June 1914?",
+      "options": [
+        "Vienna",
+        "Belgrade",
+        "Sarajevo",
+        "Budapest"
+      ],
+      "explanation": "His driver took a wrong turn because a route change had not been passed on, bringing the car right past Gavrilo Princip."
+    },
+    "sv": {
+      "text": "I vilken stad mördades ärkehertig Franz Ferdinand i juni 1914?",
+      "options": [
+        "Wien",
+        "Belgrad",
+        "Sarajevo",
+        "Budapest"
+      ],
+      "explanation": "Chauffören svängde fel eftersom en ändrad färdväg aldrig meddelats, och bilen hamnade precis framför Gavrilo Princip."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "his-065",
+    "category": "history",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Treaty_of_Versailles",
+    "en": {
+      "text": "The Treaty of Versailles was signed exactly five years after the assassination that triggered the First World War.",
+      "explanation": "True. It was signed on 28 June 1919 in the Hall of Mirrors, where the German Empire had been proclaimed in 1871."
+    },
+    "sv": {
+      "text": "Versaillesfreden undertecknades exakt fem år efter mordet som utlöste första världskriget.",
+      "explanation": "Sant. Den undertecknades den 28 juni 1919 i Spegelsalen, där Tyska riket hade utropats 1871."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "his-066",
+    "category": "history",
+    "type": "tf",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/October_Revolution",
+    "en": {
+      "text": "By the calendar used in most of the world, Russia's October Revolution took place in November.",
+      "explanation": "True. Russia still used the Julian calendar, so 25 October 1917 there was 7 November elsewhere."
+    },
+    "sv": {
+      "text": "Enligt den kalender som används i större delen av världen ägde ryska oktoberrevolutionen rum i november.",
+      "explanation": "Sant. Ryssland använde fortfarande den julianska kalendern, så den 25 oktober 1917 där var den 7 november på andra håll."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "his-067",
+    "category": "history",
+    "type": "hl",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/House_of_Romanov",
+    "en": {
+      "text": "For how many years did the Romanov dynasty rule Russia?",
+      "explanation": "From Michael's election in 1613 to Nicholas II's abdication in 1917: 304 years."
+    },
+    "sv": {
+      "text": "Hur många år regerade ätten Romanov i Ryssland?",
+      "explanation": "Från Mikaels val 1613 till Nikolaj II:s abdikation 1917 – 304 år."
+    },
+    "answer_num": 304,
+    "reference_num": 200,
+    "unit": "years"
+  },
+  {
+    "id": "his-068",
+    "category": "history",
+    "type": "ballpark",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Winter_War",
+    "en": {
+      "text": "How many days did the Winter War between Finland and the Soviet Union last?",
+      "explanation": "It ran from 30 November 1939 to 13 March 1940, about 105 days, and Finland gave up 9% of its territory."
+    },
+    "sv": {
+      "text": "Hur många dagar varade vinterkriget mellan Finland och Sovjetunionen?",
+      "explanation": "Det pågick från den 30 november 1939 till den 13 mars 1940, ungefär 105 dagar, och Finland fick avträda 9 procent av sitt territorium."
+    },
+    "answer_num": 105,
+    "unit": "days",
+    "scale": "linear",
+    "min": 10,
+    "max": 400
+  },
+  {
+    "id": "his-069",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Raoul_Wallenberg",
+    "en": {
+      "text": "In which city did the Swedish diplomat Raoul Wallenberg protect Jews with Swedish protective passports in 1944?",
+      "options": [
+        "Warsaw",
+        "Budapest",
+        "Prague",
+        "Vienna"
+      ],
+      "explanation": "He was detained by Soviet agents in January 1945 and vanished; Sweden formally declared him dead only in 2016."
+    },
+    "sv": {
+      "text": "I vilken stad skyddade den svenske diplomaten Raoul Wallenberg judar med svenska skyddspass 1944?",
+      "options": [
+        "Warszawa",
+        "Budapest",
+        "Prag",
+        "Wien"
+      ],
+      "explanation": "Han greps av sovjetiska agenter i januari 1945 och försvann. Sverige dödförklarade honom formellt först 2016."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "his-070",
+    "category": "history",
+    "type": "ballpark",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Berlin_Wall",
+    "en": {
+      "text": "In what year did East Germany begin building the Berlin Wall?",
+      "explanation": "Construction began on 13 August 1961, and the wall stood for about 28 years until it was opened on 9 November 1989."
+    },
+    "sv": {
+      "text": "Vilket år började Östtyskland bygga Berlinmuren?",
+      "explanation": "Bygget inleddes den 13 augusti 1961, och muren stod i ungefär 28 år tills den öppnades den 9 november 1989."
+    },
+    "answer_num": 1961,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1940,
+    "max": 2000
+  },
+  {
+    "id": "his-071",
+    "category": "history",
+    "type": "hl",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+    "en": {
+      "text": "How many years did Nelson Mandela spend in prison?",
+      "explanation": "He was held for 27 years, many of them on Robben Island, and became South Africa's president four years after his release."
+    },
+    "sv": {
+      "text": "Hur många år satt Nelson Mandela i fängelse?",
+      "explanation": "Han satt fängslad i 27 år, många av dem på Robben Island, och blev Sydafrikas president fyra år efter att han släppts."
+    },
+    "answer_num": 27,
+    "reference_num": 15,
+    "unit": "years"
+  },
+  {
+    "id": "his-072",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Chernobyl_disaster",
+    "en": {
+      "text": "In April 1986, radiation alarms at a nuclear plant in which country gave the outside world its first sign of the Chernobyl disaster?",
+      "options": [
+        "Sweden",
+        "Finland",
+        "Poland",
+        "Norway"
+      ],
+      "explanation": "Workers at Forsmark, over 1,000 km away, set off the alarms, and Swedish authorities worked out the fallout came from the Soviet Union."
+    },
+    "sv": {
+      "text": "Vid ett kärnkraftverk i vilket land gick strålningslarmet i april 1986 och gav omvärlden den första signalen om Tjernobylolyckan?",
+      "options": [
+        "Sverige",
+        "Finland",
+        "Polen",
+        "Norge"
+      ],
+      "explanation": "Det var vid Forsmark, mer än 1 000 km bort, som larmet gick, och svenska myndigheter kunde räkna ut att nedfallet kom från Sovjetunionen."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "his-073",
+    "category": "history",
+    "type": "hl",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Titanic",
+    "en": {
+      "text": "How many lifeboats did the Titanic carry?",
+      "explanation": "Its 20 boats could hold 1,178 people, only about a third of the ship's full capacity."
+    },
+    "sv": {
+      "text": "Hur många livbåtar hade Titanic?",
+      "explanation": "De 20 båtarna rymde 1 178 personer, bara ungefär en tredjedel av fartygets fulla kapacitet."
+    },
+    "answer_num": 20,
+    "reference_num": 48,
+    "unit": "count"
+  },
+  {
+    "id": "his-074",
+    "category": "history",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+    "en": {
+      "text": "Saint Petersburg was founded on land that Russia had just captured from Sweden.",
+      "explanation": "True. Peter the Great took the Swedish fortress of Nyenskans in May 1703 and founded his new city weeks later."
+    },
+    "sv": {
+      "text": "Sankt Petersburg grundades på mark som Ryssland nyss hade erövrat från Sverige.",
+      "explanation": "Sant. Peter den store intog den svenska skansen Nyen i maj 1703 och grundade sin nya stad några veckor senare."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "his-075",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Catherine_the_Great",
+    "en": {
+      "text": "Catherine the Great of Russia was born a princess of which nationality?",
+      "options": [
+        "German",
+        "Russian",
+        "Polish",
+        "Swedish"
+      ],
+      "explanation": "Born Sophie of Anhalt-Zerbst in Stettin, she seized the throne from her own husband, Peter III, in a coup in 1762."
+    },
+    "sv": {
+      "text": "Katarina den stora av Ryssland föddes som prinsessa av vilken nationalitet?",
+      "options": [
+        "Tysk",
+        "Rysk",
+        "Polsk",
+        "Svensk"
+      ],
+      "explanation": "Hon föddes som Sophie av Anhalt-Zerbst i Stettin och tog makten från sin egen make Peter III genom en kupp 1762."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "his-076",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas",
+    "en": {
+      "text": "The Treaty of Tordesillas in 1494 divided newly found lands outside Europe between which two powers?",
+      "options": [
+        "England and France",
+        "Portugal and Castile",
+        "Castile and England",
+        "Portugal and the Netherlands"
+      ],
+      "explanation": "The dividing line gave Portugal a claim to eastern Brazil, which is why Brazilians speak Portuguese today."
+    },
+    "sv": {
+      "text": "Fördraget i Tordesillas 1494 delade upp nyupptäckta länder utanför Europa mellan vilka två makter?",
+      "options": [
+        "England och Frankrike",
+        "Portugal och Kastilien",
+        "Kastilien och England",
+        "Portugal och Nederländerna"
+      ],
+      "explanation": "Gränslinjen gav Portugal anspråk på östra Brasilien, och därför talar brasilianare portugisiska i dag."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "his-077",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/James_Cook",
+    "en": {
+      "text": "Where was the explorer James Cook killed in 1779?",
+      "options": [
+        "Tahiti",
+        "New Zealand",
+        "Hawaii",
+        "Australia"
+      ],
+      "explanation": "He died at Kealakekua Bay after trying to take a Hawaiian king hostage to get a stolen boat back."
+    },
+    "sv": {
+      "text": "Var dödades upptäcktsresanden James Cook 1779?",
+      "options": [
+        "Tahiti",
+        "Nya Zeeland",
+        "Hawaii",
+        "Australien"
+      ],
+      "explanation": "Han dog vid Kealakekuabukten efter att ha försökt ta en hawaiisk kung som gisslan för att få tillbaka en stulen båt."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "his-078",
+    "category": "history",
+    "type": "ballpark",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/First_Fleet",
+    "en": {
+      "text": "In what year did the First Fleet of British convicts arrive to found a colony in Australia?",
+      "explanation": "The eleven ships reached Botany Bay in January 1788, but the colony was set up at Sydney Cove instead."
+    },
+    "sv": {
+      "text": "Vilket år kom den första flottan med brittiska straffångar för att grunda en koloni i Australien?",
+      "explanation": "De elva fartygen nådde Botany Bay i januari 1788, men kolonin anlades i stället vid Sydney Cove."
+    },
+    "answer_num": 1788,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1650,
+    "max": 1900
+  },
+  {
+    "id": "his-079",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Women's_suffrage_in_New_Zealand",
+    "en": {
+      "text": "In 1893, which country became the first where all women could vote in parliamentary elections?",
+      "options": [
+        "Finland",
+        "Norway",
+        "United States",
+        "New Zealand"
+      ],
+      "explanation": "Women could vote from 1893 but were not allowed to stand for parliament until 1919."
+    },
+    "sv": {
+      "text": "Vilket land blev 1893 det första där alla kvinnor fick rösta i parlamentsval?",
+      "options": [
+        "Finland",
+        "Norge",
+        "USA",
+        "Nya Zeeland"
+      ],
+      "explanation": "Kvinnorna fick rösta från 1893 men fick inte ställa upp i val till parlamentet förrän 1919."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "his-080",
+    "category": "history",
+    "type": "tf",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Korean_War",
+    "en": {
+      "text": "A peace treaty formally ended the Korean War in 1953.",
+      "explanation": "False. Fighting stopped with an armistice in July 1953, but no peace treaty has ever been signed."
+    },
+    "sv": {
+      "text": "Ett fredsavtal avslutade formellt Koreakriget 1953.",
+      "explanation": "Falskt. Striderna upphörde med ett vapenstillestånd i juli 1953, men något fredsavtal har aldrig undertecknats."
+    },
+    "answer_bool": false
+  },
+  {
+    "id": "his-081",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/League_of_Nations",
+    "en": {
+      "text": "In which city did the League of Nations have its headquarters?",
+      "options": [
+        "Geneva",
+        "Paris",
+        "The Hague",
+        "Brussels"
+      ],
+      "explanation": "The League was founded in 1920 and wound up in 1946, and the United States never joined."
+    },
+    "sv": {
+      "text": "I vilken stad hade Nationernas förbund sitt huvudkontor?",
+      "options": [
+        "Genève",
+        "Paris",
+        "Haag",
+        "Bryssel"
+      ],
+      "explanation": "Förbundet grundades 1920 och avvecklades 1946, och USA gick aldrig med."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "his-082",
+    "category": "history",
+    "type": "ballpark",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Charlemagne",
+    "en": {
+      "text": "In what year was Charlemagne crowned emperor by the Pope in Rome?",
+      "explanation": "He was crowned on Christmas Day 800. His biographer says he only tried to learn to write late in life."
+    },
+    "sv": {
+      "text": "Vilket år kröntes Karl den store till kejsare av påven i Rom?",
+      "explanation": "Han kröntes på juldagen år 800. Hans levnadstecknare berättar att han försökte lära sig skriva först sent i livet."
+    },
+    "answer_num": 800,
+    "unit": "year",
+    "scale": "linear",
+    "min": 600,
+    "max": 1000
+  },
+  {
+    "id": "his-083",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Saladin",
+    "en": {
+      "text": "What was the ethnic origin of Saladin, the sultan who took Jerusalem from the crusaders in 1187?",
+      "options": [
+        "Kurdish",
+        "Arab",
+        "Turkish",
+        "Persian"
+      ],
+      "explanation": "Born in Tikrit in present-day Iraq, he founded the Ayyubid dynasty."
+    },
+    "sv": {
+      "text": "Vilket etniskt ursprung hade Saladin, sultanen som tog Jerusalem från korsfararna 1187?",
+      "options": [
+        "Kurdiskt",
+        "Arabiskt",
+        "Turkiskt",
+        "Persiskt"
+      ],
+      "explanation": "Han föddes i Tikrit i dagens Irak och grundade den ayyubidiska dynastin."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "his-084",
+    "category": "history",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Ashoka",
+    "en": {
+      "text": "India's national emblem is based on a sculpture made for the ancient emperor Ashoka.",
+      "explanation": "True. The emblem adapts the Lion Capital of Ashoka, and his wheel symbol sits in the middle of India's flag."
+    },
+    "sv": {
+      "text": "Indiens statsemblem bygger på en skulptur som gjordes åt den antike kejsaren Ashoka.",
+      "explanation": "Sant. Emblemet är en bearbetning av Ashokas lejonkapitäl, och hans hjulsymbol sitter mitt i Indiens flagga."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "his-085",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Cuneiform",
+    "en": {
+      "text": "The ancient Sumerians wrote in cuneiform mainly on what?",
+      "options": [
+        "Clay tablets",
+        "Papyrus",
+        "Silk",
+        "Bamboo strips"
+      ],
+      "explanation": "Scribes pushed a wedge-tipped stylus into the wet clay, giving the script its typical wedge-shaped marks."
+    },
+    "sv": {
+      "text": "På vad skrev sumererna sin kilskrift i första hand?",
+      "options": [
+        "Lertavlor",
+        "Papyrus",
+        "Siden",
+        "Bambustickor"
+      ],
+      "explanation": "Skrivarna tryckte ett kilformat stift i den våta leran, vilket gav skriften dess typiska kilformade tecken."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "his-086",
+    "category": "history",
+    "type": "tf",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Horned_helmet",
+    "en": {
+      "text": "Viking warriors commonly wore horned helmets in battle.",
+      "explanation": "False. No surviving Viking Age helmet has horns, and the image only took hold in the 1800s, helped by Wagner's operas."
+    },
+    "sv": {
+      "text": "Vikingakrigare bar ofta hjälmar med horn i strid.",
+      "explanation": "Falskt. Ingen bevarad hjälm från vikingatiden har horn, och bilden slog igenom först på 1800-talet, bland annat genom Wagners operor."
+    },
+    "answer_bool": false
+  },
+  {
+    "id": "his-087",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Marie_Antoinette",
+    "en": {
+      "text": "In which city was Marie Antoinette, the queen executed in the French Revolution, born?",
+      "options": [
+        "Paris",
+        "Madrid",
+        "Vienna",
+        "Munich"
+      ],
+      "explanation": "She was the youngest daughter of Empress Maria Theresa, and her marriage was meant to seal a Franco-Austrian alliance."
+    },
+    "sv": {
+      "text": "I vilken stad föddes Marie-Antoinette, drottningen som avrättades under franska revolutionen?",
+      "options": [
+        "Paris",
+        "Madrid",
+        "Wien",
+        "München"
+      ],
+      "explanation": "Hon var kejsarinnan Maria Teresias yngsta dotter, och äktenskapet skulle besegla en allians mellan Frankrike och Österrike."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "his-088",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Anne_Frank",
+    "en": {
+      "text": "In which country was the diarist Anne Frank born?",
+      "options": [
+        "Netherlands",
+        "Germany",
+        "Austria",
+        "Belgium"
+      ],
+      "explanation": "She was born in Frankfurt in 1929; her family moved to Amsterdam after the Nazis came to power."
+    },
+    "sv": {
+      "text": "I vilket land föddes dagboksförfattaren Anne Frank?",
+      "options": [
+        "Nederländerna",
+        "Tyskland",
+        "Österrike",
+        "Belgien"
+      ],
+      "explanation": "Hon föddes i Frankfurt 1929, och familjen flyttade till Amsterdam efter att nazisterna tagit makten."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "his-089",
+    "category": "history",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Kon-Tiki_expedition",
+    "en": {
+      "text": "All six men on Thor Heyerdahl's Kon-Tiki raft voyage in 1947 were Norwegian.",
+      "explanation": "False. Bengt Danielsson was Swedish, the only non-Norwegian on the 101-day drift from Peru to Polynesia."
+    },
+    "sv": {
+      "text": "Alla sex männen på Thor Heyerdahls flotte Kon-Tiki 1947 var norrmän.",
+      "explanation": "Falskt. Bengt Danielsson var svensk, den ende icke-norrmannen under den 101 dagar långa färden från Peru till Polynesien."
+    },
+    "answer_bool": false
+  },
+  {
+    "id": "his-090",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Fridtjof_Nansen",
+    "en": {
+      "text": "Which Norwegian polar explorer won the 1922 Nobel Peace Prize and gave his name to a passport for stateless refugees?",
+      "options": [
+        "Roald Amundsen",
+        "Thor Heyerdahl",
+        "Fridtjof Nansen",
+        "Otto Sverdrup"
+      ],
+      "explanation": "The Nansen passport was recognised by more than 50 countries. Decades earlier he had made the first crossing of Greenland's interior on skis."
+    },
+    "sv": {
+      "text": "Vilken norsk polarforskare fick Nobels fredspris 1922 och gav namn åt ett pass för statslösa flyktingar?",
+      "options": [
+        "Roald Amundsen",
+        "Thor Heyerdahl",
+        "Fridtjof Nansen",
+        "Otto Sverdrup"
+      ],
+      "explanation": "Nansenpasset erkändes av mer än 50 länder. Årtionden tidigare hade han gjort den första korsningen av Grönlands inland på skidor."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "his-091",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Dag_Hammarskjöld",
+    "en": {
+      "text": "In which present-day country did UN Secretary-General Dag Hammarskjöld die in a plane crash in 1961?",
+      "options": [
+        "Congo",
+        "Kenya",
+        "Egypt",
+        "Zambia"
+      ],
+      "explanation": "He crashed near Ndola, then in Northern Rhodesia, on the way to Congo peace talks, and is the only posthumous Nobel Peace Prize laureate."
+    },
+    "sv": {
+      "text": "I vilket nuvarande land omkom FN:s generalsekreterare Dag Hammarskjöld i en flygolycka 1961?",
+      "options": [
+        "Kongo",
+        "Kenya",
+        "Egypten",
+        "Zambia"
+      ],
+      "explanation": "Planet störtade nära Ndola i dåvarande Nordrhodesia på väg till fredssamtal om Kongo. Han är den ende som fått Nobels fredspris postumt."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "his-092",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Dagen_H",
+    "en": {
+      "text": "What did Sweden change on 'Dagen H' in September 1967?",
+      "options": [
+        "It switched to driving on the right",
+        "It adopted the metric system",
+        "It introduced a decimal currency",
+        "It moved its clocks to summer time"
+      ],
+      "explanation": "The H stands for högertrafik, right-hand traffic. Remarkably, 83% had voted to keep left in a 1955 referendum."
+    },
+    "sv": {
+      "text": "Vad ändrade Sverige på dagen H i september 1967?",
+      "options": [
+        "Man började köra på höger sida",
+        "Man införde metersystemet",
+        "Man införde decimalvaluta",
+        "Man började med sommartid"
+      ],
+      "explanation": "H står för högertrafik. Märkligt nog hade 83 procent röstat för att behålla vänstertrafiken i folkomröstningen 1955."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "his-093",
+    "category": "history",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/February_30",
+    "en": {
+      "text": "Sweden once had a 30 February in its calendar.",
+      "explanation": "True. A botched switch to the Gregorian calendar, disrupted by the Great Northern War, forced Sweden to add an extra leap day in 1712."
+    },
+    "sv": {
+      "text": "Sverige har en gång haft en 30 februari i almanackan.",
+      "explanation": "Sant. En misslyckad övergång till den gregorianska kalendern, som stördes av stora nordiska kriget, tvingade Sverige att lägga till en extra skottdag 1712."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "his-094",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Danish_West_Indies",
+    "en": {
+      "text": "Which country sold the islands now called the US Virgin Islands to the United States in 1917?",
+      "options": [
+        "Denmark",
+        "The Netherlands",
+        "Spain",
+        "Sweden"
+      ],
+      "explanation": "Denmark sold its West Indies colony for 25 million dollars."
+    },
+    "sv": {
+      "text": "Vilket land sålde öarna som i dag heter Amerikanska Jungfruöarna till USA 1917?",
+      "options": [
+        "Danmark",
+        "Nederländerna",
+        "Spanien",
+        "Sverige"
+      ],
+      "explanation": "Danmark sålde sin västindiska koloni för 25 miljoner dollar."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "his-095",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Gustav_III",
+    "en": {
+      "text": "Where was the Swedish king Gustav III fatally shot in 1792?",
+      "options": [
+        "During a royal hunt",
+        "At a masked ball at the opera",
+        "On the steps of Uppsala Cathedral",
+        "In his carriage outside the palace"
+      ],
+      "explanation": "He was shot in the back at a masquerade at Stockholm's opera house and died of infection 13 days later."
+    },
+    "sv": {
+      "text": "Var blev Gustav III dödligt skjuten 1792?",
+      "options": [
+        "Under en kunglig jakt",
+        "På en maskeradbal på Operan",
+        "På trappan till Uppsala domkyrka",
+        "I sin vagn utanför slottet"
+      ],
+      "explanation": "Han sköts i ryggen på en maskerad på Operan i Stockholm och dog av en infektion 13 dagar senare."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "his-096",
+    "category": "history",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Assassination_of_Olof_Palme",
+    "en": {
+      "text": "Prime Minister Olof Palme had no bodyguards with him when he was shot in Stockholm in 1986.",
+      "explanation": "True. He and his wife were walking home from a cinema along Sveavägen just before midnight."
+    },
+    "sv": {
+      "text": "Statsminister Olof Palme hade inga livvakter med sig när han sköts i Stockholm 1986.",
+      "explanation": "Sant. Han och hans fru var på väg hem från bion längs Sveavägen strax före midnatt."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "his-097",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Rollo",
+    "en": {
+      "text": "The Viking leader Rollo became the first ruler of which region?",
+      "options": [
+        "Normandy",
+        "Brittany",
+        "Flanders",
+        "Burgundy"
+      ],
+      "explanation": "Rollo started out as count of Rouen and was the great-great-great-grandfather of William the Conqueror."
+    },
+    "sv": {
+      "text": "Vikingahövdingen Rollo blev den förste härskaren över vilken region?",
+      "options": [
+        "Normandie",
+        "Bretagne",
+        "Flandern",
+        "Bourgogne"
+      ],
+      "explanation": "Rollo började som greve av Rouen och var Vilhelm Erövrarens farfars farfars far."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "his-098",
+    "category": "history",
+    "type": "hl",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Ramesses_II",
+    "en": {
+      "text": "For how many years did the pharaoh Ramesses II reign?",
+      "explanation": "He ruled for 66 years, the longest recorded reign of any pharaoh, and fathered perhaps around a hundred children."
+    },
+    "sv": {
+      "text": "Hur många år regerade farao Ramses II?",
+      "explanation": "Han regerade i 66 år, längst av alla kända faraoner, och fick kanske ett hundratal barn."
+    },
+    "answer_num": 66,
+    "reference_num": 30,
+    "unit": "years"
+  },
+  {
+    "id": "his-099",
+    "category": "history",
+    "type": "tf",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Ramesses_II",
+    "en": {
+      "text": "When Ramesses II's mummy was flown to Paris in 1976, Egypt issued it a passport.",
+      "explanation": "False. It's a popular myth. The mummy, sent for conservation, was greeted at the airport with full military honours."
+    },
+    "sv": {
+      "text": "När Ramses II:s mumie flögs till Paris 1976 utfärdade Egypten ett pass åt den.",
+      "explanation": "Falskt. Det är en spridd myt. Mumien, som skickades för konservering, togs emot på flygplatsen med full militär hedersbetygelse."
+    },
+    "answer_bool": false
+  },
+  {
+    "id": "his-100",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Puyi",
+    "en": {
+      "text": "After his release from prison in 1959, how did Puyi, China's last emperor, earn a living at first?",
+      "options": [
+        "As a gardener",
+        "As a schoolteacher",
+        "As a Buddhist monk",
+        "As a tram driver"
+      ],
+      "explanation": "Puyi took the throne at two and abdicated at six; he later became a researcher at a historical institute."
+    },
+    "sv": {
+      "text": "Hur försörjde sig Puyi, Kinas siste kejsare, först efter att han släppts ur fängelset 1959?",
+      "options": [
+        "Som trädgårdsmästare",
+        "Som lärare",
+        "Som buddhistmunk",
+        "Som spårvagnsförare"
+      ],
+      "explanation": "Puyi blev kejsare som tvååring och abdikerade som sexåring. Senare blev han forskare vid ett historiskt institut."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "his-101",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk",
+    "en": {
+      "text": "In which present-day country was Atatürk, the founder of modern Turkey, born?",
+      "options": [
+        "Turkey",
+        "Greece",
+        "Bulgaria",
+        "Syria"
+      ],
+      "explanation": "He was born in Ottoman Salonica, today Thessaloniki; the surname Atatürk, 'Father of the Turks', was granted in 1934."
+    },
+    "sv": {
+      "text": "I vilket nuvarande land föddes Atatürk, det moderna Turkiets grundare?",
+      "options": [
+        "Turkiet",
+        "Grekland",
+        "Bulgarien",
+        "Syrien"
+      ],
+      "explanation": "Han föddes i osmanska Saloniki, dagens Thessaloniki. Efternamnet Atatürk, ”turkarnas fader”, fick han 1934."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "his-102",
+    "category": "history",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Reconquista",
+    "en": {
+      "text": "Granada, the last Muslim state in Iberia, fell about a century before Columbus first sailed to the Americas.",
+      "explanation": "False. Granada surrendered in January 1492, the same year Columbus set sail, ending Muslim rule that began in 711."
+    },
+    "sv": {
+      "text": "Granada, den sista muslimska staten på Iberiska halvön, föll ungefär hundra år innan Columbus första gången seglade till Amerika.",
+      "explanation": "Falskt. Granada kapitulerade i januari 1492, samma år som Columbus gav sig av, och därmed tog det muslimska styre som inletts 711 slut."
+    },
+    "answer_bool": false
+  },
+  {
+    "id": "his-103",
+    "category": "history",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Berlin_Conference",
+    "en": {
+      "text": "Several African rulers sent delegates to the Berlin Conference of 1884–85, which set rules for carving up Africa.",
+      "explanation": "False. No African state was invited; the Sultan of Zanzibar asked to send a representative and was turned down."
+    },
+    "sv": {
+      "text": "Flera afrikanska härskare skickade delegater till Berlinkonferensen 1884–85, som satte reglerna för uppdelningen av Afrika.",
+      "explanation": "Falskt. Ingen afrikansk stat bjöds in, och när sultanen av Zanzibar bad att få skicka en representant fick han nej."
+    },
+    "answer_bool": false
+  },
+  {
+    "id": "his-104",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Congo_Free_State",
+    "en": {
+      "text": "Who owned the Congo Free State from 1885 to 1908?",
+      "options": [
+        "The Belgian state",
+        "King Leopold II personally",
+        "A British trading company",
+        "The Catholic Church"
+      ],
+      "explanation": "It was the private property of Belgium's king, who never visited it; Belgium took it over only after international pressure."
+    },
+    "sv": {
+      "text": "Vem ägde Kongostaten mellan 1885 och 1908?",
+      "options": [
+        "Belgiska staten",
+        "Kung Leopold II personligen",
+        "Ett brittiskt handelsbolag",
+        "Katolska kyrkan"
+      ],
+      "explanation": "Den var den belgiske kungens privata egendom, trots att han aldrig besökte den. Belgien tog över den först efter internationella påtryckningar."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "his-105",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+    "en": {
+      "text": "In which present-day country was Joseph Stalin born?",
+      "options": [
+        "Russia",
+        "Ukraine",
+        "Georgia",
+        "Armenia"
+      ],
+      "explanation": "Born in Gori to a Georgian family, he trained for the priesthood at a seminary before turning to revolution."
+    },
+    "sv": {
+      "text": "I vilket nuvarande land föddes Josef Stalin?",
+      "options": [
+        "Ryssland",
+        "Ukraina",
+        "Georgien",
+        "Armenien"
+      ],
+      "explanation": "Han föddes i Gori i en georgisk familj och utbildade sig till präst vid ett seminarium innan han blev revolutionär."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "his-106",
+    "category": "history",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Che_Guevara",
+    "en": {
+      "text": "Che Guevara, hero of the Cuban Revolution, was born in which country?",
+      "options": [
+        "Cuba",
+        "Mexico",
+        "Bolivia",
+        "Argentina"
+      ],
+      "explanation": "Born in Rosario and trained as a doctor, he was executed in Bolivia in 1967."
+    },
+    "sv": {
+      "text": "Che Guevara, hjälte i kubanska revolutionen, föddes i vilket land?",
+      "options": [
+        "Kuba",
+        "Mexiko",
+        "Bolivia",
+        "Argentina"
+      ],
+      "explanation": "Han föddes i Rosario, utbildade sig till läkare och avrättades i Bolivia 1967."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "his-107",
+    "category": "history",
+    "type": "ballpark",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Hijrah",
+    "en": {
+      "text": "In what year AD did Muhammad's migration from Mecca to Medina, which starts the Islamic calendar, take place?",
+      "explanation": "The Hijrah took place in 622, and the year it happened was later set as year 1 of the Islamic calendar."
+    },
+    "sv": {
+      "text": "Vilket år e.Kr. ägde Muhammeds utvandring från Mecka till Medina rum, den händelse som inleder den islamiska tideräkningen?",
+      "explanation": "Hijra skedde 622, och det året utsågs senare till år 1 i den islamiska kalendern."
+    },
+    "answer_num": 622,
+    "unit": "year",
+    "scale": "linear",
+    "min": 400,
+    "max": 900
+  },
+  {
+    "id": "his-108",
+    "category": "history",
+    "type": "hl",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Baltic_Way",
+    "en": {
+      "text": "How long was the Baltic Way, the human chain across Estonia, Latvia and Lithuania in August 1989?",
+      "explanation": "About two million people joined hands over roughly 675 km, 50 years after the Molotov–Ribbentrop Pact."
+    },
+    "sv": {
+      "text": "Hur lång var Baltiska vägen, den mänskliga kedjan genom Estland, Lettland och Litauen i augusti 1989?",
+      "explanation": "Omkring två miljoner människor höll varandra i händerna längs cirka 675 km, 50 år efter Molotov–Ribbentroppakten."
+    },
+    "answer_num": 675,
+    "reference_num": 250,
+    "unit": "km"
+  },
+  {
+    "id": "his-109",
+    "category": "history",
+    "type": "ballpark",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Mongol_Empire",
+    "en": {
+      "text": "At its greatest extent around 1294, how large was the Mongol Empire?",
+      "explanation": "About 23.5 million km², making it the largest contiguous empire in history."
+    },
+    "sv": {
+      "text": "Hur stort var Mongolväldet när det var som störst, omkring 1294?",
+      "explanation": "Omkring 23,5 miljoner km², vilket gör det till historiens största sammanhängande rike."
+    },
+    "answer_num": 23500000,
+    "unit": "km2",
+    "scale": "log",
+    "min": 2000000,
+    "max": 80000000
+  },
+  {
+    "id": "his-110",
+    "category": "history",
+    "type": "ballpark",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union",
+    "en": {
+      "text": "In what year was the Soviet Union formally dissolved?",
+      "explanation": "It ceased to exist on 26 December 1991, leaving its 15 union republics as independent states."
+    },
+    "sv": {
+      "text": "Vilket år upplöstes Sovjetunionen formellt?",
+      "explanation": "Den upphörde att existera den 26 december 1991, och dess 15 delrepubliker blev självständiga stater."
+    },
+    "answer_num": 1991,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1950,
+    "max": 2010
+  }
+]

@@ -1,0 +1,2618 @@
+[
+  {
+    "id": "tec-001",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Bluetooth",
+    "en": {
+      "text": "The wireless standard Bluetooth is named after a nickname of which kind of historical figure?",
+      "options": [
+        "A Roman emperor",
+        "A French pirate",
+        "A Danish Viking king",
+        "An English inventor"
+      ],
+      "explanation": "It honours Harald Bluetooth, the 10th-century king who united Danish tribes, just as the standard was meant to unite devices."
+    },
+    "sv": {
+      "text": "Den trådlösa standarden Bluetooth är uppkallad efter ett smeknamn på vilken sorts historisk person?",
+      "options": [
+        "En romersk kejsare",
+        "En fransk pirat",
+        "En dansk vikingakung",
+        "En engelsk uppfinnare"
+      ],
+      "explanation": "Namnet hedrar Harald Blåtand, 900-talskungen som enade danska stammar, precis som standarden skulle ena olika apparater."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "tec-002",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Bluetooth",
+    "en": {
+      "text": "The Bluetooth logo is made by merging two runes: the initials of Harald Bluetooth.",
+      "explanation": "The logo is a bind rune combining the Younger Futhark runes for H and B."
+    },
+    "sv": {
+      "text": "Bluetooth-logotypen är två runor sammanfogade: Harald Blåtands initialer.",
+      "explanation": "Logotypen är en samstav av de yngre futharkens runor för H och B."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "tec-003",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Zipper",
+    "en": {
+      "text": "Gideon Sundback, who turned an earlier clasp into the modern zipper, was born in which country?",
+      "options": [
+        "Sweden",
+        "Germany",
+        "Scotland",
+        "Canada"
+      ],
+      "explanation": "Born in Småland, Sundback emigrated and redesigned Judson's fastener; the zipper went on sale in 1913."
+    },
+    "sv": {
+      "text": "Gideon Sundbäck, som gjorde om ett äldre spänne till den moderna blixtlåset, föddes i vilket land?",
+      "options": [
+        "Sverige",
+        "Tyskland",
+        "Skottland",
+        "Kanada"
+      ],
+      "explanation": "Sundbäck var född i Småland, emigrerade och förbättrade Judsons knäppanordning. Blixtlåset började säljas 1913."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "tec-004",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Skype",
+    "en": {
+      "text": "Skype was founded by a Swede and a Dane, but where were its original programmers from?",
+      "options": [
+        "Finland",
+        "Poland",
+        "Ireland",
+        "Estonia"
+      ],
+      "explanation": "The software was written by four Estonians, and Tallinn and Tartu remained Skype's main development base for years."
+    },
+    "sv": {
+      "text": "Skype grundades av en svensk och en dansk, men varifrån kom de ursprungliga programmerarna?",
+      "options": [
+        "Finland",
+        "Polen",
+        "Irland",
+        "Estland"
+      ],
+      "explanation": "Programmet skrevs av fyra estländare, och Tallinn och Tartu förblev Skypes viktigaste utvecklingsort i många år."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "tec-005",
+    "category": "technology",
+    "type": "hl",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Skype",
+    "en": {
+      "text": "In 2011 Microsoft bought Skype. How much did it pay?",
+      "explanation": "Microsoft paid $8.5 billion and used Skype to replace Windows Live Messenger."
+    },
+    "sv": {
+      "text": "År 2011 köpte Microsoft Skype. Hur mycket betalade bolaget?",
+      "explanation": "Microsoft betalade 8,5 miljarder dollar och lät Skype ersätta Windows Live Messenger."
+    },
+    "answer_num": 8500000000,
+    "reference_num": 5000000000,
+    "unit": "usd"
+  },
+  {
+    "id": "tec-006",
+    "category": "technology",
+    "type": "ballpark",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Spotify",
+    "en": {
+      "text": "In which year was Spotify founded in Stockholm?",
+      "explanation": "Daniel Ek and Martin Lorentzon founded it in April 2006; the service launched in parts of Europe in 2008."
+    },
+    "sv": {
+      "text": "Vilket år grundades Spotify i Stockholm?",
+      "explanation": "Daniel Ek och Martin Lorentzon grundade bolaget i april 2006. Tjänsten lanserades i delar av Europa 2008."
+    },
+    "answer_num": 2006,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1990,
+    "max": 2020
+  },
+  {
+    "id": "tec-007",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Ericsson",
+    "en": {
+      "text": "What kind of business did Lars Magnus Ericsson start in Stockholm in 1876, the seed of today's Ericsson?",
+      "options": [
+        "A radio factory",
+        "A telegraph repair shop",
+        "A lamp store",
+        "A bicycle workshop"
+      ],
+      "explanation": "Aged 30, he repaired telegraphs and foreign-made telephones before building his own."
+    },
+    "sv": {
+      "text": "Vad för slags verksamhet startade Lars Magnus Ericsson i Stockholm 1876, fröet till dagens Ericsson?",
+      "options": [
+        "En radiofabrik",
+        "En reparationsverkstad för telegrafer",
+        "En lampbutik",
+        "En cykelverkstad"
+      ],
+      "explanation": "Som 30-åring lagade han telegrafer och utländska telefoner innan han började bygga egna."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "tec-008",
+    "category": "technology",
+    "type": "ballpark",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Dynamite",
+    "en": {
+      "text": "In which year did Alfred Nobel patent dynamite?",
+      "explanation": "He invented it in 1866 and patented it in England and Sweden in 1867."
+    },
+    "sv": {
+      "text": "Vilket år patenterade Alfred Nobel dynamiten?",
+      "explanation": "Han uppfann den 1866 och tog patent i England och Sverige 1867."
+    },
+    "answer_num": 1867,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1800,
+    "max": 1920
+  },
+  {
+    "id": "tec-009",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Seat belt",
+    "en": {
+      "text": "Which car maker introduced the modern three-point seat belt as standard in 1959?",
+      "options": [
+        "Mercedes-Benz",
+        "Ford",
+        "Volvo",
+        "Saab"
+      ],
+      "explanation": "Engineer Nils Bohlin designed it and backed it up with a study of 28,000 accidents in Sweden."
+    },
+    "sv": {
+      "text": "Vilken biltillverkare införde det moderna trepunktsbältet som standard 1959?",
+      "options": [
+        "Mercedes-Benz",
+        "Ford",
+        "Volvo",
+        "Saab"
+      ],
+      "explanation": "Ingenjören Nils Bohlin konstruerade det och visade dess nytta med en studie av 28 000 olyckor i Sverige."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "tec-010",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Tetra_Pak",
+    "en": {
+      "text": "Tetra Pak's name comes from the shape of its first carton. What shape was it?",
+      "options": [
+        "A cube",
+        "A cylinder",
+        "A pyramid with a square base",
+        "A tetrahedron"
+      ],
+      "explanation": "The first cartons were four-sided tetrahedrons; a dairy near Lund got the first filling machine in 1952."
+    },
+    "sv": {
+      "text": "Tetra Pak har fått sitt namn efter formen på den första förpackningen. Vilken form var det?",
+      "options": [
+        "En kub",
+        "En cylinder",
+        "En pyramid med kvadratisk bas",
+        "En tetraeder"
+      ],
+      "explanation": "De första förpackningarna var fyrsidiga tetraedrar. Ett mejeri nära Lund fick den första fyllningsmaskinen 1952."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "tec-011",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Adjustable_spanner",
+    "en": {
+      "text": "The Swedish company Bahco credits Johan Petter Johansson with inventing the adjustable spanner, patented in 1892.",
+      "explanation": "His worm-and-rack design became so dominant that it is what most people picture when they hear 'adjustable spanner'."
+    },
+    "sv": {
+      "text": "Det svenska företaget Bahco tillskriver Johan Petter Johansson uppfinningen av skiftnyckeln, som patenterades 1892.",
+      "explanation": "Hans konstruktion med snäckskruv blev så dominerande att det är den de flesta ser framför sig när de hör ordet skiftnyckel."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "tec-012",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Linux",
+    "en": {
+      "text": "Linus Torvalds released the first Linux kernel in 1991 while a student in which city?",
+      "options": [
+        "Stockholm",
+        "Helsinki",
+        "Oslo",
+        "Copenhagen"
+      ],
+      "explanation": "He was at the University of Helsinki; a coworker chose the name Linux because he disliked Torvalds' own pick, 'Freax'."
+    },
+    "sv": {
+      "text": "Linus Torvalds släppte den första Linuxkärnan 1991 medan han studerade i vilken stad?",
+      "options": [
+        "Stockholm",
+        "Helsingfors",
+        "Oslo",
+        "Köpenhamn"
+      ],
+      "explanation": "Han studerade vid Helsingfors universitet. En kollega döpte projektet till Linux eftersom han ogillade Torvalds eget förslag, 'Freax'."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "tec-013",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/SMS",
+    "en": {
+      "text": "What did the world's first text message, sent in December 1992, say?",
+      "options": [
+        "Merry Christmas",
+        "Hello world",
+        "Can you read this?",
+        "Testing, testing"
+      ],
+      "explanation": "Engineer Neil Papworth sent it from a personal computer to a colleague's phone over Vodafone's UK network."
+    },
+    "sv": {
+      "text": "Vad stod det i världens första sms, som skickades i december 1992?",
+      "options": [
+        "Merry Christmas",
+        "Hello world",
+        "Can you read this?",
+        "Testing, testing"
+      ],
+      "explanation": "Ingenjören Neil Papworth skickade det från en dator till en kollegas telefon i Vodafones brittiska nät."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "tec-014",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/World_Wide_Web",
+    "en": {
+      "text": "At which research centre did Tim Berners-Lee invent the World Wide Web in 1989?",
+      "options": [
+        "MIT",
+        "Bell Labs",
+        "CERN",
+        "Xerox PARC"
+      ],
+      "explanation": "He built the first browser and web server at the particle physics lab near Geneva by the end of 1990."
+    },
+    "sv": {
+      "text": "Vid vilket forskningscentrum uppfann Tim Berners-Lee webben 1989?",
+      "options": [
+        "MIT",
+        "Bell Labs",
+        "Cern",
+        "Xerox PARC"
+      ],
+      "explanation": "Vid partikelfysiklabbet utanför Genève hade han byggt den första webbläsaren och webbservern före slutet av 1990."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "tec-015",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Ray_Tomlinson",
+    "en": {
+      "text": "The @ sign in email addresses was chosen by programmer Ray Tomlinson in 1971.",
+      "explanation": "He needed a symbol to separate the user name from the computer's name, and @ is still used that way."
+    },
+    "sv": {
+      "text": "Snabel-a:t i e-postadresser valdes av programmeraren Ray Tomlinson 1971.",
+      "explanation": "Han behövde ett tecken som skilde användarnamnet från datorns namn, och @ används fortfarande så."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "tec-016",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Software_bug",
+    "en": {
+      "text": "A famous 1947 logbook entry records a 'bug' found in the Harvard Mark II computer. What was it?",
+      "options": [
+        "A cockroach",
+        "A spider",
+        "A fly",
+        "A moth"
+      ],
+      "explanation": "The moth was stuck in a relay and was taped into the log; Grace Hopper made the story famous."
+    },
+    "sv": {
+      "text": "En berömd loggbok från 1947 beskriver en 'bugg' som hittades i datorn Harvard Mark II. Vad var det?",
+      "options": [
+        "En kackerlacka",
+        "En spindel",
+        "En fluga",
+        "En mal"
+      ],
+      "explanation": "Malen satt fast i ett relä och tejpades in i loggboken. Grace Hopper gjorde historien känd."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "tec-017",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc.",
+    "en": {
+      "text": "Apple was founded in 1976 by Steve Jobs, Steve Wozniak and a third partner. Who?",
+      "options": [
+        "Paul Allen",
+        "Mike Markkula",
+        "Ronald Wayne",
+        "Jony Ive"
+      ],
+      "explanation": "Wayne held 10% as a tie-breaker but withdrew after 12 days, and was paid just $800 for his stake."
+    },
+    "sv": {
+      "text": "Apple grundades 1976 av Steve Jobs, Steve Wozniak och en tredje delägare. Vem?",
+      "options": [
+        "Paul Allen",
+        "Mike Markkula",
+        "Ronald Wayne",
+        "Jony Ive"
+      ],
+      "explanation": "Wayne ägde 10 procent för att kunna fälla avgörandet, men hoppade av efter 12 dagar och fick bara 800 dollar för sin andel."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "tec-018",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft",
+    "en": {
+      "text": "Microsoft was founded in Seattle in 1975.",
+      "explanation": "It was founded in Albuquerque, New Mexico, to sell BASIC for the Altair 8800; it moved to the Seattle area later."
+    },
+    "sv": {
+      "text": "Microsoft grundades i Seattle 1975.",
+      "explanation": "Bolaget grundades i Albuquerque i New Mexico för att sälja BASIC till datorn Altair 8800 och flyttade senare till Seattletrakten."
+    },
+    "answer_bool": false
+  },
+  {
+    "id": "tec-019",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)",
+    "en": {
+      "text": "What did Amazon sell when Jeff Bezos started it in 1994?",
+      "options": [
+        "Music CDs",
+        "Books",
+        "Electronics",
+        "Clothes"
+      ],
+      "explanation": "It was first called Cadabra and began as an online bookstore."
+    },
+    "sv": {
+      "text": "Vad sålde Amazon när Jeff Bezos startade företaget 1994?",
+      "options": [
+        "Musik-cd",
+        "Böcker",
+        "Elektronik",
+        "Kläder"
+      ],
+      "explanation": "Bolaget hette först Cadabra och började som en nätbokhandel."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "tec-020",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/YouTube",
+    "en": {
+      "text": "Where was the very first YouTube video, uploaded in 2005, filmed?",
+      "options": [
+        "At a zoo",
+        "On a beach",
+        "In a kitchen",
+        "At a concert"
+      ],
+      "explanation": "'Me at the zoo' shows co-founder Jawed Karim at San Diego Zoo, and it can still be watched."
+    },
+    "sv": {
+      "text": "Var filmades det allra första YouTube-klippet, som laddades upp 2005?",
+      "options": [
+        "På ett zoo",
+        "På en strand",
+        "I ett kök",
+        "På en konsert"
+      ],
+      "explanation": "'Me at the zoo' visar medgrundaren Jawed Karim på San Diego Zoo, och klippet går fortfarande att se."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "tec-021",
+    "category": "technology",
+    "type": "hl",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Wright_Flyer",
+    "en": {
+      "text": "How many seconds did the Wright brothers' first powered flight in 1903 last?",
+      "explanation": "The first flight covered about 37 metres, shorter than the wingspan of a Boeing 747."
+    },
+    "sv": {
+      "text": "Hur många sekunder varade bröderna Wrights första motorflygning 1903?",
+      "explanation": "Den första flygningen var cirka 37 meter lång, kortare än vingspannet på en Boeing 747."
+    },
+    "answer_num": 12,
+    "reference_num": 30,
+    "unit": "count"
+  },
+  {
+    "id": "tec-022",
+    "category": "technology",
+    "type": "ballpark",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Concorde",
+    "en": {
+      "text": "In which year did Concorde make its last commercial flight?",
+      "explanation": "It was retired in 2003, 27 years after passenger service began, and crossed the Atlantic in about 3.5 hours."
+    },
+    "sv": {
+      "text": "Vilket år gjorde Concorde sin sista kommersiella flygning?",
+      "explanation": "Planet pensionerades 2003, 27 år efter att passagerartrafiken börjat. Det korsade Atlanten på cirka 3,5 timmar."
+    },
+    "answer_num": 2003,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1980,
+    "max": 2020
+  },
+  {
+    "id": "tec-023",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Øresund_Bridge",
+    "en": {
+      "text": "You can drive all the way from Malmö to Copenhagen on the Øresund Bridge without going underground.",
+      "explanation": "The bridge ends on the artificial island of Peberholm; the last 4 km to Denmark run through a tunnel."
+    },
+    "sv": {
+      "text": "Man kan köra hela vägen från Malmö till Köpenhamn på Öresundsbron utan att åka under jord.",
+      "explanation": "Bron slutar på den konstgjorda ön Pepparholm. De sista fyra kilometerna till Danmark går i en tunnel."
+    },
+    "answer_bool": false
+  },
+  {
+    "id": "tec-024",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/History_of_Google",
+    "en": {
+      "text": "What was the name of Larry Page and Sergey Brin's 1996 search project that became Google?",
+      "options": [
+        "BackRub",
+        "PageRank Search",
+        "Stanford Finder",
+        "WebCrawler"
+      ],
+      "explanation": "BackRub began at Stanford; Google was incorporated in a friend's garage in Menlo Park in 1998."
+    },
+    "sv": {
+      "text": "Vad hette Larry Pages och Sergey Brins sökprojekt från 1996 som sedan blev Google?",
+      "options": [
+        "BackRub",
+        "PageRank Search",
+        "Stanford Finder",
+        "WebCrawler"
+      ],
+      "explanation": "BackRub startade vid Stanford. Google registrerades som bolag i en väns garage i Menlo Park 1998."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "tec-025",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/ARPANET",
+    "en": {
+      "text": "In 1969 the first message on ARPANET, the forerunner of the internet, crashed partway through. What arrived?",
+      "options": [
+        "HI",
+        "LO",
+        "OK",
+        "AB"
+      ],
+      "explanation": "The operator was typing 'login', but the receiving computer crashed after two letters."
+    },
+    "sv": {
+      "text": "År 1969 kraschade det första meddelandet på ARPANET, internets föregångare, halvvägs. Vad kom fram?",
+      "options": [
+        "HI",
+        "LO",
+        "OK",
+        "AB"
+      ],
+      "explanation": "Operatören skrev 'login', men den mottagande datorn kraschade efter två bokstäver."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "tec-026",
+    "category": "technology",
+    "type": "hl",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Channel_Tunnel",
+    "en": {
+      "text": "The Channel Tunnel is about 50 km long. How many kilometres of it run under the sea?",
+      "explanation": "About 37.9 km is under water, the longest undersea section of any tunnel, reaching 75 m below sea level."
+    },
+    "sv": {
+      "text": "Kanaltunneln är cirka 50 km lång. Hur många kilometer av den går under havet?",
+      "explanation": "Cirka 37,9 km ligger under vatten, den längsta undervattenssträckan av alla tunnlar. Som djupast ligger den 75 meter under havsytan."
+    },
+    "answer_num": 37.9,
+    "reference_num": 25,
+    "unit": "km"
+  },
+  {
+    "id": "tec-027",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+    "en": {
+      "text": "Before the Golden Gate Bridge was painted orange, the US Navy suggested black and yellow stripes so ships could see it.",
+      "explanation": "Consulting architect Irving Morrow chose 'International Orange' instead, and the colour became world famous."
+    },
+    "sv": {
+      "text": "Innan Golden Gate-bron målades orange föreslog den amerikanska flottan svarta och gula ränder så att fartygen skulle se den.",
+      "explanation": "Arkitekten Irving Morrow valde i stället kulören 'International Orange', som blev världsberömd."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "tec-028",
+    "category": "technology",
+    "type": "ballpark",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+    "en": {
+      "text": "In which year did the Golden Gate Bridge open?",
+      "explanation": "When it opened in 1937 it had the world's longest suspension span, about 1,280 m, a record it held until 1964."
+    },
+    "sv": {
+      "text": "Vilket år invigdes Golden Gate-bron?",
+      "explanation": "När den öppnade 1937 hade den världens längsta hängbrospann, cirka 1 280 meter, ett rekord den behöll till 1964."
+    },
+    "answer_num": 1937,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1900,
+    "max": 1970
+  },
+  {
+    "id": "tec-029",
+    "category": "technology",
+    "type": "ballpark",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Gotthard_Base_Tunnel",
+    "en": {
+      "text": "How long is the Gotthard Base Tunnel through the Swiss Alps, opened in 2016?",
+      "explanation": "About 57 km. At its deepest the mountain rises some 2,450 m above the trains."
+    },
+    "sv": {
+      "text": "Hur lång är Gotthardbastunneln genom de schweiziska Alperna, som öppnades 2016?",
+      "explanation": "Cirka 57 km. Som djupast ligger det ungefär 2 450 meter berg ovanför tågen."
+    },
+    "answer_num": 57,
+    "unit": "km",
+    "scale": "linear",
+    "min": 10,
+    "max": 120
+  },
+  {
+    "id": "tec-030",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Seikan_Tunnel",
+    "en": {
+      "text": "The Seikan Tunnel, opened in 1988 and about 54 km long, links which two places by rail?",
+      "options": [
+        "Denmark and Sweden",
+        "The Japanese islands of Honshu and Hokkaido",
+        "Hong Kong and Macau",
+        "The Italian mainland and Sicily"
+      ],
+      "explanation": "Its tracks lie about 240 m below sea level and roughly 100 m below the seabed."
+    },
+    "sv": {
+      "text": "Seikantunneln, invigd 1988 och cirka 54 km lång, förbinder vilka två platser med järnväg?",
+      "options": [
+        "Danmark och Sverige",
+        "De japanska öarna Honshu och Hokkaido",
+        "Hongkong och Macao",
+        "Italienska fastlandet och Sicilien"
+      ],
+      "explanation": "Spåren ligger cirka 240 meter under havsytan och runt 100 meter under havsbotten."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "tec-031",
+    "category": "technology",
+    "type": "hl",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Panama_Canal",
+    "en": {
+      "text": "How long is the Panama Canal?",
+      "explanation": "Only about 82 km, yet ships are lifted by three locks up and three down on the way across."
+    },
+    "sv": {
+      "text": "Hur lång är Panamakanalen?",
+      "explanation": "Bara cirka 82 km, men fartygen lyfts ändå i tre slussar upp och tre ner på vägen."
+    },
+    "answer_num": 82,
+    "reference_num": 150,
+    "unit": "km"
+  },
+  {
+    "id": "tec-032",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Suez_Canal",
+    "en": {
+      "text": "Like the Panama Canal, the Suez Canal uses locks to lift ships.",
+      "explanation": "The Suez Canal has no locks: it runs at sea level for about 193 km between the Mediterranean and the Red Sea."
+    },
+    "sv": {
+      "text": "Precis som Panamakanalen har Suezkanalen slussar som lyfter fartygen.",
+      "explanation": "Suezkanalen har inga slussar. Den går i havsnivå hela vägen, cirka 193 km mellan Medelhavet och Röda havet."
+    },
+    "answer_bool": false
+  },
+  {
+    "id": "tec-033",
+    "category": "technology",
+    "type": "hl",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+    "en": {
+      "text": "How tall is the Eiffel Tower, including its antennas?",
+      "explanation": "About 330 m, roughly an 81-storey building; it was the first structure to pass 300 m."
+    },
+    "sv": {
+      "text": "Hur hög är Eiffeltornet, antennerna inräknade?",
+      "explanation": "Cirka 330 meter, ungefär som ett hus med 81 våningar. Det var den första konstruktionen som passerade 300 meter."
+    },
+    "answer_num": 330,
+    "reference_num": 250,
+    "unit": "m"
+  },
+  {
+    "id": "tec-034",
+    "category": "technology",
+    "type": "hl",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+    "en": {
+      "text": "How tall is the Burj Khalifa in Dubai, opened in 2010?",
+      "explanation": "It reaches 828 m to the top of its spire; it was designed by the Chicago architects Skidmore, Owings & Merrill."
+    },
+    "sv": {
+      "text": "Hur hög är Burj Khalifa i Dubai, invigd 2010?",
+      "explanation": "Den når 828 meter till spirans topp och ritades av arkitektbyrån Skidmore, Owings & Merrill i Chicago."
+    },
+    "answer_num": 828,
+    "reference_num": 1000,
+    "unit": "m"
+  },
+  {
+    "id": "tec-035",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
+    "en": {
+      "text": "In 1884 P. T. Barnum led a parade of 21 elephants over the Brooklyn Bridge.",
+      "explanation": "The parade, led by the famous elephant Jumbo, was a publicity stunt that also showed the new bridge was sturdy."
+    },
+    "sv": {
+      "text": "År 1884 ledde P. T. Barnum en parad med 21 elefanter över Brooklyn Bridge.",
+      "explanation": "Paraden, med den berömda elefanten Jumbo i täten, var ett reklamjippo som också visade att den nya bron höll."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "tec-036",
+    "category": "technology",
+    "type": "hl",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Sputnik_1",
+    "en": {
+      "text": "How much did Sputnik 1, the first artificial satellite (1957), weigh?",
+      "explanation": "Just 83.6 kg: a polished metal ball 58 cm across that beeped for 22 days."
+    },
+    "sv": {
+      "text": "Hur mycket vägde Sputnik 1, den första konstgjorda satelliten (1957)?",
+      "explanation": "Bara 83,6 kg: en blank metallkula, 58 cm i diameter, som pep i 22 dagar."
+    },
+    "answer_num": 83.6,
+    "reference_num": 300,
+    "unit": "kg"
+  },
+  {
+    "id": "tec-037",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Apollo_11",
+    "en": {
+      "text": "Which Apollo 11 astronaut stayed in lunar orbit while the other two walked on the Moon?",
+      "options": [
+        "Buzz Aldrin",
+        "Neil Armstrong",
+        "Michael Collins",
+        "Jim Lovell"
+      ],
+      "explanation": "Collins circled the Moon alone in the command module Columbia while Armstrong and Aldrin landed."
+    },
+    "sv": {
+      "text": "Vilken av Apollo 11-astronauterna stannade i omloppsbana runt månen medan de andra två gick på ytan?",
+      "options": [
+        "Buzz Aldrin",
+        "Neil Armstrong",
+        "Michael Collins",
+        "Jim Lovell"
+      ],
+      "explanation": "Collins kretsade ensam runt månen i kommandomodulen Columbia medan Armstrong och Aldrin landade."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "tec-038",
+    "category": "technology",
+    "type": "ballpark",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Vostok_1",
+    "en": {
+      "text": "How many minutes did Yuri Gagarin's first human spaceflight in 1961 last, from launch to landing?",
+      "explanation": "It took 108 minutes, a single orbit of Earth."
+    },
+    "sv": {
+      "text": "Hur många minuter varade Jurij Gagarins första bemannade rymdfärd 1961, från start till landning?",
+      "explanation": "Den tog 108 minuter, ett enda varv runt jorden."
+    },
+    "answer_num": 108,
+    "unit": "minutes",
+    "scale": "linear",
+    "min": 20,
+    "max": 400
+  },
+  {
+    "id": "tec-039",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Vostok_1",
+    "en": {
+      "text": "Yuri Gagarin did not land inside his capsule: he ejected and came down by his own parachute.",
+      "explanation": "He was ejected about 7 km above the ground, while the empty capsule came down on its own parachute."
+    },
+    "sv": {
+      "text": "Jurij Gagarin landade inte i sin kapsel, utan sköts ut och landade i egen fallskärm.",
+      "explanation": "Han sköts ut cirka 7 km över marken, medan den tomma kapseln landade i en egen fallskärm."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "tec-040",
+    "category": "technology",
+    "type": "ballpark",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Voyager_1",
+    "en": {
+      "text": "In which year was the space probe Voyager 1 launched?",
+      "explanation": "Launched in 1977, it carries a gold-plated record of sounds and greetings from Earth."
+    },
+    "sv": {
+      "text": "Vilket år sköts rymdsonden Voyager 1 upp?",
+      "explanation": "Den sköts upp 1977 och bär med sig en guldpläterad skiva med ljud och hälsningar från jorden."
+    },
+    "answer_num": 1977,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1950,
+    "max": 2010
+  },
+  {
+    "id": "tec-041",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
+    "en": {
+      "text": "When the Hubble Space Telescope was launched in 1990, its main mirror had been ground to the wrong shape.",
+      "explanation": "The blurry images were fixed by astronauts in 1993, who installed corrective optics."
+    },
+    "sv": {
+      "text": "När rymdteleskopet Hubble sköts upp 1990 var huvudspegeln slipad i fel form.",
+      "explanation": "De suddiga bilderna rättades till 1993 av astronauter som installerade korrigerande optik."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "tec-042",
+    "category": "technology",
+    "type": "hl",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Saturn_V",
+    "en": {
+      "text": "How tall was the Saturn V rocket that took astronauts to the Moon?",
+      "explanation": "About 110.6 m (363 ft). The Saturn name was chosen because the rockets grew out of the earlier Jupiter series."
+    },
+    "sv": {
+      "text": "Hur hög var Saturn V-raketen som förde astronauter till månen?",
+      "explanation": "Cirka 110,6 meter. Namnet Saturnus valdes eftersom raketerna byggde vidare på den tidigare Jupiterserien."
+    },
+    "answer_num": 110.6,
+    "reference_num": 80,
+    "unit": "m"
+  },
+  {
+    "id": "tec-043",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+    "en": {
+      "text": "On which notable date in 2021 was the James Webb Space Telescope launched?",
+      "options": [
+        "Christmas Day",
+        "New Year's Eve",
+        "Midsummer Eve",
+        "Halloween"
+      ],
+      "explanation": "It lifted off on 25 December 2021; its mirror is 2.7 times wider than Hubble's."
+    },
+    "sv": {
+      "text": "Vilken speciell dag 2021 sköts rymdteleskopet James Webb upp?",
+      "options": [
+        "Juldagen",
+        "Nyårsafton",
+        "Midsommarafton",
+        "Halloween"
+      ],
+      "explanation": "Det lyfte den 25 december 2021. Spegeln är 2,7 gånger bredare än Hubbles."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "tec-044",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Laika",
+    "en": {
+      "text": "Before she became the first animal to orbit Earth in 1957, where did the dog Laika live?",
+      "options": [
+        "In a circus",
+        "In a military kennel",
+        "With a cosmonaut's family",
+        "On the streets of Moscow"
+      ],
+      "explanation": "Laika was a stray; she flew aboard Sputnik 2, and the team knew she would not survive the flight."
+    },
+    "sv": {
+      "text": "Var bodde hunden Lajka innan hon blev det första djuret i omloppsbana runt jorden 1957?",
+      "options": [
+        "På en cirkus",
+        "I en militär kennel",
+        "Hos en kosmonautfamilj",
+        "På Moskvas gator"
+      ],
+      "explanation": "Lajka var en gatuhund. Hon flög med Sputnik 2, och teknikerna visste att hon inte skulle överleva färden."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "tec-045",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/What_hath_God_wrought",
+    "en": {
+      "text": "'What hath God wrought' was the official first message sent in 1844 using which technology?",
+      "options": [
+        "Telephone",
+        "Morse telegraph",
+        "Radio",
+        "Undersea cable"
+      ],
+      "explanation": "It opened the telegraph line between Washington and Baltimore."
+    },
+    "sv": {
+      "text": "'What hath God wrought' var det officiella första meddelandet som skickades 1844 med vilken teknik?",
+      "options": [
+        "Telefon",
+        "Morsetelegraf",
+        "Radio",
+        "Undervattenskabel"
+      ],
+      "explanation": "Meddelandet invigde telegraflinjen mellan Washington och Baltimore."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "tec-046",
+    "category": "technology",
+    "type": "ballpark",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Newcomen_atmospheric_engine",
+    "en": {
+      "text": "In which year did Thomas Newcomen build his atmospheric steam engine, used to pump water from mines?",
+      "explanation": "Newcomen's engine dates from 1712, more than 50 years before James Watt's improvements."
+    },
+    "sv": {
+      "text": "Vilket år byggde Thomas Newcomen sin atmosfäriska ångmaskin, som pumpade vatten ur gruvor?",
+      "explanation": "Newcomens maskin är från 1712, över 50 år före James Watts förbättringar."
+    },
+    "answer_num": 1712,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1600,
+    "max": 1850
+  },
+  {
+    "id": "tec-047",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Shinkansen",
+    "en": {
+      "text": "Japan's first high-speed 'bullet train' line opened just before which event?",
+      "options": [
+        "Expo 70 in Osaka",
+        "The 1964 Tokyo Olympics",
+        "The 1972 Sapporo Winter Olympics",
+        "The 2002 Football World Cup"
+      ],
+      "explanation": "The Tōkaidō Shinkansen began service on 1 October 1964, nine days before the Games opened."
+    },
+    "sv": {
+      "text": "Japans första höghastighetslinje för 'kulågståg' öppnade strax före vilket evenemang?",
+      "options": [
+        "Expo 70 i Osaka",
+        "OS i Tokyo 1964",
+        "Vinter-OS i Sapporo 1972",
+        "Fotbolls-VM 2002"
+      ],
+      "explanation": "Tōkaidō Shinkansen började trafikera den 1 oktober 1964, nio dagar före invigningen av spelen."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "tec-048",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen",
+    "en": {
+      "text": "How many wheels did Karl Benz's Patent-Motorwagen, often called the first practical car, have?",
+      "options": [
+        "Three",
+        "Two",
+        "Four",
+        "Six"
+      ],
+      "explanation": "The 1885 Motorwagen ran on three wheels with a single-cylinder engine; four-wheel Benz models came later."
+    },
+    "sv": {
+      "text": "Hur många hjul hade Karl Benz Patent-Motorwagen, ofta kallad den första praktiskt användbara bilen?",
+      "options": [
+        "Tre",
+        "Två",
+        "Fyra",
+        "Sex"
+      ],
+      "explanation": "Motorwagen från 1885 hade tre hjul och en encylindrig motor. Fyrhjuliga Benzmodeller kom senare."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "tec-049",
+    "category": "technology",
+    "type": "hl",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Bertha_Benz",
+    "en": {
+      "text": "In 1888 Bertha Benz made the first long-distance car journey. How far did she drive?",
+      "explanation": "About 106 km, without telling her husband first; she even improvised brake linings on the way."
+    },
+    "sv": {
+      "text": "År 1888 gjorde Bertha Benz den första långa bilresan. Hur långt körde hon?",
+      "explanation": "Cirka 106 km, utan att först berätta för sin man. På vägen improviserade hon till och med fram bromsbelägg."
+    },
+    "answer_num": 106,
+    "reference_num": 40,
+    "unit": "km"
+  },
+  {
+    "id": "tec-050",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Ford_Model_T",
+    "en": {
+      "text": "For its first five years, the Ford Model T was available only in black.",
+      "explanation": "From 1908 to 1913 it came in grey, green, blue and red but not black. The famous black-only policy began in 1914."
+    },
+    "sv": {
+      "text": "Under sina första fem år fanns Ford T bara i svart.",
+      "explanation": "Åren 1908–1913 fanns den i grått, grönt, blått och rött men inte i svart. Den berömda regeln om enbart svart infördes 1914."
+    },
+    "answer_bool": false
+  },
+  {
+    "id": "tec-051",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Volkswagen_Beetle",
+    "en": {
+      "text": "In which country was the very last original Volkswagen Beetle built, in 2003?",
+      "options": [
+        "Germany",
+        "Brazil",
+        "Mexico",
+        "South Africa"
+      ],
+      "explanation": "It came off the line in Puebla after more than 21.5 million had been made; European production had ended in 1978."
+    },
+    "sv": {
+      "text": "I vilket land byggdes den allra sista originalbubblan från Volkswagen, år 2003?",
+      "options": [
+        "Tyskland",
+        "Brasilien",
+        "Mexiko",
+        "Sydafrika"
+      ],
+      "explanation": "Den rullade ut i Puebla efter att över 21,5 miljoner byggts. Tillverkningen i Europa hade upphört 1978."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "tec-052",
+    "category": "technology",
+    "type": "ballpark",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Boeing_747",
+    "en": {
+      "text": "In which year did the Boeing 747 'Jumbo Jet' first fly?",
+      "explanation": "It first flew in February 1969, the same year as the first Moon landing."
+    },
+    "sv": {
+      "text": "Vilket år flög jumbojeten Boeing 747 för första gången?",
+      "explanation": "Den flög första gången i februari 1969, samma år som den första månlandningen."
+    },
+    "answer_num": 1969,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1940,
+    "max": 2000
+  },
+  {
+    "id": "tec-053",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Hindenburg_disaster",
+    "en": {
+      "text": "Which gas filled the airship Hindenburg when it burst into flames in 1937?",
+      "options": [
+        "Helium",
+        "Hydrogen",
+        "Methane",
+        "Neon"
+      ],
+      "explanation": "Its hydrogen caught fire while docking at Lakehurst, New Jersey; to save weight even its grand piano was made of aluminium."
+    },
+    "sv": {
+      "text": "Vilken gas var luftskeppet Hindenburg fyllt med när det fattade eld 1937?",
+      "options": [
+        "Helium",
+        "Väte",
+        "Metan",
+        "Neon"
+      ],
+      "explanation": "Vätgasen antändes när skeppet skulle förtöjas i Lakehurst i New Jersey. För att spara vikt var till och med flygeln ombord gjord av aluminium."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "tec-054",
+    "category": "technology",
+    "type": "hl",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Vasa_(ship)",
+    "en": {
+      "text": "How far did the Swedish warship Vasa sail on her maiden voyage in 1628 before sinking?",
+      "explanation": "Only about 1,300 m. She was top-heavy and capsized in a light breeze in Stockholm harbour."
+    },
+    "sv": {
+      "text": "Hur långt seglade det svenska örlogsskeppet Vasa på sin jungfruresa 1628 innan hon sjönk?",
+      "explanation": "Bara cirka 1 300 meter. Hon var för topptung och kantrade i en lätt bris i Stockholms hamn."
+    },
+    "answer_num": 1300,
+    "reference_num": 5000,
+    "unit": "m"
+  },
+  {
+    "id": "tec-055",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Montgolfier_brothers",
+    "en": {
+      "text": "Before any human flew in a Montgolfier hot-air balloon in 1783, which passengers went up first?",
+      "options": [
+        "A dog and a cat",
+        "Two convicted criminals",
+        "A monkey",
+        "A sheep, a duck and a rooster"
+      ],
+      "explanation": "The king had suggested sending criminals, but the brothers chose farm animals; the sheep was named Montauciel ('Climb-to-the-sky')."
+    },
+    "sv": {
+      "text": "Innan någon människa flög med bröderna Montgolfiers varmluftsballong 1783, vilka passagerare skickades upp först?",
+      "options": [
+        "En hund och en katt",
+        "Två dömda brottslingar",
+        "En apa",
+        "Ett får, en anka och en tupp"
+      ],
+      "explanation": "Kungen hade föreslagit brottslingar, men bröderna valde bondgårdsdjur. Fåret hette Montauciel ('Klättra mot himlen')."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "tec-056",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Microwave_oven",
+    "en": {
+      "text": "What was the first commercial microwave oven, sold by Raytheon from 1947, called?",
+      "options": [
+        "Speedcook",
+        "Magnachef",
+        "Radarange",
+        "Wave-O-Matic"
+      ],
+      "explanation": "Percy Spencer discovered the heating effect in 1945 while working with British-developed radar technology."
+    },
+    "sv": {
+      "text": "Vad hette den första kommersiella mikrovågsugnen, som Raytheon sålde från 1947?",
+      "options": [
+        "Speedcook",
+        "Magnachef",
+        "Radarange",
+        "Wave-O-Matic"
+      ],
+      "explanation": "Percy Spencer upptäckte uppvärmningseffekten 1945 när han arbetade med brittiskutvecklad radarteknik."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "tec-057",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Velcro",
+    "en": {
+      "text": "Velcro was inspired by burdock burrs stuck to an engineer's dog after a walk in the Alps. Where was he from?",
+      "options": [
+        "Switzerland",
+        "Norway",
+        "Austria",
+        "Canada"
+      ],
+      "explanation": "George de Mestral had the idea in 1941 and received his Swiss patent in 1955."
+    },
+    "sv": {
+      "text": "Kardborrbandet inspirerades av kardborrar som fastnat på en ingenjörs hund efter en tur i Alperna. Varifrån kom han?",
+      "options": [
+        "Schweiz",
+        "Norge",
+        "Österrike",
+        "Kanada"
+      ],
+      "explanation": "George de Mestral fick idén 1941 och beviljades sitt schweiziska patent 1955."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "tec-058",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Universal_Product_Code",
+    "en": {
+      "text": "In 1974, what was the first product ever scanned by barcode at a shop checkout?",
+      "options": [
+        "A box of cornflakes",
+        "A can of soup",
+        "A bottle of milk",
+        "A pack of chewing gum"
+      ],
+      "explanation": "A 10-pack of Wrigley's Juicy Fruit gum was scanned at a supermarket in Troy, Ohio, at 8:01 a.m."
+    },
+    "sv": {
+      "text": "Vilken var den första varan som skannades med streckkod i en butikskassa, år 1974?",
+      "options": [
+        "Ett paket cornflakes",
+        "En burk soppa",
+        "En flaska mjölk",
+        "Ett paket tuggummi"
+      ],
+      "explanation": "Ett tiopack Juicy Fruit-tuggummi från Wrigley's skannades i en livsmedelsbutik i Troy, Ohio, klockan 8.01."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "tec-059",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/QR_code",
+    "en": {
+      "text": "The QR code was invented in Japan in 1994. What was it first designed to track?",
+      "options": [
+        "Train tickets",
+        "Car parts in factories",
+        "Rice deliveries",
+        "Library books"
+      ],
+      "explanation": "Denso Wave, an automotive supplier, needed labels that held more data than barcodes and could be read quickly."
+    },
+    "sv": {
+      "text": "QR-koden uppfanns i Japan 1994. Vad var den först tänkt att hålla reda på?",
+      "options": [
+        "Tågbiljetter",
+        "Bildelar i fabriker",
+        "Rissändningar",
+        "Biblioteksböcker"
+      ],
+      "explanation": "Fordonsleverantören Denso Wave behövde etiketter som rymde mer än en streckkod och gick snabbt att läsa."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "tec-060",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Compact_disc",
+    "en": {
+      "text": "According to Philips, the CD's playing time of 74 minutes was chosen so it could hold all of Beethoven's Ninth Symphony.",
+      "explanation": "Philips' official history credits Sony executive Norio Ohga with the requirement."
+    },
+    "sv": {
+      "text": "Enligt Philips valdes cd-skivans speltid på 74 minuter för att hela Beethovens nionde symfoni skulle få plats.",
+      "explanation": "Enligt Philips officiella historia var det Sonychefen Norio Ohga som ställde kravet."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "tec-061",
+    "category": "technology",
+    "type": "ballpark",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Walkman",
+    "en": {
+      "text": "In which year did Sony launch the first Walkman portable cassette player?",
+      "explanation": "The Walkman went on sale on 1 July 1979, and the brand is still in use."
+    },
+    "sv": {
+      "text": "Vilket år lanserade Sony den första Walkman-kassettspelaren?",
+      "explanation": "Walkman började säljas den 1 juli 1979, och varumärket används fortfarande."
+    },
+    "answer_num": 1979,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1950,
+    "max": 2000
+  },
+  {
+    "id": "tec-062",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Tetris",
+    "en": {
+      "text": "Tetris was created in the mid-1980s by a software engineer in which country?",
+      "options": [
+        "Japan",
+        "Hungary",
+        "The Soviet Union",
+        "East Germany"
+      ],
+      "explanation": "Alexey Pajitnov, a Soviet software engineer, created it; sources disagree on whether the first version was finished in 1984 or 1985."
+    },
+    "sv": {
+      "text": "Tetris skapades i mitten av 1980-talet av en programmerare i vilket land?",
+      "options": [
+        "Japan",
+        "Ungern",
+        "Sovjetunionen",
+        "Östtyskland"
+      ],
+      "explanation": "Aleksej Pajitnov, en sovjetisk programmerare, skapade spelet. Källorna är oeniga om den första versionen blev klar 1984 eller 1985."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "tec-063",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Minecraft",
+    "en": {
+      "text": "The video game Minecraft was originally created by a programmer from which country?",
+      "options": [
+        "Finland",
+        "Denmark",
+        "Norway",
+        "Sweden"
+      ],
+      "explanation": "Markus 'Notch' Persson made it in Java; his Stockholm company Mojang was bought by Microsoft in 2014."
+    },
+    "sv": {
+      "text": "Datorspelet Minecraft skapades ursprungligen av en programmerare från vilket land?",
+      "options": [
+        "Finland",
+        "Danmark",
+        "Norge",
+        "Sverige"
+      ],
+      "explanation": "Markus 'Notch' Persson skrev det i Java. Hans Stockholmsföretag Mojang köptes av Microsoft 2014."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "tec-064",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Nokia",
+    "en": {
+      "text": "Nokia, later a giant in mobile phones, was founded in Finland in 1865 as what?",
+      "options": [
+        "A pulp mill",
+        "A shipyard",
+        "A telegraph company",
+        "A brewery"
+      ],
+      "explanation": "It also made rubber goods, cables and even toilet paper before focusing on telecoms."
+    },
+    "sv": {
+      "text": "Nokia, senare en jätte inom mobiltelefoner, grundades i Finland 1865 som vad?",
+      "options": [
+        "Ett massabruk",
+        "Ett varv",
+        "Ett telegrafbolag",
+        "Ett bryggeri"
+      ],
+      "explanation": "Företaget gjorde också gummivaror, kablar och till och med toalettpapper innan det satsade på telekom."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "tec-065",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+    "en": {
+      "text": "The programming language Python is named after what?",
+      "options": [
+        "The snake",
+        "A British comedy group",
+        "A Greek myth",
+        "A rollercoaster"
+      ],
+      "explanation": "Guido van Rossum named it after Monty Python's Flying Circus and released it in 1991."
+    },
+    "sv": {
+      "text": "Programspråket Python har fått sitt namn efter vad?",
+      "options": [
+        "Ormen",
+        "En brittisk komikergrupp",
+        "En grekisk myt",
+        "En berg-och-dalbana"
+      ],
+      "explanation": "Guido van Rossum döpte det efter Monty Pythons flygande cirkus och släppte det 1991."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "tec-066",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+    "en": {
+      "text": "Ada Lovelace, who published what is seen as the first computer algorithm, was the daughter of whom?",
+      "options": [
+        "Charles Dickens",
+        "Charles Darwin",
+        "Lord Byron",
+        "Isaac Newton"
+      ],
+      "explanation": "Born Ada Byron in 1815, she wrote notes on Charles Babbage's Analytical Engine."
+    },
+    "sv": {
+      "text": "Ada Lovelace, som publicerade det som räknas som den första datoralgoritmen, var dotter till vem?",
+      "options": [
+        "Charles Dickens",
+        "Charles Darwin",
+        "Lord Byron",
+        "Isaac Newton"
+      ],
+      "explanation": "Hon föddes som Ada Byron 1815 och skrev anteckningar om Charles Babbages analytiska maskin."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "tec-067",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Moore's_law",
+    "en": {
+      "text": "Moore's law says the number of transistors on a chip doubles roughly every ten years.",
+      "explanation": "It is about every two years. Gordon Moore, later Intel co-founder, first made the observation in 1965."
+    },
+    "sv": {
+      "text": "Moores lag säger att antalet transistorer på ett chip fördubblas ungefär vart tionde år.",
+      "explanation": "Det är ungefär vartannat år. Gordon Moore, senare med och grundade Intel, gjorde iakttagelsen första gången 1965."
+    },
+    "answer_bool": false
+  },
+  {
+    "id": "tec-068",
+    "category": "technology",
+    "type": "ballpark",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Transistor",
+    "en": {
+      "text": "In which year was the first working transistor built at Bell Labs?",
+      "explanation": "Bardeen, Brattain and Shockley built it in 1947 and shared the 1956 Nobel Prize in Physics."
+    },
+    "sv": {
+      "text": "Vilket år byggdes den första fungerande transistorn vid Bell Labs?",
+      "explanation": "Bardeen, Brattain och Shockley byggde den 1947 och delade Nobelpriset i fysik 1956."
+    },
+    "answer_num": 1947,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1900,
+    "max": 1980
+  },
+  {
+    "id": "tec-069",
+    "category": "technology",
+    "type": "ballpark",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Intel_4004",
+    "en": {
+      "text": "How many transistors did Intel's first microprocessor, the 4004 from 1971, contain?",
+      "explanation": "About 2,300. Modern chips hold tens of billions."
+    },
+    "sv": {
+      "text": "Hur många transistorer hade Intels första mikroprocessor, 4004 från 1971?",
+      "explanation": "Cirka 2 300. Moderna chip rymmer tiotals miljarder."
+    },
+    "answer_num": 2300,
+    "unit": "count",
+    "scale": "log",
+    "min": 100,
+    "max": 1000000
+  },
+  {
+    "id": "tec-070",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)",
+    "en": {
+      "text": "IBM's Deep Blue beat Garry Kasparov in the very first match they played, in 1996.",
+      "explanation": "Kasparov won 4–2 in 1996; only an upgraded Deep Blue beat him in the 1997 rematch."
+    },
+    "sv": {
+      "text": "IBM:s Deep Blue slog Garri Kasparov redan i deras allra första match, år 1996.",
+      "explanation": "Kasparov vann med 4–2 år 1996. Först en uppgraderad Deep Blue slog honom i returmatchen 1997."
+    },
+    "answer_bool": false
+  },
+  {
+    "id": "tec-071",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/X_(social_network)",
+    "en": {
+      "text": "When Twitter launched in 2006, what was the maximum length of a post?",
+      "options": [
+        "100 characters",
+        "140 characters",
+        "160 characters",
+        "250 characters"
+      ],
+      "explanation": "The limit was 140 characters until 2017, when it was doubled to 280."
+    },
+    "sv": {
+      "text": "När Twitter lanserades 2006, hur långt fick ett inlägg som mest vara?",
+      "options": [
+        "100 tecken",
+        "140 tecken",
+        "160 tecken",
+        "250 tecken"
+      ],
+      "explanation": "Gränsen var 140 tecken fram till 2017, då den fördubblades till 280."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "tec-072",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Domain_name",
+    "en": {
+      "text": "The first .com domain name was registered in 1985. Which was it?",
+      "options": [
+        "ibm.com",
+        "apple.com",
+        "symbolics.com",
+        "xerox.com"
+      ],
+      "explanation": "It was registered by Symbolics, a Massachusetts computer maker, on 15 March 1985."
+    },
+    "sv": {
+      "text": "Det första domännamnet på .com registrerades 1985. Vilket var det?",
+      "options": [
+        "ibm.com",
+        "apple.com",
+        "symbolics.com",
+        "xerox.com"
+      ],
+      "explanation": "Det registrerades av Symbolics, en datortillverkare i Massachusetts, den 15 mars 1985."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "tec-073",
+    "category": "technology",
+    "type": "hl",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Emoji",
+    "en": {
+      "text": "How many emoji were in Shigetaka Kurita's famous 1999 set for Japanese mobile phones?",
+      "explanation": "There were 176, each in a single colour; the set is now in the collection of New York's Museum of Modern Art."
+    },
+    "sv": {
+      "text": "Hur många emojier fanns i Shigetaka Kuritas berömda uppsättning från 1999 för japanska mobiltelefoner?",
+      "explanation": "De var 176, var och en i en enda färg. Uppsättningen finns i dag på Museum of Modern Art i New York."
+    },
+    "answer_num": 176,
+    "reference_num": 60,
+    "unit": "count"
+  },
+  {
+    "id": "tec-074",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/DynaTAC",
+    "en": {
+      "text": "In 1973 Martin Cooper made the first public call from a handheld mobile phone. Which company did he work for?",
+      "options": [
+        "Motorola",
+        "Nokia",
+        "Ericsson",
+        "AT&T"
+      ],
+      "explanation": "He used a prototype DynaTAC; the commercial model, launched in 1983, weighed about 1.1 kg."
+    },
+    "sv": {
+      "text": "År 1973 ringde Martin Cooper det första offentliga samtalet från en handhållen mobiltelefon. Vilket företag arbetade han för?",
+      "options": [
+        "Motorola",
+        "Nokia",
+        "Ericsson",
+        "AT&T"
+      ],
+      "explanation": "Han använde en prototyp av DynaTAC. Den kommersiella modellen, som kom 1983, vägde cirka 1,1 kg."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "tec-075",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/John_Logie_Baird",
+    "en": {
+      "text": "What was in the first television picture with shades of grey, transmitted by John Logie Baird in 1925?",
+      "options": [
+        "His own face",
+        "A teacup",
+        "The King of England",
+        "A ventriloquist's dummy"
+      ],
+      "explanation": "The dummy was nicknamed 'Stooky Bill'; the picture had only 32 lines."
+    },
+    "sv": {
+      "text": "Vad föreställde den första tv-bilden med gråskala, som John Logie Baird sände 1925?",
+      "options": [
+        "Hans eget ansikte",
+        "En tekopp",
+        "Den brittiske kungen",
+        "En buktalardocka"
+      ],
+      "explanation": "Dockan kallades 'Stooky Bill', och bilden bestod av bara 32 linjer."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "tec-076",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Dandy_horse",
+    "en": {
+      "text": "The earliest bicycle, Karl Drais's running machine from 1817, was driven by pedals.",
+      "explanation": "It had no pedals: riders pushed along with their feet at about twice walking speed. Pedals came in the 1860s."
+    },
+    "sv": {
+      "text": "Den tidigaste cykeln, Karl Drais löpcykel från 1817, drevs med pedaler.",
+      "explanation": "Den saknade pedaler: man sparkade sig fram med fötterna i ungefär dubbla gånghastigheten. Pedaler kom på 1860-talet."
+    },
+    "answer_bool": false
+  },
+  {
+    "id": "tec-077",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Elisha_Otis",
+    "en": {
+      "text": "What did Elisha Otis invent in 1853 that made tall buildings practical?",
+      "options": [
+        "The steel girder",
+        "A brake that stops a lift from falling if its cable breaks",
+        "The revolving door",
+        "The electric lift motor"
+      ],
+      "explanation": "After he demonstrated it at New York's Crystal Palace in 1854, demand for safety lifts took off."
+    },
+    "sv": {
+      "text": "Vad uppfann Elisha Otis 1853 som gjorde höga byggnader praktiska?",
+      "options": [
+        "Stålbalken",
+        "En broms som hindrar en hiss från att falla om linan går av",
+        "Karuselldörren",
+        "Den elektriska hissmotorn"
+      ],
+      "explanation": "Efter att han visat upp den i New Yorks Crystal Palace 1854 tog efterfrågan på säkra hissar fart."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "tec-078",
+    "category": "technology",
+    "type": "hl",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Ingenuity_(helicopter)",
+    "en": {
+      "text": "NASA's Mars helicopter Ingenuity was planned for five flights. How many did it actually make?",
+      "explanation": "It made 72 flights over almost three years, from April 2021 to January 2024."
+    },
+    "sv": {
+      "text": "Nasas marshelikopter Ingenuity var planerad för fem flygningar. Hur många gjorde den till slut?",
+      "explanation": "Den gjorde 72 flygningar under nästan tre år, från april 2021 till januari 2024."
+    },
+    "answer_num": 72,
+    "reference_num": 20,
+    "unit": "count"
+  },
+  {
+    "id": "tec-079",
+    "category": "technology",
+    "type": "hl",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Apollo_program",
+    "en": {
+      "text": "How many people have walked on the Moon, all during the Apollo program?",
+      "explanation": "Twelve astronauts on six missions between 1969 and 1972."
+    },
+    "sv": {
+      "text": "Hur många människor har gått på månen, samtliga under Apolloprogrammet?",
+      "explanation": "Tolv astronauter under sex resor mellan 1969 och 1972."
+    },
+    "answer_num": 12,
+    "reference_num": 20,
+    "unit": "people"
+  },
+  {
+    "id": "tec-080",
+    "category": "technology",
+    "type": "ballpark",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Space_Shuttle_program",
+    "en": {
+      "text": "How many missions did NASA's Space Shuttle fly between 1981 and 2011?",
+      "explanation": "It flew 135 missions and carried 355 different astronauts from 16 countries."
+    },
+    "sv": {
+      "text": "Hur många uppdrag flög Nasas rymdfärjor mellan 1981 och 2011?",
+      "explanation": "Rymdfärjorna flög 135 uppdrag och tog upp 355 olika astronauter från 16 länder."
+    },
+    "answer_num": 135,
+    "unit": "count",
+    "scale": "linear",
+    "min": 20,
+    "max": 400
+  },
+  {
+    "id": "tec-081",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Pacemaker",
+    "en": {
+      "text": "In which country was the world's first fully implantable pacemaker fitted, in 1958?",
+      "options": [
+        "United States",
+        "United Kingdom",
+        "Sweden",
+        "Switzerland"
+      ],
+      "explanation": "It was implanted at the Karolinska Institute; the patient, Arne Larsson, went on to receive 26 pacemakers in his life."
+    },
+    "sv": {
+      "text": "I vilket land opererades världens första helt inopererbara pacemaker in, år 1958?",
+      "options": [
+        "USA",
+        "Storbritannien",
+        "Sverige",
+        "Schweiz"
+      ],
+      "explanation": "Den opererades in vid Karolinska institutet. Patienten, Arne Larsson, fick sedan 26 pacemakrar under sitt liv."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "tec-082",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Absorption_refrigerator",
+    "en": {
+      "text": "A fridge with no moving parts was designed in 1922 by two students at the Royal Institute of Technology in Stockholm.",
+      "explanation": "Baltzar von Platen and Carl Munters' absorption design needed no pump; Electrolux made such fridges into the 1990s."
+    },
+    "sv": {
+      "text": "Ett kylskåp utan rörliga delar konstruerades 1922 av två studenter vid Kungliga Tekniska högskolan i Stockholm.",
+      "explanation": "Baltzar von Platens och Carl Munters absorptionskylskåp behövde ingen pump. Electrolux tillverkade sådana kylskåp in på 1990-talet."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "tec-083",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/John_Ericsson",
+    "en": {
+      "text": "Swedish-born inventor John Ericsson designed which famous American Civil War ship?",
+      "options": [
+        "USS Monitor, an ironclad with a rotating gun turret",
+        "USS Constitution",
+        "The submarine H. L. Hunley",
+        "CSS Virginia"
+      ],
+      "explanation": "Ericsson, from Värmland, was also a pioneer of the ship's screw propeller."
+    },
+    "sv": {
+      "text": "Den svenskfödde uppfinnaren John Ericsson konstruerade vilket berömt fartyg i amerikanska inbördeskriget?",
+      "options": [
+        "USS Monitor, ett pansarskepp med roterande kanontorn",
+        "USS Constitution",
+        "Ubåten H. L. Hunley",
+        "CSS Virginia"
+      ],
+      "explanation": "Ericsson, som var från Värmland, var också en pionjär för fartygspropellern."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "tec-084",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Hasselblad",
+    "en": {
+      "text": "Hasselblad cameras, famously used on the Moon during the Apollo missions, come from which country?",
+      "options": [
+        "Germany",
+        "Switzerland",
+        "Japan",
+        "Sweden"
+      ],
+      "explanation": "The company was founded in Gothenburg in 1841; during the Second World War it built cameras for the Swedish Air Force."
+    },
+    "sv": {
+      "text": "Hasselblads kameror, berömda för att ha använts på månen under Apolloresorna, kommer från vilket land?",
+      "options": [
+        "Tyskland",
+        "Schweiz",
+        "Japan",
+        "Sverige"
+      ],
+      "explanation": "Företaget grundades i Göteborg 1841. Under andra världskriget byggde det kameror åt svenska flygvapnet."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "tec-085",
+    "category": "technology",
+    "type": "hl",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Millau_Viaduct",
+    "en": {
+      "text": "The Millau Viaduct in France opened in 2004. How tall is its highest pylon above the ground?",
+      "explanation": "It reaches 343 m, making it the tallest structure in France; the viaduct was the world's tallest bridge for over two decades."
+    },
+    "sv": {
+      "text": "Millauviadukten i Frankrike invigdes 2004. Hur högt över marken når dess högsta pylon?",
+      "explanation": "Den når 343 meter och är Frankrikes högsta byggnadsverk. Viadukten var världens högsta bro i över två decennier."
+    },
+    "answer_num": 343,
+    "reference_num": 250,
+    "unit": "m"
+  },
+  {
+    "id": "tec-086",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge",
+    "en": {
+      "text": "An earthquake during construction moved the towers of Japan's Akashi Kaikyō Bridge about a metre further apart.",
+      "explanation": "The 1995 Great Hanshin earthquake stretched the main span from 1,990 m to 1,991 m."
+    },
+    "sv": {
+      "text": "En jordbävning under bygget flyttade tornen på Akashi Kaikyō-bron i Japan ungefär en meter längre isär.",
+      "explanation": "Jordbävningen i Kobe 1995 förlängde huvudspannet från 1 990 till 1 991 meter."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "tec-087",
+    "category": "technology",
+    "type": "ballpark",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway",
+    "en": {
+      "text": "How long is the Trans-Siberian Railway from Moscow to Vladivostok?",
+      "explanation": "About 9,289 km, crossing eight time zones."
+    },
+    "sv": {
+      "text": "Hur lång är Transsibiriska järnvägen från Moskva till Vladivostok?",
+      "explanation": "Cirka 9 289 km, genom åtta tidszoner."
+    },
+    "answer_num": 9289,
+    "unit": "km",
+    "scale": "log",
+    "min": 1000,
+    "max": 50000
+  },
+  {
+    "id": "tec-088",
+    "category": "technology",
+    "type": "hl",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Spirit_of_St._Louis",
+    "en": {
+      "text": "How many hours did Charles Lindbergh's solo nonstop flight from New York to Paris take in 1927?",
+      "explanation": "33 hours 30 minutes, alone, landing at Le Bourget after about 5,800 km."
+    },
+    "sv": {
+      "text": "Hur många timmar tog Charles Lindberghs ensamflygning utan mellanlandning från New York till Paris 1927?",
+      "explanation": "33 timmar och 30 minuter, ensam, med landning på Le Bourget efter cirka 5 800 km."
+    },
+    "answer_num": 33.5,
+    "reference_num": 20,
+    "unit": "hours"
+  },
+  {
+    "id": "tec-089",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Heinkel_He_178",
+    "en": {
+      "text": "The world's first turbojet-powered aircraft flew in August 1939. In which country?",
+      "options": [
+        "United Kingdom",
+        "Germany",
+        "United States",
+        "Italy"
+      ],
+      "explanation": "The Heinkel He 178 used an engine designed by Hans von Ohain; it flew days before the Second World War began."
+    },
+    "sv": {
+      "text": "Världens första flygplan med turbojetmotor flög i augusti 1939. I vilket land?",
+      "options": [
+        "Storbritannien",
+        "Tyskland",
+        "USA",
+        "Italien"
+      ],
+      "explanation": "Heinkel He 178 hade en motor konstruerad av Hans von Ohain. Det flög bara dagar innan andra världskriget bröt ut."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "tec-090",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Nordic_Mobile_Telephone",
+    "en": {
+      "text": "The Nordic NMT mobile phone system opened commercially in Saudi Arabia a month before it opened in Sweden.",
+      "explanation": "Ericsson ran a pilot for 1,200 users there from 1 September 1981; Sweden and Norway followed in October."
+    },
+    "sv": {
+      "text": "Det nordiska mobiltelefonsystemet NMT öppnade kommersiellt i Saudiarabien en månad innan det öppnade i Sverige.",
+      "explanation": "Ericsson startade ett pilotprojekt för 1 200 användare där den 1 september 1981. Sverige och Norge följde i oktober."
+    },
+    "answer_bool": true
+  },
+  {
+    "id": "tec-091",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/R.U.R.",
+    "en": {
+      "text": "The word 'robot' was introduced in a 1920 play. What was the playwright's native language?",
+      "options": [
+        "Russian",
+        "German",
+        "Czech",
+        "Polish"
+      ],
+      "explanation": "Karel Čapek's play R.U.R. took it from the Czech 'robota', meaning forced labour."
+    },
+    "sv": {
+      "text": "Ordet 'robot' introducerades i en pjäs från 1920. Vilket var dramatikerns modersmål?",
+      "options": [
+        "Ryska",
+        "Tyska",
+        "Tjeckiska",
+        "Polska"
+      ],
+      "explanation": "Karel Čapeks pjäs R.U.R. tog det från tjeckiskans 'robota', som betyder tvångsarbete."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "tec-092",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Spamming",
+    "en": {
+      "text": "Junk email is called 'spam' after a comedy sketch by which group?",
+      "options": [
+        "The Two Ronnies",
+        "Saturday Night Live",
+        "Monty Python",
+        "The Muppets"
+      ],
+      "explanation": "In the 1970 sketch, Vikings in a café keep singing 'Spam' over every other conversation."
+    },
+    "sv": {
+      "text": "Skräppost kallas 'spam' efter en sketch av vilken komikergrupp?",
+      "options": [
+        "The Two Ronnies",
+        "Saturday Night Live",
+        "Monty Python",
+        "Mupparna"
+      ],
+      "explanation": "I sketchen från 1970 sjunger vikingar på ett kafé 'Spam' om och om igen och dränker alla samtal."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "tec-093",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Ballpoint_pen",
+    "en": {
+      "text": "László Bíró, whose name became a word for the ballpoint pen in British English, came from which country?",
+      "options": [
+        "Poland",
+        "Hungary",
+        "Czechoslovakia",
+        "Austria"
+      ],
+      "explanation": "The Hungarian newspaper editor patented his pen in 1938, tired of refilling fountain pens; he later moved to Argentina."
+    },
+    "sv": {
+      "text": "László Bíró, vars namn blivit ett ord för kulspetspenna på brittisk engelska, kom från vilket land?",
+      "options": [
+        "Polen",
+        "Ungern",
+        "Tjeckoslovakien",
+        "Österrike"
+      ],
+      "explanation": "Den ungerske tidningsredaktören tog patent på sin penna 1938, trött på att fylla på reservoarpennor. Han flyttade senare till Argentina."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "tec-094",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Cheese_knife",
+    "en": {
+      "text": "The cheese slicer (or cheese plane), patented in 1925, was invented in which country?",
+      "options": [
+        "Norway",
+        "Netherlands",
+        "Switzerland",
+        "France"
+      ],
+      "explanation": "Thor Bjørklund came up with the 'ostehøvel', and mass production began in Lillehammer in 1927."
+    },
+    "sv": {
+      "text": "Osthyveln, patenterad 1925, uppfanns i vilket land?",
+      "options": [
+        "Norge",
+        "Nederländerna",
+        "Schweiz",
+        "Frankrike"
+      ],
+      "explanation": "Thor Bjørklund kom på 'ostehøvelen', och massproduktionen startade i Lillehammer 1927."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "tec-095",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/MySQL",
+    "en": {
+      "text": "The 'My' in the database software MySQL comes from what?",
+      "options": [
+        "The word 'myriad'",
+        "The Greek letter mu",
+        "A shortened 'Mythical'",
+        "The name of a co-founder's daughter"
+      ],
+      "explanation": "Co-founder Michael 'Monty' Widenius, a Finn, named it after his daughter My."
+    },
+    "sv": {
+      "text": "Vad kommer 'My' i databasprogrammet MySQL från?",
+      "options": [
+        "Ordet 'myriad'",
+        "Den grekiska bokstaven my",
+        "En förkortning av 'Mythical'",
+        "Namnet på en av grundarnas döttrar"
+      ],
+      "explanation": "Medgrundaren Michael 'Monty' Widenius döpte det efter sin dotter My."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "tec-096",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/ATM",
+    "en": {
+      "text": "In 1967 the world's first cash machine was installed outside a bank in which city?",
+      "options": [
+        "London",
+        "New York",
+        "Tokyo",
+        "Stockholm"
+      ],
+      "explanation": "It opened at a Barclays branch in Enfield, north London, and was launched by the actor Reg Varney."
+    },
+    "sv": {
+      "text": "År 1967 installerades världens första bankomat utanför en bank i vilken stad?",
+      "options": [
+        "London",
+        "New York",
+        "Tokyo",
+        "Stockholm"
+      ],
+      "explanation": "Den öppnade vid ett Barclayskontor i Enfield i norra London, och invigdes av skådespelaren Reg Varney."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "tec-097",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Phonograph",
+    "en": {
+      "text": "What did Thomas Edison recite onto tinfoil in 1877 when testing his new phonograph?",
+      "options": [
+        "The Lord's Prayer",
+        "'Hello, can you hear me?'",
+        "Shakespeare's 'To be or not to be'",
+        "'Mary Had a Little Lamb'"
+      ],
+      "explanation": "The recording was not preserved, but it has been called the first recorded verse."
+    },
+    "sv": {
+      "text": "Vad läste Thomas Edison in på tennfolie 1877 när han provade sin nya fonograf?",
+      "options": [
+        "Fader vår",
+        "'Hallå, hör du mig?'",
+        "Shakespeares 'Att vara eller inte vara'",
+        "Barnvisan 'Mary Had a Little Lamb'"
+      ],
+      "explanation": "Inspelningen finns inte kvar, men den har kallats den första inspelade versen."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "tec-098",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/La_Jamais_Contente",
+    "en": {
+      "text": "La Jamais Contente, the first road vehicle to exceed 100 km/h in 1899, was powered by what?",
+      "options": [
+        "Steam",
+        "Petrol",
+        "Electricity",
+        "Diesel"
+      ],
+      "explanation": "The torpedo-shaped Belgian car ran on batteries and was driven by Camille Jenatzy."
+    },
+    "sv": {
+      "text": "La Jamais Contente, det första vägfordonet som körde fortare än 100 km/h år 1899, drevs av vad?",
+      "options": [
+        "Ånga",
+        "Bensin",
+        "El",
+        "Diesel"
+      ],
+      "explanation": "Den torpedformade belgiska bilen gick på batterier och kördes av Camille Jenatzy."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "tec-099",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Volvo_Cars",
+    "en": {
+      "text": "The brand name Volvo comes from Latin. What does it mean?",
+      "options": [
+        "I drive",
+        "I roll",
+        "I travel",
+        "I protect"
+      ],
+      "explanation": "The name was first registered by ball-bearing maker SKF in 1915; the first Volvo car left the line in Gothenburg in 1927."
+    },
+    "sv": {
+      "text": "Varumärket Volvo kommer från latin. Vad betyder det?",
+      "options": [
+        "Jag kör",
+        "Jag rullar",
+        "Jag reser",
+        "Jag skyddar"
+      ],
+      "explanation": "Namnet registrerades först av kullagertillverkaren SKF 1915. Den första Volvobilen lämnade bandet i Göteborg 1927."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "tec-100",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Hedy_Lamarr",
+    "en": {
+      "text": "During the Second World War, Hollywood actress Hedy Lamarr co-invented what?",
+      "options": [
+        "A frequency-hopping radio guidance system for torpedoes",
+        "A new type of parachute",
+        "Waterproof camera film",
+        "A code-breaking machine"
+      ],
+      "explanation": "She developed it with composer George Antheil; similar ideas later underpin wireless technologies."
+    },
+    "sv": {
+      "text": "Under andra världskriget var Hollywoodskådespelerskan Hedy Lamarr med och uppfann vad?",
+      "options": [
+        "Ett radiostyrsystem för torpeder med frekvenshopp",
+        "En ny sorts fallskärm",
+        "Vattentät kamerafilm",
+        "En kodknäckningsmaskin"
+      ],
+      "explanation": "Hon utvecklade det tillsammans med kompositören George Antheil. Liknande idéer ligger i dag bakom trådlös teknik."
+    },
+    "answer_index": 0
+  },
+  {
+    "id": "tec-101",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Bitcoin",
+    "en": {
+      "text": "In 2010 the first known purchase with bitcoin was made. What did 10,000 bitcoins buy?",
+      "options": [
+        "A used car",
+        "Two pizzas",
+        "A laptop",
+        "A plane ticket"
+      ],
+      "explanation": "Programmer Laszlo Hanyecz bought two Papa John's pizzas on 22 May, now celebrated as 'Bitcoin Pizza Day'."
+    },
+    "sv": {
+      "text": "År 2010 gjordes det första kända köpet med bitcoin. Vad fick man för 10 000 bitcoin?",
+      "options": [
+        "En begagnad bil",
+        "Två pizzor",
+        "En bärbar dator",
+        "En flygbiljett"
+      ],
+      "explanation": "Programmeraren Laszlo Hanyecz köpte två pizzor från Papa John's den 22 maj, som nu firas som 'Bitcoin Pizza Day'."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "tec-102",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Dishwasher",
+    "en": {
+      "text": "Why did Josephine Cochrane invent a successful dishwasher in 1886?",
+      "options": [
+        "She ran a busy restaurant",
+        "She hated washing up herself",
+        "Her servants kept chipping her fine china",
+        "She wanted to win a prize at a fair"
+      ],
+      "explanation": "Cochrane, a wealthy socialite, built it with mechanic George Butters in her tool shed in Illinois."
+    },
+    "sv": {
+      "text": "Varför uppfann Josephine Cochrane en framgångsrik diskmaskin 1886?",
+      "options": [
+        "Hon drev en välbesökt restaurang",
+        "Hon avskydde att diska själv",
+        "Tjänstefolket slog ständigt sönder hennes fina porslin",
+        "Hon ville vinna ett pris på en mässa"
+      ],
+      "explanation": "Cochrane, en förmögen societetsdam, byggde den med mekanikern George Butters i sitt redskapsskjul i Illinois."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "tec-103",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/LNER_Class_A4_4468_Mallard",
+    "en": {
+      "text": "The British locomotive Mallard set a speed record in 1938 that still stands. What kind of record?",
+      "options": [
+        "Fastest electric train",
+        "Longest non-stop run",
+        "Heaviest train pulled",
+        "Fastest steam locomotive"
+      ],
+      "explanation": "Mallard reached 126 mph (about 203 km/h) on a downhill stretch, beating a German record set in 1936."
+    },
+    "sv": {
+      "text": "Det brittiska loket Mallard satte 1938 ett hastighetsrekord som fortfarande står sig. Vilket slags rekord?",
+      "options": [
+        "Snabbaste ellok",
+        "Längsta körning utan uppehåll",
+        "Tyngsta tåg som dragits",
+        "Snabbaste ånglok"
+      ],
+      "explanation": "Mallard nådde 126 miles i timmen (cirka 203 km/h) i en nedförsbacke och slog ett tyskt rekord från 1936."
+    },
+    "answer_index": 3
+  },
+  {
+    "id": "tec-104",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Computer_mouse",
+    "en": {
+      "text": "Before it became the 'mouse', what did Douglas Engelbart call his pointing-device idea in his 1963 notebook?",
+      "options": [
+        "The rat",
+        "The bug",
+        "The puck",
+        "The turtle"
+      ],
+      "explanation": "Engelbart showed the mouse to the public in 1968 in what became known as 'The Mother of All Demos'."
+    },
+    "sv": {
+      "text": "Innan den blev 'musen', vad kallade Douglas Engelbart sin idé om ett pekdon i sin anteckningsbok 1963?",
+      "options": [
+        "Råttan",
+        "Buggen",
+        "Pucken",
+        "Sköldpaddan"
+      ],
+      "explanation": "Engelbart visade musen för allmänheten 1968 i det som kom att kallas 'The Mother of All Demos'."
+    },
+    "answer_index": 1
+  },
+  {
+    "id": "tec-105",
+    "category": "technology",
+    "type": "mc",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Angry_Birds",
+    "en": {
+      "text": "The mobile game series Angry Birds, launched in 2009, comes from which country?",
+      "options": [
+        "Sweden",
+        "Japan",
+        "Finland",
+        "South Korea"
+      ],
+      "explanation": "It was created by Finnish designer Jaakko Iisalo for Rovio; players fling birds with a slingshot at green pigs."
+    },
+    "sv": {
+      "text": "Mobilspelserien Angry Birds, som lanserades 2009, kommer från vilket land?",
+      "options": [
+        "Sverige",
+        "Japan",
+        "Finland",
+        "Sydkorea"
+      ],
+      "explanation": "Den skapades av den finländske speldesignern Jaakko Iisalo åt Rovio. Spelaren skjuter fåglar med slangbella mot gröna grisar."
+    },
+    "answer_index": 2
+  },
+  {
+    "id": "tec-106",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Traffic_light",
+    "en": {
+      "text": "The world's first traffic light was installed in New York.",
+      "explanation": "It was put up outside the Houses of Parliament in London in 1868, operated by a police constable, and exploded within weeks."
+    },
+    "sv": {
+      "text": "Världens första trafikljus sattes upp i New York.",
+      "explanation": "Det sattes upp utanför parlamentet i London 1868, sköttes av en polis och exploderade inom några veckor."
+    },
+    "answer_bool": false
+  },
+  {
+    "id": "tec-107",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Fax",
+    "en": {
+      "text": "The fax machine was invented after the telephone.",
+      "explanation": "Alexander Bain got a British patent for his 'electric printing telegraph' in 1843, more than 30 years before Bell's telephone."
+    },
+    "sv": {
+      "text": "Faxen uppfanns efter telefonen.",
+      "explanation": "Alexander Bain fick brittiskt patent på sin 'elektriska skrivtelegraf' 1843, mer än 30 år före Bells telefon."
+    },
+    "answer_bool": false
+  },
+  {
+    "id": "tec-108",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Valentina_Tereshkova",
+    "en": {
+      "text": "Valentina Tereshkova's flight in 1963, which made her the first woman in space, lasted less than a day.",
+      "explanation": "She spent almost three days in orbit, circling Earth 48 times, longer than all earlier American astronauts' flights combined."
+    },
+    "sv": {
+      "text": "Valentina Teresjkovas rymdfärd 1963, som gjorde henne till den första kvinnan i rymden, varade mindre än ett dygn.",
+      "explanation": "Hon var nästan tre dygn i omloppsbana och varvade jorden 48 gånger, längre än alla tidigare amerikanska astronauter tillsammans."
+    },
+    "answer_bool": false
+  },
+  {
+    "id": "tec-109",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Aerosol_spray_dispenser",
+    "en": {
+      "text": "The aerosol spray can was invented in the United States.",
+      "explanation": "Norwegian chemical engineer Erik Rotheim was granted the first patent in Oslo in 1927; the US patent came in 1931."
+    },
+    "sv": {
+      "text": "Sprayburken uppfanns i USA.",
+      "explanation": "Den norske kemiingenjören Erik Rotheim fick det första patentet i Oslo 1927. Det amerikanska patentet kom 1931."
+    },
+    "answer_bool": false
+  },
+  {
+    "id": "tec-110",
+    "category": "technology",
+    "type": "ballpark",
+    "difficulty": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Christer_Fuglesang",
+    "en": {
+      "text": "In which year did Christer Fuglesang become the first Swede in space?",
+      "explanation": "He flew on Space Shuttle Discovery in December 2006 to the International Space Station."
+    },
+    "sv": {
+      "text": "Vilket år blev Christer Fuglesang den förste svensken i rymden?",
+      "explanation": "Han flög med rymdfärjan Discovery i december 2006 till den internationella rymdstationen."
+    },
+    "answer_num": 2006,
+    "unit": "year",
+    "scale": "linear",
+    "min": 1960,
+    "max": 2020
+  },
+  {
+    "id": "tec-111",
+    "category": "technology",
+    "type": "hl",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/ThrustSSC",
+    "en": {
+      "text": "In 1997 the jet car ThrustSSC set a land speed record. How fast did it go?",
+      "explanation": "It reached 1,228 km/h in the Nevada desert, the first land vehicle to break the sound barrier."
+    },
+    "sv": {
+      "text": "År 1997 satte jetbilen ThrustSSC hastighetsrekord på land. Hur fort körde den?",
+      "explanation": "Den nådde 1 228 km/h i Nevadas öken och blev det första landfordonet som bröt ljudvallen."
+    },
+    "answer_num": 1228,
+    "reference_num": 900,
+    "unit": "kmh"
+  },
+  {
+    "id": "tec-112",
+    "category": "technology",
+    "type": "hl",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/TGV_world_speed_record",
+    "en": {
+      "text": "In 2007 a French TGV test train set a world speed record for trains on steel wheels. How fast did it go?",
+      "explanation": "It hit 574.8 km/h on the new eastern high-speed line, about 160 metres per second."
+    },
+    "sv": {
+      "text": "År 2007 satte ett franskt TGV-provtåg världsrekord för tåg på stålhjul. Hur fort gick det?",
+      "explanation": "Det nådde 574,8 km/h på den nya östra höghastighetslinjen, cirka 160 meter per sekund."
+    },
+    "answer_num": 574.8,
+    "reference_num": 450,
+    "unit": "kmh"
+  },
+  {
+    "id": "tec-113",
+    "category": "technology",
+    "type": "hl",
+    "difficulty": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Göta_Canal",
+    "en": {
+      "text": "How many locks does Sweden's Göta Canal have?",
+      "explanation": "58 locks; construction took from 1810 to 1832 and was largely done by soldiers."
+    },
+    "sv": {
+      "text": "Hur många slussar har Göta kanal?",
+      "explanation": "58 slussar. Bygget pågick från 1810 till 1832."
+    },
+    "answer_num": 58,
+    "reference_num": 25,
+    "unit": "count"
+  },
+  {
+    "id": "tec-114",
+    "category": "technology",
+    "type": "tf",
+    "difficulty": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Lærdal_Tunnel",
+    "en": {
+      "text": "Norway's 24.5 km Lærdal road tunnel has three large caves lit in blue and yellow to make the drive feel less monotonous.",
+      "explanation": "The caves, every 6 km, are lit to give an impression of sunrise and let drivers take a break."
+    },
+    "sv": {
+      "text": "Norges 24,5 km långa vägtunnel genom Lærdal har tre stora bergrum upplysta i blått och gult för att resan ska kännas mindre enformig.",
+      "explanation": "Bergrummen, med sex kilometers mellanrum, är belysta för att ge ett intryck av soluppgång och låta förarna ta en paus."
+    },
+    "answer_bool": true
+  }
+]
