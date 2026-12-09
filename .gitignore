@@ -17,3 +17,10 @@ content/staging/*.part*.json
 
 # Local Claude settings
 .claude/settings.local.json
+
+# App build
+node_modules/
+dist/
+public/questions/
+test-results/
+playwright-report/

@@ -4,7 +4,7 @@ Last updated 2026-12-09 · Stellan
 
 Sure Thing (working title) is a mobile-first trivia game where players bet numbered coins on how sure they are of each answer. It's an installable web app (PWA). Every player uses their own phone, joins by scanning a QR code, and the game runs peer-to-peer from a static website with no game server.
 
-Draft v0.2. Decisions still needed are listed under **Open questions**. The question bank lives in [`content/`](content/README.md).
+v1.0, implemented. Decisions still needed are listed under **Open questions**. The question bank lives in [`content/`](content/README.md).
 
 ## Overview and goals
 
@@ -341,6 +341,12 @@ None right now.
 | 2026-12-09 | The Dunning–Kruger verdict is part of v1, in solo and group games. |
 | 2026-12-09 | Sure Thing is an installable PWA with icons for Android (192, 512, maskable 512) and iOS (180 apple-touch-icon). No app store release in v1. |
 | 2026-12-09 | The game may become commercial, so all content must be our own. Questions are written in our own words and fact-checked against Wikipedia. At least 100 per category in English and Swedish. Questions are kept in per-category JSON files, built into SQLite, with JSON bundles exported for the app. Source links are stored but not shown in the app. |
+| 2026-12-09 | v1 built with TypeScript, Vite, Svelte 5, Trystero (nostr strategy) and vite-plugin-pwa. Deployed to GitHub Pages by a GitHub Actions workflow that also builds the question bundles. |
+| 2026-12-09 | Every host message carries the full public game state (it is small), tagged with what changed (lobby, start, question, locked, result, end, state). A player who misses a message is corrected by the next one or by a `sync` request; `pong` carries the sequence number. Bets are still sent only as hashes until the host asks for them. |
+| 2026-12-09 | Interface text files live in `src/locales/` and are bundled with the app, so the interface works offline without extra requests. |
+| 2026-12-09 | Lobby and Setup are separate screens; players can join during either. After the game starts only known players can rejoin. |
+| 2026-12-09 | The ballpark slider keeps the range within the width limit (moving one handle pushes the other; dragging the band moves both). Typed ranges may be wider, with a "too wide to win" warning. |
+| 2026-12-09 | A missed question (timeout or a bet the host can't verify) loses the lowest unused coin and never triggers the overconfidence penalty. If a host takes over and no candidate does, the next player in join order tries 20 seconds later. |
 
 ## Later ideas, not in v1
 

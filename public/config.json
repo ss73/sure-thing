@@ -1,0 +1,45 @@
+{
+  "_comment": "Network settings, read at runtime. Relays are used only for the connection handshake (encrypted with the room secret). Replace a relay that shuts down here; no code change needed. Add a TURN server under turn to help phones on networks that block direct connections.",
+  "appId": "sure-thing-v1",
+  "relayUrls": [
+    "wss://bucket.coracle.social",
+    "wss://fanfares.nostr1.com",
+    "wss://no.str.cr",
+    "wss://nostr-01.yakihonne.com",
+    "wss://nostr.azzamo.net",
+    "wss://nostr.data.haus",
+    "wss://nostr.hifish.org",
+    "wss://nostr.liberty.fans",
+    "wss://nostr.overmind.lol",
+    "wss://nostr.sathoarder.com",
+    "wss://nostrelay.circum.space",
+    "wss://relay.angor.io",
+    "wss://relay.ditto.pub",
+    "wss://relay.dwadziesciajeden.pl",
+    "wss://relay.fundstr.me",
+    "wss://relay.guggero.org",
+    "wss://relay.minibolt.info",
+    "wss://relay.mostro.network",
+    "wss://relay.nostr.com",
+    "wss://relay.nostr.net",
+    "wss://relay.nostrhub.fr",
+    "wss://relay.notoshi.win",
+    "wss://relay.primal.net",
+    "wss://relay.snort.social",
+    "wss://relay.wavlake.com",
+    "wss://yabu.me"
+  ],
+  "relayRedundancy": 5,
+  "iceServers": [
+    {
+      "urls": "stun:stun.l.google.com:19302"
+    },
+    {
+      "urls": "stun:stun1.l.google.com:19302"
+    },
+    {
+      "urls": "stun:stun.cloudflare.com:3478"
+    }
+  ],
+  "turn": []
+}
