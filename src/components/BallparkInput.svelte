@@ -48,7 +48,7 @@
   let track = $state<HTMLDivElement>();
   let dragging: 'lo' | 'hi' | 'both' | null = null;
   /** For dragging the whole range: where the drag started, and the range then. */
-  let grab = { p: 0, lo: 0, hi: 0 };
+  let grab = { p: 0, lo: 0, hi: 0, off: 0 };
 
   const valid = $derived(Number.isFinite(lo) && Number.isFinite(hi) && lo <= hi && (q.scale !== 'log' || lo > 0));
   const tooWide = $derived(solo && valid && !withinWidth(q, lo, hi));
@@ -69,20 +69,29 @@
     if (lo > hi) lo = hi;
   }
 
+  /** Pointer position along the track, 0–1, not clamped: handles stick out past the ends. */
   function posFromEvent(e: PointerEvent): number {
     const r = track!.getBoundingClientRect();
-    return Math.max(0, Math.min(1, (e.clientX - r.left) / r.width));
+    return (e.clientX - r.left) / r.width;
   }
 
   function down(e: PointerEvent) {
     if (disabled) return;
+    // Stop the browser from starting a text selection, which it would then treat as a
+    // native drag-and-drop (the semi-transparent "ghost" copy of the element).
+    e.preventDefault();
+    (e.target as HTMLElement).focus?.();
     const p = posFromEvent(e);
     const pLo = toPos(q, lo);
     const pHi = toPos(q, hi);
     // Handles sit outside the range: left of it moves the bottom, right of it the top,
     // and the band between them moves the whole range.
+    const onHandle = (e.target as HTMLElement).classList.contains('handle');
     dragging = p < pLo ? 'lo' : p > pHi ? 'hi' : 'both';
-    grab = { p, lo: pLo, hi: pHi };
+    if (onHandle) dragging = (e.target as HTMLElement).classList.contains('lo') ? 'lo' : 'hi';
+    // Grabbing a handle keeps its offset, so the value doesn't jump to the finger.
+    const off = onHandle ? (dragging === 'lo' ? pLo : pHi) - p : 0;
+    grab = { p, lo: pLo, hi: pHi, off };
     track!.setPointerCapture(e.pointerId);
     if (dragging !== 'both') move(e);
   }
@@ -90,8 +99,9 @@
   function move(e: PointerEvent) {
     if (!dragging) return;
     const p = posFromEvent(e);
-    if (dragging === 'lo') setLo(toValue(q, p));
-    else if (dragging === 'hi') setHi(toValue(q, p));
+    const at = Math.max(0, Math.min(1, p + grab.off));
+    if (dragging === 'lo') setLo(toValue(q, at));
+    else if (dragging === 'hi') setHi(toValue(q, at));
     else {
       const d = Math.max(-grab.lo, Math.min(1 - grab.hi, p - grab.p));
       const nLo = toValue(q, grab.lo + d);
@@ -162,6 +172,7 @@
       class="track"
       bind:this={track}
       onpointerdown={down}
+      ondragstart={(e) => e.preventDefault()}
       onpointermove={move}
       onpointerup={up}
       onpointercancel={up}
@@ -238,6 +249,13 @@
     font-weight: 800;
     color: var(--gold);
     font-variant-numeric: tabular-nums;
+  }
+  .track,
+  .track * {
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-user-drag: none;
+    -webkit-touch-callout: none;
   }
   .track {
     position: relative;
