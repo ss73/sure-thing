@@ -293,7 +293,7 @@
     "sv": {
       "text": "Vilken är världens till ytan största sjö?",
       "options": [
-        "Övre sjön",
+        "Lake Superior",
         "Kaspiska havet",
         "Victoriasjön",
         "Bajkalsjön"
@@ -1143,8 +1143,8 @@
       "explanation": "False. Superior has the largest surface of any freshwater lake, but Lake Baikal is so deep that it holds far more water."
     },
     "sv": {
-      "text": "Övre sjön rymmer mer sötvatten än någon annan sjö.",
-      "explanation": "Falskt. Övre sjön har störst yta av alla sötvattensjöar, men Bajkalsjön är så djup att den rymmer mycket mer vatten."
+      "text": "Lake Superior rymmer mer sötvatten än någon annan sjö.",
+      "explanation": "Falskt. Lake Superior har störst yta av alla sötvattensjöar, men Bajkalsjön är så djup att den rymmer mycket mer vatten."
     }
   },
   {
@@ -2150,7 +2150,7 @@
         "Bajkalsjön",
         "Tanganyikasjön",
         "Malawisjön",
-        "Övre sjön"
+        "Lake Superior"
       ],
       "explanation": "Tanganyikasjön sträcker sig cirka 670 km genom fyra länder. Den är också världens näst djupaste sjö, efter Bajkal."
     }

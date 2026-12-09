@@ -27,7 +27,7 @@ python3 -I tools/validate.py staging/<category>.json
   },
   "sv": {
     "text": "Vilken sjö rymmer mer sötvatten än någon annan på jorden?",
-    "options": ["Bajkalsjön", "Övre sjön", "Victoriasjön", "Tanganyikasjön"],
+    "options": ["Bajkalsjön", "Lake Superior", "Victoriasjön", "Tanganyikasjön"],
     "explanation": "Bajkalsjön i Sibirien rymmer ungefär en femtedel av jordens ofrusna sötvatten vid ytan."
   }
 }
@@ -57,7 +57,7 @@ Fields by `type`:
 4. **Good for betting.** A player should be able to judge how sure they are. Prefer questions you can partly reason about. Surprising, story-like facts are best. Avoid trick wording.
 5. **Stable facts only.** Avoid things that change (current champions, "the tallest building", latest records, populations without a year). If a number can change, include the year in the question.
 6. **Distractors** must be plausible and clearly wrong. Avoid "Which is NOT…" (at most 3 per category). Avoid "All of the above".
-7. **Swedish** must read naturally, not as a literal translation. Use established Swedish names (Bajkalsjön, Övre sjön). Write numbers in Swedish style inside text ("2 500").
+7. **Swedish** must read naturally, not as a literal translation. Use a Swedish name only where Swedes actually use it (Bajkalsjön, Victoriasjön); keep the original name where that is what people say, even if a Swedish form exists in reference works (Lake Superior, not "Övre sjön"). Write numbers in Swedish style inside text ("2 500").
 8. **No duplicates** within your file, and no two questions that give each other away.
 9. Metric units only.
 
